@@ -1,0 +1,62 @@
+{
+  "speaking": {
+    "title": "Hablar",
+    "levels": {
+      "A1": [
+        "Puedo presentarme: decir mi nombre, de dónde soy y en qué trabajo.",
+        "Puedo hacer y responder preguntas simples sobre temas muy conocidos (familia, hora, lugar).",
+        "Puedo pedir algo simple, como un café o una dirección, si me hablan despacio."
+      ],
+      "A2": [
+        "Puedo describir mi trabajo y mi rutina diaria con frases simples.",
+        "Puedo decir en una reunión que algo está atrasado y dar una razón simple.",
+        "Puedo coordinar una hora o un lugar por teléfono si la conversación es corta."
+      ],
+      "B1": [
+        "Puedo explicar un problema en terreno y lo que propongo hacer, aunque haga pausas.",
+        "Puedo participar en una reunión de avance sobre temas que conozco, sin prepararme mucho.",
+        "Puedo contar algo que pasó y dar mi opinión con razones simples."
+      ],
+      "B2": [
+        "Puedo presentar indicadores (KPIs) y explicar las causas de una desviación con claridad.",
+        "Puedo discutir y defender mi punto de vista con un cliente o proveedor sin que la conversación se corte.",
+        "Puedo seguir el ritmo de una reunión con hablantes nativos y participar activamente."
+      ],
+      "C1": [
+        "Puedo negociar plazos, costos o alcances con matices y de forma diplomática.",
+        "Puedo improvisar una explicación técnica compleja y reformular si no me entienden.",
+        "Puedo manejar desacuerdos difíciles en inglés sin buscar palabras de forma evidente."
+      ]
+    }
+  },
+  "writing": {
+    "title": "Escribir",
+    "levels": {
+      "A1": [
+        "Puedo llenar un formulario con mis datos personales.",
+        "Puedo escribir un mensaje muy corto, por ejemplo: llego a las 8.",
+        "Puedo escribir frases simples sobre mí y mi trabajo."
+      ],
+      "A2": [
+        "Puedo escribir un correo corto para confirmar o cambiar una reunión.",
+        "Puedo escribir una nota simple para informar un problema (por ejemplo, un equipo averiado).",
+        "Puedo usar conectores simples como and, but y because."
+      ],
+      "B1": [
+        "Puedo escribir un correo claro explicando un atraso y sus causas.",
+        "Puedo redactar un reporte de avance simple con datos y próximos pasos.",
+        "Puedo escribir mi opinión sobre un tema conocido en uno o dos párrafos."
+      ],
+      "B2": [
+        "Puedo escribir un reporte que analiza causas y propone acciones, con un tono profesional.",
+        "Puedo responder un reclamo de un cliente de forma clara y cordial.",
+        "Puedo argumentar a favor o en contra de una propuesta, con ejemplos."
+      ],
+      "C1": [
+        "Puedo redactar correos contractuales formales y precisos (reservas, condiciones, responsabilidades).",
+        "Puedo adaptar el tono y el estilo según el lector (gerencia, terreno, cliente).",
+        "Puedo escribir documentos largos y bien estructurados sin errores que afecten la comprensión."
+      ]
+    }
+  }
+}

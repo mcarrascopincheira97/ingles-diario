@@ -1,0 +1,12 @@
+{
+  "contentVersion": 1,
+  "variant": "en-US",
+  "placement": [
+    "placement/a1.json",
+    "placement/a2.json",
+    "placement/b1.json",
+    "placement/b2.json",
+    "placement/c1.json"
+  ],
+  "selfassess": "selfassess.json"
+}

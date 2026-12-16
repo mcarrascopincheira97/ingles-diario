@@ -1,0 +1,138 @@
+// Punto de entrada: arranque, navegación entre pantallas y actualizaciones.
+
+import { openDB, get, put, del, getAll, clearAll, loadSettings, saveSettings, requestPersistence } from './db.js';
+import { loadContent } from './content.js';
+import * as tts from './tts.js';
+import { h, btn } from './ui/dom.js';
+import * as welcome from './ui/screens/welcome.js';
+import * as test from './ui/screens/test.js';
+import * as selfassess from './ui/screens/selfassess.js';
+import * as result from './ui/screens/result.js';
+import * as home from './ui/screens/home.js';
+import * as route from './ui/screens/route.js';
+import * as progress from './ui/screens/progress.js';
+import * as settings from './ui/screens/settings.js';
+
+const SCREENS = { welcome, test, selfassess, result, home, route, progress, settings };
+const TABS = [
+  ['home', 'Inicio'],
+  ['route', 'Ruta'],
+  ['progress', 'Progreso'],
+  ['settings', 'Ajustes'],
+];
+// Pantallas donde es seguro recargar para aplicar una versión nueva.
+const SAFE_TO_UPDATE = new Set(['home', 'route', 'progress', 'settings', 'welcome']);
+
+let current = null;
+let cleanup = null;
+let swRegistration = null;
+
+const ctx = {
+  settings: null,
+  content: null,
+  tts,
+  db: { get, put, del, getAll, clearAll },
+  go,
+  async saveSettings(patch) {
+    ctx.settings = { ...ctx.settings, ...patch };
+    await saveSettings(ctx.settings);
+  },
+  async tests() {
+    return (await getAll('tests')).sort((a, b) => b.id - a.id);
+  },
+};
+
+async function go(name, params = {}) {
+  if (cleanup) {
+    try {
+      cleanup();
+    } catch {
+      /* nada */
+    }
+    cleanup = null;
+  }
+  tts.stop();
+  current = name;
+  const root = document.getElementById('screen');
+  root.replaceChildren();
+  const tabbed = TABS.some(([id]) => id === name);
+  renderTabs(tabbed ? name : null);
+  document.getElementById('app').classList.toggle('with-tabs', tabbed);
+  const ret = await SCREENS[name].render(root, ctx, params);
+  if (current !== name) return; // la pantalla redirigió a otra
+  cleanup = ret || null;
+  window.scrollTo(0, 0);
+  root.querySelector('h1')?.focus();
+  if (SAFE_TO_UPDATE.has(name)) applyWaitingUpdate();
+}
+
+function renderTabs(active) {
+  const nav = document.getElementById('tabs');
+  nav.hidden = !active;
+  if (!active) return;
+  nav.replaceChildren(
+    ...TABS.map(([id, label]) =>
+      h('button', { type: 'button', 'aria-current': id === active ? 'page' : null, onClick: () => id !== active && go(id) }, label),
+    ),
+  );
+}
+
+// ---------- Service worker: funcionamiento sin conexión y actualizaciones ----------
+// Una versión nueva se descarga en segundo plano y se aplica solo cuando estás en
+// una pantalla tranquila (nunca en medio de un test o una sesión). Tu progreso
+// está en IndexedDB, que no se toca al actualizar.
+function applyWaitingUpdate() {
+  if (swRegistration?.waiting) swRegistration.waiting.postMessage('SKIP_WAITING');
+}
+
+async function registerSW() {
+  if (!('serviceWorker' in navigator)) return;
+  try {
+    const hadController = Boolean(navigator.serviceWorker.controller);
+    swRegistration = await navigator.serviceWorker.register('./sw.js');
+    swRegistration.addEventListener('updatefound', () => {
+      const nw = swRegistration.installing;
+      nw?.addEventListener('statechange', () => {
+        if (nw.state === 'installed' && SAFE_TO_UPDATE.has(current)) applyWaitingUpdate();
+      });
+    });
+    let reloading = false;
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      if (!hadController || reloading) return;
+      reloading = true;
+      location.reload();
+    });
+    // iOS no recarga la app al volver a ella: revisamos si hay versión nueva.
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible') swRegistration.update().catch(() => {});
+    });
+    if (SAFE_TO_UPDATE.has(current)) applyWaitingUpdate();
+  } catch (e) {
+    console.warn('Service worker no registrado:', e);
+  }
+}
+
+async function boot() {
+  const root = document.getElementById('screen');
+  try {
+    await openDB();
+    requestPersistence();
+    ctx.settings = await loadSettings();
+    ctx.content = await loadContent();
+    const tests = await getAll('tests');
+    await go(tests.length ? 'home' : 'welcome');
+  } catch (e) {
+    console.error(e);
+    root.replaceChildren(
+      h('div', { class: 'screen-body' },
+        h('h1', { tabindex: -1 }, 'No se pudo abrir la app'),
+        h('p', {}, 'Revisa tu conexión la primera vez que abres la app. Si el problema sigue, cierra la app y ábrela de nuevo.'),
+        h('p', { class: 'muted small' }, String(e.message || e)),
+      ),
+      h('div', { class: 'actions' }, btn('Reintentar', () => location.reload())),
+    );
+  }
+  registerSW();
+}
+
+boot();

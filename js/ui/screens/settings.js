@@ -1,0 +1,63 @@
+// Ajustes. En esta etapa: velocidad de voz y reinicio del progreso.
+// Duración, % de trabajo y respaldo llegan en las etapas (b) y (d).
+
+import { h, btn } from '../dom.js';
+import { DEFAULT_SETTINGS } from '../../db.js';
+
+export async function render(root, ctx) {
+  const rateButtons = [
+    ['normal', 'Normal'],
+    ['slow', 'Lenta'],
+  ].map(([value, label]) => {
+    const b = h('button', { type: 'button', class: 'option center', 'aria-pressed': String(ctx.settings.rate === value) }, label);
+    b.addEventListener('click', async () => {
+      await ctx.saveSettings({ rate: value });
+      rateButtons.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    });
+    return b;
+  });
+
+  const voiceInfo = h('p', { class: 'muted small' }, 'Buscando voz en inglés…');
+  if (!ctx.tts.supported) {
+    voiceInfo.textContent = 'Este navegador no tiene síntesis de voz.';
+  } else {
+    ctx.tts.voiceName().then((name) => {
+      voiceInfo.textContent = name ? `Voz en uso: ${name}.` : 'No se encontró una voz en inglés (EE. UU.) en este teléfono.';
+    });
+  }
+
+  async function reset() {
+    if (!confirm('¿Borrar todo tu progreso? Se eliminarán tus tests, tu avance y tus ajustes.')) return;
+    if (!confirm('Esta acción no se puede deshacer. ¿Borrar de todos modos?')) return;
+    await ctx.db.clearAll();
+    ctx.settings = { ...DEFAULT_SETTINGS };
+    ctx.go('welcome');
+  }
+
+  let version = '—';
+  try {
+    const keys = await caches.keys();
+    version = keys.find((k) => k.startsWith('ingles-'))?.replace('ingles-', '') ?? '—';
+  } catch {
+    /* sin caché */
+  }
+
+  root.append(
+    h('div', { class: 'screen-body' },
+      h('h1', { tabindex: -1 }, 'Ajustes'),
+
+      h('h2', { id: 'rate-label' }, 'Velocidad de la voz'),
+      h('div', { class: 'segmented', role: 'group', 'aria-labelledby': 'rate-label' }, rateButtons),
+      h('p', { class: 'muted small', style: 'margin-top:8px' }, 'El test de nivel siempre usa velocidad normal.'),
+      btn('Probar la voz', () => ctx.tts.speak('Good morning. The safety meeting starts at seven.', { rate: ctx.settings.rate }), 'secondary'),
+      voiceInfo,
+      h('p', { class: 'muted small' }, 'Para una voz más natural: en el iPhone ve a Ajustes → Accesibilidad → Contenido leído → Voces → Inglés y descarga una voz de Estados Unidos «mejorada».'),
+
+      h('h2', {}, 'Datos'),
+      h('p', { class: 'muted small' }, 'Tu progreso se guarda solo en este teléfono. Nada se envía a internet.'),
+      btn('Reiniciar todo el progreso', reset, 'danger'),
+
+      h('p', { class: 'muted small', style: 'margin-top:24px' }, `Versión de la app: ${version} · contenido v${ctx.content.version}`),
+    ),
+  );
+}
