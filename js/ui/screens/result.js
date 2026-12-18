@@ -48,7 +48,7 @@ export async function render(root, ctx, { testId } = {}) {
       h('h1', { tabindex: -1 }, 'Tu resultado'),
       h('p', { class: 'notice' }, 'Es una estimación para orientar tu práctica, no una certificación oficial de nivel.'),
       h('div', { class: 'card' },
-        h('p', { class: 'muted small', style: 'margin:0' }, 'Nivel global estimado'),
+        h('span', { class: 'eyebrow' }, 'Nivel global estimado'),
         h('p', { class: 'big-level' }, r.global.label),
         h('p', { style: 'margin:8px 0 4px' }, h('strong', {}, `Confiabilidad: ${r.confidence}`)),
         h('p', { class: 'muted small', style: 'margin:0' }, CONFIDENCE_TEXT[r.confidence]),

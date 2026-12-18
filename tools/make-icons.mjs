@@ -1,14 +1,14 @@
 // Genera los íconos PNG de la app sin dependencias.  Uso:  node tools/make-icons.mjs
-// Diseño: globo de diálogo blanco con "EN" sobre fondo azul.
+// Diseño: globo de diálogo champaña con "EN" sobre fondo tinta.
 
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { deflateSync } from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 
 const OUT = fileURLToPath(new URL('../icons/', import.meta.url));
-const BG = [29, 59, 110];
-const BUBBLE = [255, 255, 255];
-const INK = [29, 59, 110];
+const BG = [18, 20, 24];
+const BUBBLE = [201, 169, 110];
+const INK = [18, 20, 24];
 
 const rect = (x0, y0, x1, y1) => (x, y) => x >= x0 && x <= x1 && y >= y0 && y <= y1;
 function roundRect(x0, y0, x1, y1, r) {

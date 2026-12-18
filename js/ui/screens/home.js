@@ -20,8 +20,8 @@ export async function render(root, ctx) {
     const r = last.result;
     body.append(
       h('div', { class: 'card' },
-        h('p', { class: 'muted small', style: 'margin:0' }, 'Tu nivel estimado'),
-        h('p', { class: 'big-level', style: 'font-size:48px' }, r.global.label),
+        h('span', { class: 'eyebrow' }, 'Tu nivel estimado'),
+        h('p', { class: 'big-level', style: 'font-size:60px' }, r.global.label),
         h('p', { class: 'muted small' }, `Test del ${formatDate(last.date)} · confiabilidad ${r.confidence}`),
         btn('Ver resultado completo', () => ctx.go('result', { testId: last.id }), 'text', { class: 'btn btn-text btn-small' }),
       ),

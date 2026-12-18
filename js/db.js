@@ -86,6 +86,7 @@ export async function requestPersistence() {
 
 export const DEFAULT_SETTINGS = {
   rate: 'normal', // 'normal' | 'slow'
+  voice: null, // voiceURI elegida en Ajustes; null = la mejor disponible
 };
 
 export async function loadSettings() {

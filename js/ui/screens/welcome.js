@@ -4,6 +4,7 @@ export async function render(root, ctx) {
   const active = await ctx.db.get('meta', 'activeTest');
   root.append(
     h('div', { class: 'screen-body' },
+      h('span', { class: 'eyebrow', style: 'margin-top:28px' }, 'Test de nivel'),
       h('h1', { tabindex: -1 }, 'Inglés Diario'),
       h('p', {}, 'Primero vamos a estimar tu nivel con un test que se adapta a tus respuestas.'),
       h('ul', { class: 'plain' },

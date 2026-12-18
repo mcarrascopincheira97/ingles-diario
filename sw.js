@@ -6,7 +6,7 @@
 // Si agregas un archivo (por ejemplo un JSON de contenido), súmalo a ASSETS.
 // El validador (node tools/validate.mjs) avisa si falta alguno.
 
-const VERSION = 'a-1';
+const VERSION = 'a-2';
 const CACHE = `ingles-${VERSION}`;
 
 const ASSETS = [

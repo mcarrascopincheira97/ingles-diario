@@ -86,18 +86,22 @@ export async function render(root, ctx) {
 
     let audioBlock = null;
     if (item.skill === 'listening') {
-      const playBtn = btn(`▶ Escuchar (quedan ${MAX_PLAYS})`, null, 'secondary');
+      const playBtn = btn(`Escuchar · quedan ${MAX_PLAYS}`, null, 'secondary', { class: 'btn btn-secondary btn-audio' });
+      const audioMsg = h('p', { class: 'muted small', role: 'status', style: 'margin:10px 0 0' });
       playBtn.addEventListener('click', async () => {
-        if (plays >= MAX_PLAYS) return;
-        plays++;
+        if (plays >= MAX_PLAYS || playBtn.disabled) return;
         playBtn.disabled = true;
+        audioMsg.textContent = '';
         playBtn.textContent = 'Reproduciendo…';
-        await ctx.tts.speak(item.audio, { rate: 'normal' });
+        // speak() se llama sin esperas para que iOS acepte el audio.
+        const { started } = await ctx.tts.speak(item.audio, { rate: 'normal' });
+        if (started) plays++;
+        else audioMsg.textContent = 'No sonó. Sube el volumen y vuelve a tocar; esta vez no se contó.';
         const left = MAX_PLAYS - plays;
-        playBtn.textContent = left ? `▶ Escuchar otra vez (queda ${left})` : 'Ya escuchaste 2 veces';
+        playBtn.textContent = left ? `Escuchar${plays ? ' otra vez' : ''} · ${left === 1 ? 'queda 1' : `quedan ${left}`}` : 'Ya escuchaste 2 veces';
         playBtn.disabled = left === 0;
       });
-      audioBlock = h('div', { class: 'card' }, playBtn);
+      audioBlock = h('div', { class: 'card audio-card' }, playBtn, audioMsg);
     }
 
     let passageBlock = null;
@@ -108,7 +112,7 @@ export async function render(root, ctx) {
 
     root.replaceChildren(
       h('div', { class: 'topbar' },
-        h('h1', { tabindex: -1, style: 'font-size:21px;margin:0' }, `Pregunta ${n}`),
+        h('h1', { tabindex: -1 }, `Pregunta ${n}`),
         h('span', { class: 'muted small grow' }, `de máx. ${RULES.maxItems}`),
         btn('Salir', exit, 'text', { class: 'btn btn-text btn-small' }),
       ),

@@ -35,6 +35,7 @@ const ctx = {
   go,
   async saveSettings(patch) {
     ctx.settings = { ...ctx.settings, ...patch };
+    tts.setPreferredVoice(ctx.settings.voice);
     await saveSettings(ctx.settings);
   },
   async tests() {
@@ -71,11 +72,22 @@ function renderTabs(active) {
   nav.hidden = !active;
   if (!active) return;
   nav.replaceChildren(
-    ...TABS.map(([id, label]) =>
-      h('button', { type: 'button', 'aria-current': id === active ? 'page' : null, onClick: () => id !== active && go(id) }, label),
-    ),
+    ...TABS.map(([id, label]) => {
+      const b = h('button', { type: 'button', 'aria-current': id === active ? 'page' : null, onClick: () => id !== active && go(id) });
+      b.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${TAB_ICONS[id]}</svg>`;
+      b.append(h('span', {}, label));
+      return b;
+    }),
   );
 }
+
+// Íconos de línea para las pestañas (decorativos; el texto da el nombre).
+const TAB_ICONS = {
+  home: '<path d="M4 10.5 12 4l8 6.5V20h-5.5v-5.5h-5V20H4z"/>',
+  route: '<circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h7.5a3.5 3.5 0 0 0 0-7h-7a3.5 3.5 0 0 1 0-7H16"/>',
+  progress: '<path d="M4 20h16"/><path d="M7 16v-4M12 16V8M17 16v-7"/>',
+  settings: '<path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/>',
+};
 
 // ---------- Service worker: funcionamiento sin conexión y actualizaciones ----------
 // Una versión nueva se descarga en segundo plano y se aplica solo cuando estás en
@@ -114,10 +126,12 @@ async function registerSW() {
 
 async function boot() {
   const root = document.getElementById('screen');
+  tts.init();
   try {
     await openDB();
     requestPersistence();
     ctx.settings = await loadSettings();
+    tts.setPreferredVoice(ctx.settings.voice);
     ctx.content = await loadContent();
     const tests = await getAll('tests');
     await go(tests.length ? 'home' : 'welcome');
