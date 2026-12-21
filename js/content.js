@@ -20,5 +20,6 @@ export async function loadContent() {
     passagesById: new Map(placement.passages.map((p) => [p.id, p])),
     itemsById: new Map(placement.items.map((i) => [i.id, i])),
     selfassess: await json(`content/${manifest.selfassess}`),
+    audio: await json('audio/index.json'),
   };
 }

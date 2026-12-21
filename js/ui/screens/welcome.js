@@ -14,7 +14,7 @@ export async function render(root, ctx) {
         h('li', {}, 'Al final marcarás qué puedes hacer al hablar y al escribir.'),
         h('li', {}, 'Si sales, tu avance queda guardado.'),
       ),
-      h('p', { class: 'notice' }, 'Activa el sonido: sube el volumen y revisa el interruptor de silencio del iPhone. Las preguntas de escucha usan la voz del teléfono.'),
+      h('p', { class: 'notice' }, 'Algunas preguntas tienen audio. Sube el volumen o usa audífonos.'),
     ),
     h('div', { class: 'actions' },
       btn(active ? 'Continuar el test' : 'Empezar el test de nivel', () => ctx.go(active?.phase === 'selfassess' ? 'selfassess' : 'test')),

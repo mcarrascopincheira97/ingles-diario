@@ -197,8 +197,7 @@ button { font: inherit; color: inherit; cursor: pointer; letter-spacing: inherit
 .option.center { justify-content: center; padding-right: 18px; }
 .option[aria-pressed="true"],
 .option[aria-checked="true"] { border-color: var(--accent); background: var(--accent-soft); }
-.option[aria-pressed="true"]:not(.center)::after,
-.option.voice[aria-checked="true"]::after {
+.option[aria-pressed="true"]:not(.center)::after {
   content: "";
   position: absolute;
   right: 18px;
@@ -209,9 +208,6 @@ button { font: inherit; color: inherit; cursor: pointer; letter-spacing: inherit
   border-radius: 50%;
   background: var(--accent);
 }
-.voice { justify-content: space-between; }
-.voice-q { color: var(--accent); font-size: 17px; }
-.voice-q.dim { color: var(--muted); }
 
 /* Autoevaluación: casillas */
 .check { align-items: flex-start; padding-right: 18px; }

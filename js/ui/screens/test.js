@@ -44,7 +44,7 @@ export async function render(root, ctx) {
   }
 
   async function show() {
-    ctx.tts.stop();
+    ctx.audio.stop();
     const item = currentItem(st, bank);
     if (!item) {
       active.phase = 'selfassess';
@@ -86,6 +86,7 @@ export async function render(root, ctx) {
 
     let audioBlock = null;
     if (item.skill === 'listening') {
+      ctx.audio.preload(item.id);
       const playBtn = btn(`Escuchar · quedan ${MAX_PLAYS}`, null, 'secondary', { class: 'btn btn-secondary btn-audio' });
       const audioMsg = h('p', { class: 'muted small', role: 'status', style: 'margin:10px 0 0' });
       playBtn.addEventListener('click', async () => {
@@ -93,8 +94,8 @@ export async function render(root, ctx) {
         playBtn.disabled = true;
         audioMsg.textContent = '';
         playBtn.textContent = 'Reproduciendo…';
-        // speak() se llama sin esperas para que iOS acepte el audio.
-        const { started } = await ctx.tts.speak(item.audio, { rate: 'normal' });
+        // play() se llama sin esperas para que iOS acepte el audio.
+        const { started } = await ctx.audio.play(item.id);
         if (started) plays++;
         else audioMsg.textContent = 'No sonó. Sube el volumen y vuelve a tocar; esta vez no se contó.';
         const left = MAX_PLAYS - plays;
@@ -135,5 +136,5 @@ export async function render(root, ctx) {
   }
 
   await show();
-  return () => ctx.tts.stop();
+  return () => ctx.audio.stop();
 }

@@ -6,8 +6,10 @@
 // Si agregas un archivo (por ejemplo un JSON de contenido), súmalo a ASSETS.
 // El validador (node tools/validate.mjs) avisa si falta alguno.
 
-const VERSION = 'a-2';
+const VERSION = 'a-3';
 const CACHE = `ingles-${VERSION}`;
+// Los audios van aparte: al actualizar solo se descargan los nuevos.
+const AUDIO_CACHE = 'audio-ingles';
 
 const ASSETS = [
   './',
@@ -20,7 +22,7 @@ const ASSETS = [
   'icons/icon-maskable-512.png',
   'js/app.js',
   'js/db.js',
-  'js/tts.js',
+  'js/audio.js',
   'js/content.js',
   'js/core/constants.js',
   'js/core/rng.js',
@@ -43,20 +45,45 @@ const ASSETS = [
   'content/placement/b1.json',
   'content/placement/b2.json',
   'content/placement/c1.json',
+  'audio/index.json',
 ];
 
 self.addEventListener('install', (event) => {
   // cache: 'reload' evita copiar versiones viejas desde la caché HTTP de GitHub Pages.
   event.waitUntil(
-    caches.open(CACHE).then((cache) => cache.addAll(ASSETS.map((url) => new Request(url, { cache: 'reload' })))),
+    caches
+      .open(CACHE)
+      .then((cache) => cache.addAll(ASSETS.map((url) => new Request(url, { cache: 'reload' }))))
+      .then(addMissingAudio),
   );
 });
+
+async function audioFiles() {
+  const res = await (await caches.open(CACHE)).match('audio/index.json');
+  return Object.values(await res.json()).map((f) => `audio/${f}`);
+}
+
+// Cada nombre incluye una huella del contenido: si el nombre ya está, no cambió.
+// Se guardan de a poco; si se corta la conexión, lo ya descargado queda.
+async function addMissingAudio() {
+  const cache = await caches.open(AUDIO_CACHE);
+  const missing = [];
+  for (const f of await audioFiles()) if (!(await cache.match(f))) missing.push(f);
+  while (missing.length) await Promise.all(missing.splice(0, 6).map((f) => cache.add(f)));
+}
+
+async function removeOldAudio() {
+  const cache = await caches.open(AUDIO_CACHE);
+  const keep = new Set((await audioFiles()).map((f) => new URL(f, self.location).href));
+  for (const req of await cache.keys()) if (!keep.has(req.url)) await cache.delete(req);
+}
 
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches
       .keys()
       .then((keys) => Promise.all(keys.filter((k) => k.startsWith('ingles-') && k !== CACHE).map((k) => caches.delete(k))))
+      .then(removeOldAudio)
       .then(() => self.clients.claim()),
   );
 });

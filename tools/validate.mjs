@@ -10,6 +10,7 @@ import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { join, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { normalize } from '../js/core/normalize.js';
+import { audioSpec } from './audio-spec.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
@@ -175,6 +176,15 @@ if (!listMatch) {
   for (const f of mustCache) if (!assets.has(f)) err('sw.js', `falta precargar ${f.split(sep).join('/')}`);
 }
 
+// ---------- Audios pregrabados ----------
+const audioIndex = readJson('audio/index.json') ?? {};
+const spec = audioSpec();
+for (const a of spec) {
+  if (audioIndex[a.id] !== a.file) err(`audio › ${a.id}`, 'falta o quedó desactualizado (ejecuta tools/make-audio.mjs)');
+  else if (!existsSync(join(ROOT, 'audio', a.file)) || statSync(join(ROOT, 'audio', a.file)).size < 5000) err(`audio › ${a.id}`, 'el archivo no existe o está vacío');
+}
+if (Object.keys(audioIndex).length !== spec.length) err('audio/index.json', 'tiene audios que sobran');
+
 // ---------- Informe ----------
 const pad = (s, n) => String(s).padEnd(n);
 console.log('\nDistribución del banco del test de nivel');
@@ -186,7 +196,7 @@ for (const L of LEVELS) {
       `${r.work} (${Math.round((r.work / Math.max(r.total, 1)) * 100)}%)`,
   );
 }
-console.log(`Total: ${items.length} ítems, ${passages.size} textos de lectura.`);
+console.log(`Total: ${items.length} ítems, ${passages.size} textos de lectura, ${spec.length} audios.`);
 console.log(`Posición de la respuesta correcta en el JSON (1.ª a 4.ª): ${answerPos.slice(0, 4).join(' / ')} (la app baraja las opciones).`);
 
 if (warnings.length) {

@@ -50,8 +50,7 @@ Hazlo desde el computador: es mucho más fácil que desde el teléfono.
 5. Abre la app **desde el ícono** de la pantalla de inicio, no desde Safari.
    Importante: Safari y la app instalada guardan los datos **por separado**.
 
-Para que la voz suene más natural: Ajustes del iPhone → Accesibilidad → Contenido leído →
-Voces → Inglés → elige una voz de Estados Unidos y descarga la versión «mejorada».
+Los audios en inglés vienen dentro de la app: no hay que descargar ninguna voz en el iPhone.
 
 ## 3. Publicar una actualización
 
@@ -83,6 +82,10 @@ Requiere [Node.js](https://nodejs.org) en el computador.
 | `node tools/validate.mjs` | Revisa el contenido JSON (esquema, IDs, respuestas, distribución). |
 | `node --test tests/*.test.mjs` | Ejecuta los tests unitarios. |
 | `node tools/make-icons.mjs` | Regenera los íconos. |
+| `node tools/make-audio.mjs <carpeta>` | Genera los audios que falten. Necesita la voz Kokoro descargada (ver el inicio del archivo). |
+
+Las voces son de [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (licencia Apache 2.0):
+Heart como voz principal y Michael como segunda voz en los diálogos. Son voces sintéticas.
 
 Estructura:
 
@@ -91,7 +94,8 @@ index.html, app.css, manifest.webmanifest, sw.js   base de la PWA
 js/core/        lógica pura (test adaptativo, nivel, normalización)
 js/ui/screens/  pantallas
 js/db.js        IndexedDB con esquema versionado y migraciones
-js/tts.js       voz en inglés (speechSynthesis)
+js/audio.js     reproduce los audios en inglés pregrabados
+audio/          audios MP3 y su índice (los crea tools/make-audio.mjs)
 content/        contenido JSON (esquema en content/README.md)
 tools/          validador, servidor local, generador de íconos
 tests/          tests unitarios (node --test)

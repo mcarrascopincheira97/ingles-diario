@@ -2,7 +2,7 @@
 
 import { openDB, get, put, del, getAll, clearAll, loadSettings, saveSettings, requestPersistence } from './db.js';
 import { loadContent } from './content.js';
-import * as tts from './tts.js';
+import * as audio from './audio.js';
 import { h, btn } from './ui/dom.js';
 import * as welcome from './ui/screens/welcome.js';
 import * as test from './ui/screens/test.js';
@@ -30,12 +30,11 @@ let swRegistration = null;
 const ctx = {
   settings: null,
   content: null,
-  tts,
+  audio,
   db: { get, put, del, getAll, clearAll },
   go,
   async saveSettings(patch) {
     ctx.settings = { ...ctx.settings, ...patch };
-    tts.setPreferredVoice(ctx.settings.voice);
     await saveSettings(ctx.settings);
   },
   async tests() {
@@ -52,7 +51,7 @@ async function go(name, params = {}) {
     }
     cleanup = null;
   }
-  tts.stop();
+  audio.stop();
   current = name;
   const root = document.getElementById('screen');
   root.replaceChildren();
@@ -126,13 +125,12 @@ async function registerSW() {
 
 async function boot() {
   const root = document.getElementById('screen');
-  tts.init();
   try {
     await openDB();
     requestPersistence();
     ctx.settings = await loadSettings();
-    tts.setPreferredVoice(ctx.settings.voice);
     ctx.content = await loadContent();
+    audio.init(ctx.content.audio);
     const tests = await getAll('tests');
     await go(tests.length ? 'home' : 'welcome');
   } catch (e) {

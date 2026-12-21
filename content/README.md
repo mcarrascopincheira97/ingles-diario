@@ -58,7 +58,7 @@ Si agregas un archivo, súmalo también a `ASSETS` en `sw.js` (el validador lo r
 | `options` | sí | De 3 a 5 opciones, sin repetir. La app las baraja. |
 | `answer` | sí | Debe ser exactamente una de las `options`. |
 | `explanation` | sí | 1 o 2 líneas en español. |
-| `audio` | solo escucha | Texto que lee la voz, o lista de líneas para un diálogo (se alternan dos voces). |
+| `audio` | solo escucha | Texto que lee la voz, o lista de líneas para un diálogo (se alternan dos voces). Si lo cambias, genera su audio con `tools/make-audio.mjs`; el validador avisa si falta. |
 | `passageId` | solo lectura | ID de un texto de `passages`. Cada texto tiene 1 o 2 preguntas. |
 
 Reglas de calidad: una sola respuesta correcta, distractores plausibles, nada de relleno.
