@@ -4,7 +4,7 @@ App para practicar inglés general y de trabajo todos los días, de A1 a C1.
 Funciona en el iPhone como una app instalada desde Safari, sin conexión, sin
 registro y sin enviar datos a ninguna parte.
 
-> Estado: **etapa (a)**, con la base de la app y el test de nivel.
+> Estado: test de nivel y sesión diaria con 4 unidades de nivel B2. Faltan el modo de escucha y el respaldo.
 > Este README se completará al final con las instrucciones de respaldo.
 
 ---
@@ -68,7 +68,7 @@ Tu progreso **no se pierde** al actualizar: está guardado aparte (IndexedDB).
 Ojo: si **borras el ícono** de la app, iOS borra también tu progreso.
 
 ## 4. Respaldo e importación
-Llega en la etapa (d).
+Todavía no está disponible. Mientras tanto, no borres el ícono de la app: se perdería tu progreso.
 
 ---
 

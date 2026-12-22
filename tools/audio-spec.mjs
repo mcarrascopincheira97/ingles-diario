@@ -23,6 +23,17 @@ export function audioSpec() {
       if (it.audio) list.push({ id: it.id, lines: [].concat(it.audio).map(say), speed: SPEED[it.level] });
     }
   }
+  // Lecciones: frase de ejemplo de cada palabra, escucha, frases para repetir y dictados.
+  for (const file of manifest.units) {
+    const u = read(file);
+    const add = (id, text) => list.push({ id, lines: [].concat(text).map(say), speed: SPEED[u.level] });
+    for (const l of u.lessons) {
+      for (const w of l.words) add(w.id, w.example.en.replace(/[{}]/g, ''));
+      add(l.listening.id, l.listening.audio);
+      for (const x of l.speak) add(x.id, x.en);
+    }
+    for (const e of [...u.lessons.flatMap((l) => l.quiz), ...u.control]) if (e.type === 'dictation') add(e.id, e.audio);
+  }
   return list.map((a) => {
     const hash = createHash('sha256').update(JSON.stringify([a.lines, VOICES, a.speed])).digest('hex').slice(0, 8);
     return { ...a, file: `${a.id}.${hash}.mp3` };

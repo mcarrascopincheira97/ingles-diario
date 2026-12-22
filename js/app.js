@@ -8,12 +8,13 @@ import * as welcome from './ui/screens/welcome.js';
 import * as test from './ui/screens/test.js';
 import * as selfassess from './ui/screens/selfassess.js';
 import * as result from './ui/screens/result.js';
+import * as session from './ui/screens/session.js';
 import * as home from './ui/screens/home.js';
 import * as route from './ui/screens/route.js';
 import * as progress from './ui/screens/progress.js';
 import * as settings from './ui/screens/settings.js';
 
-const SCREENS = { welcome, test, selfassess, result, home, route, progress, settings };
+const SCREENS = { welcome, test, selfassess, result, session, home, route, progress, settings };
 const TABS = [
   ['home', 'Inicio'],
   ['route', 'Ruta'],

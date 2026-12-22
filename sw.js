@@ -1,12 +1,12 @@
 // Service worker: guarda la app y el contenido en el teléfono para usarla sin conexión.
 //
-// AL PUBLICAR UNA VERSIÓN NUEVA: cambia VERSION (por ejemplo 'a-1' → 'a-2').
+// AL PUBLICAR UNA VERSIÓN NUEVA: cambia VERSION (por ejemplo 'b-1' → 'b-2').
 // Así el teléfono descarga los archivos nuevos. Tu progreso no se toca: vive en
 // IndexedDB, separado de esta caché.
 // Si agregas un archivo (por ejemplo un JSON de contenido), súmalo a ASSETS.
 // El validador (node tools/validate.mjs) avisa si falta alguno.
 
-const VERSION = 'a-3';
+const VERSION = 'b-1';
 const CACHE = `ingles-${VERSION}`;
 // Los audios van aparte: al actualizar solo se descargan los nuevos.
 const AUDIO_CACHE = 'audio-ingles';
@@ -29,11 +29,16 @@ const ASSETS = [
   'js/core/placement.js',
   'js/core/level.js',
   'js/core/normalize.js',
+  'js/core/dates.js',
+  'js/core/srs.js',
+  'js/core/exercise.js',
+  'js/core/session.js',
   'js/ui/dom.js',
   'js/ui/screens/welcome.js',
   'js/ui/screens/test.js',
   'js/ui/screens/selfassess.js',
   'js/ui/screens/result.js',
+  'js/ui/screens/session.js',
   'js/ui/screens/home.js',
   'js/ui/screens/route.js',
   'js/ui/screens/progress.js',
@@ -45,6 +50,10 @@ const ASSETS = [
   'content/placement/b1.json',
   'content/placement/b2.json',
   'content/placement/c1.json',
+  'content/units/b2-u1.json',
+  'content/units/b2-u2.json',
+  'content/units/b2-u3.json',
+  'content/units/b2-u4.json',
   'audio/index.json',
 ];
 

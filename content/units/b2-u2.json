@@ -1,0 +1,908 @@
+{
+ "id": "b2-u2",
+ "level": "B2",
+ "title": "Planes, predicciones y plazos",
+ "objectives": [
+  "Organizar, cambiar o cancelar planes con naturalidad.",
+  "Hablar de lo que estará pasando o estará listo en el futuro.",
+  "Comprometer y negociar plazos en el trabajo."
+ ],
+ "grammar": "Futuro con going to, will, will be doing y will have done",
+ "situation": "Coordinar un fin de semana con amigos y la semana de trabajo con tu equipo.",
+ "lessons": [
+  {
+   "id": "b2-u2-l1",
+   "title": "Organizar planes",
+   "topic": "general",
+   "words": [
+    {
+     "id": "b2-u2-l1-w1",
+     "en": "up for",
+     "es": "con ganas de, dispuesto a",
+     "example": {
+      "en": "Are you {up for} a hike on Sunday?",
+      "es": "¿Tienes ganas de una caminata el domingo?"
+     }
+    },
+    {
+     "id": "b2-u2-l1-w2",
+     "en": "call off",
+     "es": "cancelar",
+     "example": {
+      "en": "They {called off} the match because of the storm.",
+      "es": "Cancelaron el partido por la tormenta."
+     }
+    },
+    {
+     "id": "b2-u2-l1-w3",
+     "en": "put off",
+     "es": "postergar",
+     "example": {
+      "en": "I keep {putting off} my dentist appointment.",
+      "es": "Sigo postergando mi hora al dentista."
+     }
+    },
+    {
+     "id": "b2-u2-l1-w4",
+     "en": "make it",
+     "es": "poder ir, alcanzar a llegar",
+     "example": {
+      "en": "I'm sorry, I can't {make it} tonight.",
+      "es": "Lo siento, no puedo ir esta noche."
+     }
+    },
+    {
+     "id": "b2-u2-l1-w5",
+     "en": "in advance",
+     "es": "con anticipación",
+     "example": {
+      "en": "You should book {in advance}.",
+      "es": "Deberías reservar con anticipación."
+     }
+    }
+   ],
+   "tip": {
+    "title": "¿Will, going to o -ing?",
+    "text": "Usa be + -ing para algo ya acordado. Usa going to para una intención o una predicción con evidencia. Usa will para una decisión del momento o una promesa.",
+    "examples": [
+     {
+      "en": "I'm meeting Ana at six.",
+      "es": "Me junto con Ana a las seis (ya quedamos)."
+     },
+     {
+      "en": "Wait, I'll help you.",
+      "es": "Espera, te ayudo (lo decido ahora)."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u2-l1-lis",
+    "audio": [
+     "Are we still having the barbecue on Saturday?",
+     "I don't think so. They say it's going to rain all weekend, so let's do it the week after."
+    ],
+    "prompt": "What do they decide about the barbecue?",
+    "options": [
+     "To have it a week later",
+     "To have it indoors",
+     "To have it on Sunday",
+     "To invite fewer people"
+    ],
+    "answer": "To have it a week later",
+    "explanation": "«Let's do it the week after»: lo dejan para la semana siguiente."
+   },
+   "speak": [
+    {
+     "id": "b2-u2-l1-s1",
+     "en": "Are you up for dinner on Friday?",
+     "es": "¿Te animas a cenar el viernes?"
+    },
+    {
+     "id": "b2-u2-l1-s2",
+     "en": "I'm sorry, I'm not going to make it.",
+     "es": "Lo siento, no voy a poder ir."
+    },
+    {
+     "id": "b2-u2-l1-s3",
+     "en": "Let's put it off until next week.",
+     "es": "Dejémoslo para la próxima semana."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u2-l1-q1",
+     "type": "mcq",
+     "focus": "Formas de futuro",
+     "prompt": "\"The phone's ringing.\" \"I ___ it!\"",
+     "options": [
+      "will get",
+      "am going to get",
+      "am getting",
+      "get"
+     ],
+     "answer": "will get",
+     "explanation": "Se decide en el momento de hablar: will."
+    },
+    {
+     "id": "b2-u2-l1-q2",
+     "type": "cloze",
+     "focus": "Formas de futuro",
+     "prompt": "Look at those clouds. It's ___ (rain).",
+     "accept": [
+      "going to rain"
+     ],
+     "explanation": "Predicción con evidencia a la vista: going to + verbo."
+    },
+    {
+     "id": "b2-u2-l1-q3",
+     "type": "order",
+     "focus": "Formas de futuro",
+     "es": "¿Qué vas a hacer este fin de semana?",
+     "answer": "What are you doing this weekend?",
+     "accept": [],
+     "explanation": "Para planes ya pensados se usa mucho el presente continuo."
+    },
+    {
+     "id": "b2-u2-l1-q4",
+     "type": "translate",
+     "focus": "Expresiones para planes y plazos",
+     "es": "Cancelaron la reunión.",
+     "hint": "call off",
+     "accept": [
+      "They called off the meeting",
+      "They called the meeting off"
+     ],
+     "explanation": "Call off se puede separar: called the meeting off."
+    },
+    {
+     "id": "b2-u2-l1-q5",
+     "type": "mcq",
+     "focus": "Expresiones para planes y plazos",
+     "prompt": "Don't ___ your medical checkup again. Go this week!",
+     "options": [
+      "put off",
+      "call for",
+      "make it",
+      "be up for"
+     ],
+     "answer": "put off",
+     "explanation": "Put off = postergar."
+    }
+   ]
+  },
+  {
+   "id": "b2-u2-l2",
+   "title": "Plazos y compromisos",
+   "topic": "work",
+   "words": [
+    {
+     "id": "b2-u2-l2-w1",
+     "en": "meet the deadline",
+     "es": "cumplir el plazo",
+     "example": {
+      "en": "We'll need more people to {meet the deadline}.",
+      "es": "Vamos a necesitar más gente para cumplir el plazo."
+     }
+    },
+    {
+     "id": "b2-u2-l2-w2",
+     "en": "due",
+     "es": "con fecha de entrega para",
+     "example": {
+      "en": "The report is {due} on Friday.",
+      "es": "El informe se entrega el viernes."
+     }
+    },
+    {
+     "id": "b2-u2-l2-w3",
+     "en": "hand over",
+     "es": "entregar, traspasar",
+     "example": {
+      "en": "We'll {hand over} the area on Monday.",
+      "es": "Vamos a entregar el área el lunes."
+     }
+    },
+    {
+     "id": "b2-u2-l2-w4",
+     "en": "bring forward",
+     "es": "adelantar una fecha",
+     "example": {
+      "en": "They've {brought forward} the meeting to Tuesday.",
+      "es": "Adelantaron la reunión al martes."
+     }
+    },
+    {
+     "id": "b2-u2-l2-w5",
+     "en": "in charge of",
+     "es": "a cargo de",
+     "example": {
+      "en": "Who's {in charge of} the night shift?",
+      "es": "¿Quién está a cargo del turno de noche?"
+     }
+    }
+   ],
+   "tip": {
+    "title": "By no es lo mismo que until",
+    "text": "By + fecha: a más tardar ese día (plazo). Until + fecha: la acción continúa hasta ese día.",
+    "examples": [
+     {
+      "en": "I'll finish it by Friday.",
+      "es": "Lo termino a más tardar el viernes."
+     },
+     {
+      "en": "I'll be here until Friday.",
+      "es": "Voy a estar aquí hasta el viernes."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u2-l2-lis",
+    "audio": [
+     "Can you send me the cost report by Thursday?",
+     "Thursday's tight. I can give you a draft on Thursday and the final version on Monday morning."
+    ],
+    "prompt": "When will the final report be ready?",
+    "options": [
+     "On Monday",
+     "On Thursday",
+     "On Friday",
+     "On Wednesday"
+    ],
+    "answer": "On Monday",
+    "explanation": "«The final version on Monday morning»: el jueves solo entrega un borrador."
+   },
+   "speak": [
+    {
+     "id": "b2-u2-l2-s1",
+     "en": "When do you need it by?",
+     "es": "¿Para cuándo lo necesitas?"
+    },
+    {
+     "id": "b2-u2-l2-s2",
+     "en": "I'll get it to you by Thursday at the latest.",
+     "es": "Te lo entrego a más tardar el jueves."
+    },
+    {
+     "id": "b2-u2-l2-s3",
+     "en": "I'm afraid we won't meet the deadline.",
+     "es": "Me temo que no vamos a cumplir el plazo."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u2-l2-q1",
+     "type": "mcq",
+     "focus": "Expresiones para planes y plazos",
+     "prompt": "Please send me the figures ___ noon. I need them for the one o'clock meeting.",
+     "options": [
+      "by",
+      "until",
+      "since",
+      "during"
+     ],
+     "answer": "by",
+     "explanation": "By = a más tardar. Until indicaría que la acción continúa."
+    },
+    {
+     "id": "b2-u2-l2-q2",
+     "type": "cloze",
+     "focus": "Expresiones para planes y plazos",
+     "prompt": "The office is open ___ six; after that, nobody is there.",
+     "es": "La oficina está abierta hasta las seis; después no hay nadie.",
+     "accept": [
+      "until",
+      "till"
+     ],
+     "explanation": "Until = hasta: la situación continúa y termina a las seis."
+    },
+    {
+     "id": "b2-u2-l2-q3",
+     "type": "order",
+     "focus": "Expresiones para planes y plazos",
+     "es": "¿Quién está a cargo del informe de seguridad?",
+     "answer": "Who is in charge of the safety report?",
+     "accept": [],
+     "explanation": "In charge of = a cargo de."
+    },
+    {
+     "id": "b2-u2-l2-q4",
+     "type": "translate",
+     "focus": "Expresiones para planes y plazos",
+     "es": "El informe se entrega el lunes.",
+     "hint": "due",
+     "accept": [
+      "The report is due on Monday",
+      "The report is due Monday"
+     ],
+     "explanation": "Be due + día = tener entrega ese día."
+    },
+    {
+     "id": "b2-u2-l2-q5",
+     "type": "dictation",
+     "focus": "Expresiones para planes y plazos",
+     "audio": "They've brought the meeting forward to Tuesday.",
+     "es": "Adelantaron la reunión al martes.",
+     "accept": [
+      "They've brought the meeting forward to Tuesday."
+     ],
+     "explanation": "Bring forward también se puede separar."
+    }
+   ]
+  },
+  {
+   "id": "b2-u2-l3",
+   "title": "El futuro cercano",
+   "topic": "general",
+   "words": [
+    {
+     "id": "b2-u2-l3-w1",
+     "en": "by then",
+     "es": "para entonces",
+     "example": {
+      "en": "Call me at nine; I'll be home {by then}.",
+      "es": "Llámame a las nueve; para entonces ya voy a estar en casa."
+     }
+    },
+    {
+     "id": "b2-u2-l3-w2",
+     "en": "sooner or later",
+     "es": "tarde o temprano",
+     "example": {
+      "en": "{Sooner or later}, you'll have to decide.",
+      "es": "Tarde o temprano vas a tener que decidir."
+     }
+    },
+    {
+     "id": "b2-u2-l3-w3",
+     "en": "save up",
+     "es": "ahorrar",
+     "example": {
+      "en": "We're {saving up} for a trip to Japan.",
+      "es": "Estamos ahorrando para un viaje a Japón."
+     }
+    },
+    {
+     "id": "b2-u2-l3-w4",
+     "en": "retire",
+     "es": "jubilarse",
+     "example": {
+      "en": "My mother is going to {retire} next year.",
+      "es": "Mi mamá se va a jubilar el próximo año."
+     }
+    },
+    {
+     "id": "b2-u2-l3-w5",
+     "en": "in the long run",
+     "es": "a la larga",
+     "example": {
+      "en": "Good shoes are cheaper {in the long run}.",
+      "es": "Los buenos zapatos salen más baratos a la larga."
+     }
+    }
+   ],
+   "tip": {
+    "title": "Will be doing y will have done",
+    "text": "Will be + -ing: algo que estará en curso en un momento futuro. Will have + participio: algo que ya estará terminado para ese momento.",
+    "examples": [
+     {
+      "en": "At ten, I'll be flying to Lima.",
+      "es": "A las diez voy a ir volando a Lima."
+     },
+     {
+      "en": "By ten, I'll have landed.",
+      "es": "Para las diez ya voy a haber aterrizado."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u2-l3-lis",
+    "audio": "This time next week, I'll be lying on a beach in Brazil. I'll have finished all my exams by then, so I won't have to think about anything.",
+    "prompt": "What will the speaker be doing next week?",
+    "options": [
+     "Relaxing on vacation",
+     "Taking her exams",
+     "Studying in Brazil",
+     "Working at a hotel"
+    ],
+    "answer": "Relaxing on vacation",
+    "explanation": "«I'll be lying on a beach»: va a estar de vacaciones; para entonces ya terminó los exámenes."
+   },
+   "speak": [
+    {
+     "id": "b2-u2-l3-s1",
+     "en": "This time tomorrow, I'll be driving to the coast.",
+     "es": "Mañana a esta hora voy a ir manejando a la costa."
+    },
+    {
+     "id": "b2-u2-l3-s2",
+     "en": "By December, we'll have saved enough money.",
+     "es": "Para diciembre ya vamos a haber ahorrado suficiente."
+    },
+    {
+     "id": "b2-u2-l3-s3",
+     "en": "Sooner or later, it will pay off.",
+     "es": "Tarde o temprano va a valer la pena."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u2-l3-q1",
+     "type": "mcq",
+     "focus": "Futuro continuo y futuro perfecto",
+     "prompt": "Don't call me at eight. I ___ dinner with my parents.",
+     "options": [
+      "'ll be having",
+      "'ll have had",
+      "have had",
+      "had"
+     ],
+     "answer": "'ll be having",
+     "explanation": "A las ocho la cena estará en curso: will be + -ing."
+    },
+    {
+     "id": "b2-u2-l3-q2",
+     "type": "cloze",
+     "focus": "Futuro continuo y futuro perfecto",
+     "prompt": "By the end of the year, she will have ___ (write) two books.",
+     "accept": [
+      "written"
+     ],
+     "explanation": "Will have + participio: written."
+    },
+    {
+     "id": "b2-u2-l3-q3",
+     "type": "order",
+     "focus": "Futuro continuo y futuro perfecto",
+     "es": "Para entonces ya habremos terminado la cocina.",
+     "answer": "We will have finished the kitchen by then.",
+     "accept": [
+      "By then we will have finished the kitchen"
+     ],
+     "explanation": "By then + will have + participio."
+    },
+    {
+     "id": "b2-u2-l3-q4",
+     "type": "translate",
+     "focus": "Futuro continuo y futuro perfecto",
+     "es": "Mañana a esta hora estaré trabajando.",
+     "hint": "this time tomorrow · work",
+     "accept": [
+      "This time tomorrow I will be working",
+      "I will be working this time tomorrow",
+      "At this time tomorrow I will be working"
+     ],
+     "explanation": "Acción en curso en un momento futuro: will be working."
+    },
+    {
+     "id": "b2-u2-l3-q5",
+     "type": "cloze",
+     "focus": "Futuro continuo y futuro perfecto",
+     "prompt": "In June, I will ___ been living here for ten years.",
+     "es": "En junio voy a llevar diez años viviendo aquí.",
+     "accept": [
+      "have"
+     ],
+     "explanation": "Will have been + -ing: cuánto tiempo llevará algo en ese momento."
+    }
+   ]
+  },
+  {
+   "id": "b2-u2-l4",
+   "title": "Predicciones",
+   "topic": "general",
+   "words": [
+    {
+     "id": "b2-u2-l4-w1",
+     "en": "likely to",
+     "es": "probable que",
+     "example": {
+      "en": "It's {likely to} rain this afternoon.",
+      "es": "Es probable que llueva esta tarde."
+     }
+    },
+    {
+     "id": "b2-u2-l4-w2",
+     "en": "bound to",
+     "es": "seguro que (va a pasar)",
+     "example": {
+      "en": "There's {bound to} be traffic at six.",
+      "es": "Seguro que va a haber taco a las seis."
+     }
+    },
+    {
+     "id": "b2-u2-l4-w3",
+     "en": "run out of",
+     "es": "quedarse sin",
+     "example": {
+      "en": "We're going to {run out of} milk.",
+      "es": "Nos vamos a quedar sin leche."
+     }
+    },
+    {
+     "id": "b2-u2-l4-w4",
+     "en": "just in case",
+     "es": "por si acaso",
+     "example": {
+      "en": "Take a jacket, {just in case}.",
+      "es": "Lleva una chaqueta, por si acaso."
+     }
+    },
+    {
+     "id": "b2-u2-l4-w5",
+     "en": "keep an eye on",
+     "es": "vigilar, estar atento a",
+     "example": {
+      "en": "Can you {keep an eye on} the kids?",
+      "es": "¿Puedes vigilar a los niños?"
+     }
+    }
+   ],
+   "tip": {
+    "title": "Qué tan seguro es",
+    "text": "Be bound to: casi seguro. Be likely to: probable. Might: posible. Be unlikely to: poco probable. Todos van seguidos del verbo en forma base.",
+    "examples": [
+     {
+      "en": "She's bound to be late.",
+      "es": "Seguro que va a llegar tarde."
+     },
+     {
+      "en": "They're unlikely to agree.",
+      "es": "Es poco probable que acepten."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u2-l4-lis",
+    "audio": [
+     "Do you think your team will win tonight?",
+     "Honestly? They're unlikely to. Half the players are injured. But you never know."
+    ],
+    "prompt": "What does the man think?",
+    "options": [
+     "His team will probably lose",
+     "His team will certainly win",
+     "The game will be canceled",
+     "The injured players will play"
+    ],
+    "answer": "His team will probably lose",
+    "explanation": "«They're unlikely to»: es poco probable que ganen."
+   },
+   "speak": [
+    {
+     "id": "b2-u2-l4-s1",
+     "en": "It's likely to get cold tonight.",
+     "es": "Es probable que haga frío esta noche."
+    },
+    {
+     "id": "b2-u2-l4-s2",
+     "en": "I'll take an umbrella, just in case.",
+     "es": "Voy a llevar un paraguas, por si acaso."
+    },
+    {
+     "id": "b2-u2-l4-s3",
+     "en": "We're bound to find parking on a Sunday.",
+     "es": "Seguro que encontramos estacionamiento un domingo."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u2-l4-q1",
+     "type": "mcq",
+     "focus": "Probabilidad (likely, bound to)",
+     "prompt": "He never studies, so he's ___ to pass the exam.",
+     "options": [
+      "unlikely",
+      "bound",
+      "likely",
+      "sure"
+     ],
+     "answer": "unlikely",
+     "explanation": "Si nunca estudia, es poco probable que apruebe: unlikely to."
+    },
+    {
+     "id": "b2-u2-l4-q2",
+     "type": "cloze",
+     "focus": "Probabilidad (likely, bound to)",
+     "prompt": "Prices are likely ___ (go) up next year.",
+     "accept": [
+      "to go"
+     ],
+     "explanation": "Likely va seguido de to + verbo."
+    },
+    {
+     "id": "b2-u2-l4-q3",
+     "type": "order",
+     "focus": "Expresiones para planes y plazos",
+     "es": "Estamos a punto de quedarnos sin bencina.",
+     "answer": "We are about to run out of gas.",
+     "accept": [],
+     "explanation": "Be about to = estar a punto de. Run out of = quedarse sin."
+    },
+    {
+     "id": "b2-u2-l4-q4",
+     "type": "translate",
+     "focus": "Probabilidad (likely, bound to)",
+     "es": "Es probable que llueva mañana.",
+     "hint": "likely",
+     "accept": [
+      "It is likely to rain tomorrow",
+      "It is likely that it will rain tomorrow",
+      "It is likely it will rain tomorrow",
+      "Tomorrow it is likely to rain"
+     ],
+     "explanation": "It is likely to + verbo."
+    },
+    {
+     "id": "b2-u2-l4-q5",
+     "type": "mcq",
+     "focus": "Expresiones para planes y plazos",
+     "prompt": "Bring some cash, ___ they don't take cards.",
+     "options": [
+      "in case",
+      "unless",
+      "as soon as",
+      "by then"
+     ],
+     "answer": "in case",
+     "explanation": "In case = por si."
+    }
+   ]
+  },
+  {
+   "id": "b2-u2-l5",
+   "title": "Planificar la semana",
+   "topic": "work",
+   "words": [
+    {
+     "id": "b2-u2-l5-w1",
+     "en": "workload",
+     "es": "carga de trabajo",
+     "example": {
+      "en": "The {workload} is heavier in December.",
+      "es": "La carga de trabajo es mayor en diciembre."
+     }
+    },
+    {
+     "id": "b2-u2-l5-w2",
+     "en": "allow for",
+     "es": "considerar, dejar margen para",
+     "example": {
+      "en": "The plan {allows for} two days of bad weather.",
+      "es": "El plan deja margen para dos días de mal tiempo."
+     }
+    },
+    {
+     "id": "b2-u2-l5-w3",
+     "en": "set aside",
+     "es": "reservar (tiempo o dinero)",
+     "example": {
+      "en": "Let's {set aside} an hour for the review.",
+      "es": "Reservemos una hora para la revisión."
+     }
+    },
+    {
+     "id": "b2-u2-l5-w4",
+     "en": "bottleneck",
+     "es": "cuello de botella",
+     "example": {
+      "en": "The crusher is the main {bottleneck} right now.",
+      "es": "El chancador es el principal cuello de botella en este momento."
+     }
+    },
+    {
+     "id": "b2-u2-l5-w5",
+     "en": "as soon as",
+     "es": "tan pronto como",
+     "example": {
+      "en": "I'll call you {as soon as} the truck arrives.",
+      "es": "Te llamo tan pronto como llegue el camión."
+     }
+    }
+   ],
+   "tip": {
+    "title": "When, until y as soon as",
+    "text": "Después de when, until, before, after y as soon as, el futuro se expresa en presente. El will va en la otra parte de la frase.",
+    "examples": [
+     {
+      "en": "We'll start when the crane arrives.",
+      "es": "Vamos a empezar cuando llegue la grúa."
+     },
+     {
+      "en": "Don't move until I tell you.",
+      "es": "No te muevas hasta que te diga."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u2-l5-lis",
+    "audio": "Next week will be busy. We'll be installing the conveyor on Monday and Tuesday. As soon as that's done, the electricians can start. I've allowed for one extra day, just in case the parts arrive late.",
+    "prompt": "When can the electricians begin?",
+    "options": [
+     "After the conveyor is installed",
+     "On Monday morning",
+     "Before the parts arrive",
+     "At the end of the month"
+    ],
+    "answer": "After the conveyor is installed",
+    "explanation": "«As soon as that's done, the electricians can start»: cuando terminen de instalar la correa."
+   },
+   "speak": [
+    {
+     "id": "b2-u2-l5-s1",
+     "en": "We'll start as soon as the area is clear.",
+     "es": "Vamos a empezar tan pronto como el área esté despejada."
+    },
+    {
+     "id": "b2-u2-l5-s2",
+     "en": "Let's set aside half an hour for questions.",
+     "es": "Reservemos media hora para preguntas."
+    },
+    {
+     "id": "b2-u2-l5-s3",
+     "en": "The plan doesn't allow for any delays.",
+     "es": "El plan no deja margen para atrasos."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u2-l5-q1",
+     "type": "mcq",
+     "focus": "when / until / as soon as + presente",
+     "prompt": "We'll restart the plant when the power ___ back.",
+     "options": [
+      "comes",
+      "will come",
+      "came",
+      "is going to come"
+     ],
+     "answer": "comes",
+     "explanation": "Después de when con sentido futuro va presente: comes."
+    },
+    {
+     "id": "b2-u2-l5-q2",
+     "type": "cloze",
+     "focus": "when / until / as soon as + presente",
+     "prompt": "I'll let you know as soon as I ___ (get) the results.",
+     "accept": [
+      "get",
+      "have got",
+      "have gotten"
+     ],
+     "explanation": "As soon as + presente, aunque hable del futuro."
+    },
+    {
+     "id": "b2-u2-l5-q3",
+     "type": "order",
+     "focus": "when / until / as soon as + presente",
+     "es": "No nos iremos hasta que la inspección esté terminada.",
+     "answer": "We will not leave until the inspection is finished.",
+     "accept": [
+      "Until the inspection is finished we will not leave"
+     ],
+     "explanation": "Until + presente. El will va en la otra parte."
+    },
+    {
+     "id": "b2-u2-l5-q4",
+     "type": "translate",
+     "focus": "when / until / as soon as + presente",
+     "es": "Te llamaré cuando llegue.",
+     "hint": "call · get there",
+     "accept": [
+      "I will call you when I get there",
+      "When I get there I will call you",
+      "I will call you when I arrive",
+      "When I arrive I will call you"
+     ],
+     "explanation": "When I get there, no «when I will get there»."
+    },
+    {
+     "id": "b2-u2-l5-q5",
+     "type": "dictation",
+     "focus": "Expresiones para planes y plazos",
+     "audio": "We've set aside two hours for the safety training.",
+     "es": "Hemos reservado dos horas para la capacitación de seguridad.",
+     "accept": [
+      "We've set aside two hours for the safety training."
+     ],
+     "explanation": "Set aside = reservar. El participio de set es igual: set."
+    }
+   ]
+  }
+ ],
+ "control": [
+  {
+   "id": "b2-u2-c1",
+   "type": "mcq",
+   "focus": "Formas de futuro",
+   "prompt": "I've already bought the tickets. We ___ to Mendoza on Friday.",
+   "options": [
+    "'re flying",
+    "'ll fly maybe",
+    "fly usually",
+    "flew"
+   ],
+   "answer": "'re flying",
+   "explanation": "Es un plan ya acordado: presente continuo."
+  },
+  {
+   "id": "b2-u2-c2",
+   "type": "mcq",
+   "focus": "when / until / as soon as + presente",
+   "prompt": "Please wait here until the supervisor ___.",
+   "options": [
+    "arrives",
+    "will arrive",
+    "arrived",
+    "is going to arrive"
+   ],
+   "answer": "arrives",
+   "explanation": "Until + presente."
+  },
+  {
+   "id": "b2-u2-c3",
+   "type": "cloze",
+   "focus": "Futuro continuo y futuro perfecto",
+   "prompt": "By 2030, they will have ___ (build) three new stations.",
+   "accept": [
+    "built"
+   ],
+   "explanation": "Will have + participio: built."
+  },
+  {
+   "id": "b2-u2-c4",
+   "type": "cloze",
+   "focus": "Futuro continuo y futuro perfecto",
+   "prompt": "At noon tomorrow, we will be ___ (have) lunch with the client.",
+   "accept": [
+    "having"
+   ],
+   "explanation": "Will be + -ing para algo en curso."
+  },
+  {
+   "id": "b2-u2-c5",
+   "type": "order",
+   "focus": "Probabilidad (likely, bound to)",
+   "es": "Es poco probable que cambie sus planes.",
+   "answer": "She is unlikely to change her plans.",
+   "accept": [],
+   "explanation": "Be unlikely to + verbo."
+  },
+  {
+   "id": "b2-u2-c6",
+   "type": "translate",
+   "focus": "Expresiones para planes y plazos",
+   "es": "Nos quedamos sin café.",
+   "hint": "run out of (pasado)",
+   "accept": [
+    "We ran out of coffee",
+    "We have run out of coffee"
+   ],
+   "explanation": "Run out of = quedarse sin. Pasado: ran out of."
+  },
+  {
+   "id": "b2-u2-c7",
+   "type": "dictation",
+   "focus": "Expresiones para planes y plazos",
+   "audio": "I'm afraid I can't make it on Thursday.",
+   "es": "Me temo que no puedo ir el jueves.",
+   "accept": [
+    "I'm afraid I can't make it on Thursday."
+   ],
+   "explanation": "Can't make it = no poder ir."
+  },
+  {
+   "id": "b2-u2-c8",
+   "type": "mcq",
+   "focus": "Expresiones para planes y plazos",
+   "prompt": "The invoice must be paid ___ the end of the month.",
+   "options": [
+    "by",
+    "until",
+    "while",
+    "for"
+   ],
+   "answer": "by",
+   "explanation": "By = a más tardar en esa fecha."
+  }
+ ]
+}

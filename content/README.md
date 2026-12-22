@@ -68,4 +68,30 @@ Reglas de calidad: una sola respuesta correcta, distractores plausibles, nada de
 `speaking` y `writing`, cada uno con `title` y `levels`: exactamente 3 frases «Puedo…»
 por nivel (A1 a C1), en español.
 
-Las unidades de la ruta y las sesiones diarias se documentarán aquí en las etapas (b) y (c).
+## Unidades: `units/<unidad>.json`
+
+Cada archivo es una unidad: `id`, `level`, `title`, 2 o 3 `objectives`, `grammar`, `situation`,
+de 3 a 5 `lessons` y un `control` de 8 preguntas (la app suma 4 palabras de la unidad).
+Se practican en el orden de `units` en `manifest.json`.
+
+Cada lección tiene `topic` (`general` o `work`) y:
+
+| Campo | Contenido |
+|---|---|
+| `words` | 5 palabras: `en`, `es` y `example` (`en` con la palabra entre llaves, `es`). |
+| `tip` | Gramática: `title`, `text` y `examples`. |
+| `listening` | `audio` (texto o lista de líneas), `prompt`, 4 `options`, `answer`, `explanation`. |
+| `speak` | 3 frases para repetir: `en` y `es`. |
+| `quiz` | 5 ejercicios. Los 2 primeros van en la parte A de la lección y los otros 3 en la B. |
+
+Tipos de ejercicio (todos con `id`, `focus` y `explanation`):
+
+| `type` | Campos |
+|---|---|
+| `mcq` | `prompt`, 4 `options`, `answer`. |
+| `cloze` | `prompt` con un `___` y el verbo entre paréntesis (o `es`), `accept`. |
+| `order` | `answer` (la app mezcla sus palabras), `es`, `accept` con otros órdenes válidos. |
+| `translate` | `es`, `hint` (palabras que debe usar), `accept` con todas las variantes válidas. |
+| `dictation` | `audio`, `es`, `accept`. |
+
+Los `id` no se cambian nunca: el repaso guardado en el teléfono depende de ellos.

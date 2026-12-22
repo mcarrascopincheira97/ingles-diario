@@ -1,21 +1,21 @@
-// Ajustes. En esta etapa: velocidad de voz y reinicio del progreso.
-// Duración, % de trabajo y respaldo llegan en las etapas (b) y (d).
+// Ajustes: duración de la sesión, velocidad de voz y reinicio del progreso.
 
 import { h, btn } from '../dom.js';
 import { DEFAULT_SETTINGS } from '../../db.js';
 
 export async function render(root, ctx) {
-  const rateButtons = [
-    ['normal', 'Normal'],
-    ['slow', 'Lenta'],
-  ].map(([value, label]) => {
-    const b = h('button', { type: 'button', class: 'option center', 'aria-pressed': String(ctx.settings.rate === value) }, label);
-    b.addEventListener('click', async () => {
-      await ctx.saveSettings({ rate: value });
-      rateButtons.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+  // Grupo de botones donde solo uno queda elegido.
+  function choices(key, options) {
+    const buttons = options.map(([value, label]) => {
+      const b = h('button', { type: 'button', class: 'option center', 'aria-pressed': String(ctx.settings[key] === value) }, label);
+      b.addEventListener('click', async () => {
+        await ctx.saveSettings({ [key]: value });
+        buttons.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      });
+      return b;
     });
-    return b;
-  });
+    return h('div', { class: 'segmented', role: 'group', 'aria-labelledby': `${key}-label` }, buttons);
+  }
 
   ctx.audio.preload('sample');
 
@@ -39,8 +39,12 @@ export async function render(root, ctx) {
     h('div', { class: 'screen-body' },
       h('h1', { tabindex: -1 }, 'Ajustes'),
 
+      h('h2', { id: 'duration-label' }, 'Duración de la sesión'),
+      choices('duration', [[5, '5 min'], [8, '8 min'], [15, '15 min']]),
+      h('p', { class: 'muted small', style: 'margin-top:8px' }, 'Se aplica desde la próxima sesión que empieces.'),
+
       h('h2', { id: 'rate-label' }, 'Velocidad de la voz'),
-      h('div', { class: 'segmented', role: 'group', 'aria-labelledby': 'rate-label' }, rateButtons),
+      choices('rate', [['normal', 'Normal'], ['slow', 'Lenta']]),
       h('p', { class: 'muted small', style: 'margin-top:8px' }, 'El test de nivel siempre usa velocidad normal.'),
       btn('Probar la voz', () => ctx.audio.play('sample', { rate: ctx.settings.rate }), 'secondary', { style: 'margin-top:12px' }),
 

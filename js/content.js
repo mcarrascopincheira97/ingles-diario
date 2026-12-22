@@ -1,3 +1,5 @@
+import { indexUnits } from './core/session.js';
+
 // Carga del contenido JSON (desde la caché del service worker si no hay red).
 
 async function json(path) {
@@ -21,5 +23,6 @@ export async function loadContent() {
     itemsById: new Map(placement.items.map((i) => [i.id, i])),
     selfassess: await json(`content/${manifest.selfassess}`),
     audio: await json('audio/index.json'),
+    index: indexUnits(await Promise.all(manifest.units.map((f) => json(`content/${f}`)))),
   };
 }

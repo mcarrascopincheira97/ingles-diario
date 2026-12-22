@@ -1,0 +1,906 @@
+{
+ "id": "b2-u1",
+ "level": "B2",
+ "title": "Contar experiencias y avances",
+ "objectives": [
+  "Ponerte al día con alguien y contar qué has estado haciendo.",
+  "Contar una historia ordenando bien los hechos.",
+  "Dar un reporte corto de avance en el trabajo."
+ ],
+ "grammar": "Present perfect simple y continuo, pasado simple y past perfect",
+ "situation": "Contarle a un amigo cómo va tu vida y a tu equipo cómo va el proyecto.",
+ "lessons": [
+  {
+   "id": "b2-u1-l1",
+   "title": "Ponerse al día",
+   "topic": "general",
+   "words": [
+    {
+     "id": "b2-u1-l1-w1",
+     "en": "catch up",
+     "es": "ponerse al día",
+     "example": {
+      "en": "Let's have lunch and {catch up}.",
+      "es": "Almorcemos y pongámonos al día."
+     }
+    },
+    {
+     "id": "b2-u1-l1-w2",
+     "en": "lately",
+     "es": "últimamente",
+     "example": {
+      "en": "I've been sleeping badly {lately}.",
+      "es": "Últimamente he estado durmiendo mal."
+     }
+    },
+    {
+     "id": "b2-u1-l1-w3",
+     "en": "get used to",
+     "es": "acostumbrarse a",
+     "example": {
+      "en": "It took me months to {get used to} the night shift.",
+      "es": "Me tomó meses acostumbrarme al turno de noche."
+     }
+    },
+    {
+     "id": "b2-u1-l1-w4",
+     "en": "settle in",
+     "es": "instalarse, adaptarse a un lugar nuevo",
+     "example": {
+      "en": "We moved last month and we're still {settling in}.",
+      "es": "Nos cambiamos el mes pasado y todavía nos estamos instalando."
+     }
+    },
+    {
+     "id": "b2-u1-l1-w5",
+     "en": "run into",
+     "es": "encontrarse por casualidad con",
+     "example": {
+      "en": "I {ran into} an old classmate at the airport.",
+      "es": "Me encontré por casualidad con un antiguo compañero en el aeropuerto."
+     }
+    }
+   ],
+   "tip": {
+    "title": "¿I have done o I have been doing?",
+    "text": "Usa have/has been + -ing para una actividad que empezó antes y sigue, o que explica cómo estás ahora. Usa have/has + participio para un resultado terminado o una cantidad.",
+    "examples": [
+     {
+      "en": "I've been reading that book.",
+      "es": "He estado leyendo ese libro (todavía no lo termino)."
+     },
+     {
+      "en": "I've read three chapters.",
+      "es": "He leído tres capítulos (cantidad)."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u1-l1-lis",
+    "audio": [
+     "I haven't seen you in ages! What have you been up to?",
+     "I've been studying for my driver's test, actually. I failed it twice, so I'm taking it seriously this time."
+    ],
+    "prompt": "What has the man been doing?",
+    "options": [
+     "Preparing for a driving test",
+     "Teaching people to drive",
+     "Looking for a used car",
+     "Working as a driver"
+    ],
+    "answer": "Preparing for a driving test",
+    "explanation": "«I've been studying for my driver's test»: se ha estado preparando para el examen de conducir."
+   },
+   "speak": [
+    {
+     "id": "b2-u1-l1-s1",
+     "en": "What have you been up to lately?",
+     "es": "¿En qué has estado últimamente?"
+    },
+    {
+     "id": "b2-u1-l1-s2",
+     "en": "I've been meaning to call you for weeks.",
+     "es": "Hace semanas que quería llamarte."
+    },
+    {
+     "id": "b2-u1-l1-s3",
+     "en": "I'm still getting used to the new schedule.",
+     "es": "Todavía me estoy acostumbrando al nuevo horario."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u1-l1-q1",
+     "type": "mcq",
+     "focus": "Present perfect simple y continuo",
+     "prompt": "I ___ three emails so far this morning.",
+     "options": [
+      "have written",
+      "have been writing",
+      "write",
+      "am writing"
+     ],
+     "answer": "have written",
+     "explanation": "Hay una cantidad terminada (three emails), así que va have + participio."
+    },
+    {
+     "id": "b2-u1-l1-q2",
+     "type": "cloze",
+     "focus": "Present perfect simple y continuo",
+     "prompt": "She ___ (study) English since March, and she still goes to class twice a week.",
+     "accept": [
+      "has been studying",
+      "has studied"
+     ],
+     "explanation": "Empezó en marzo y sigue: has been studying es lo más natural."
+    },
+    {
+     "id": "b2-u1-l1-q3",
+     "type": "order",
+     "focus": "Present perfect simple y continuo",
+     "es": "¿Cuánto tiempo llevas viviendo aquí?",
+     "answer": "How long have you been living here?",
+     "accept": [],
+     "explanation": "«Llevar + gerundio» se dice con have been + -ing."
+    },
+    {
+     "id": "b2-u1-l1-q4",
+     "type": "translate",
+     "focus": "Present perfect simple y continuo",
+     "es": "Últimamente he estado durmiendo mal.",
+     "hint": "sleep badly · lately",
+     "accept": [
+      "I have been sleeping badly lately",
+      "Lately I have been sleeping badly",
+      "I have been sleeping poorly lately",
+      "Lately I have been sleeping poorly"
+     ],
+     "explanation": "Es una situación que se repite hasta ahora: have been + -ing."
+    },
+    {
+     "id": "b2-u1-l1-q5",
+     "type": "cloze",
+     "focus": "used to / be used to",
+     "prompt": "It took me a while to get used to ___ (wake) up at five.",
+     "accept": [
+      "waking"
+     ],
+     "explanation": "Después de get used to, el verbo va con -ing."
+    }
+   ]
+  },
+  {
+   "id": "b2-u1-l2",
+   "title": "Reportar el avance",
+   "topic": "work",
+   "words": [
+    {
+     "id": "b2-u1-l2-w1",
+     "en": "so far",
+     "es": "hasta ahora",
+     "example": {
+      "en": "We've finished two of the five platforms {so far}.",
+      "es": "Hasta ahora hemos terminado dos de las cinco plataformas."
+     }
+    },
+    {
+     "id": "b2-u1-l2-w2",
+     "en": "ahead of schedule",
+     "es": "adelantado respecto al programa",
+     "example": {
+      "en": "The excavation is a week {ahead of schedule}.",
+      "es": "La excavación va una semana adelantada respecto al programa."
+     }
+    },
+    {
+     "id": "b2-u1-l2-w3",
+     "en": "fall behind",
+     "es": "atrasarse",
+     "example": {
+      "en": "If it rains again, we'll {fall behind}.",
+      "es": "Si vuelve a llover, nos vamos a atrasar."
+     }
+    },
+    {
+     "id": "b2-u1-l2-w4",
+     "en": "on track",
+     "es": "bien encaminado, según lo previsto",
+     "example": {
+      "en": "The project is {on track} to finish in May.",
+      "es": "El proyecto va bien encaminado para terminar en mayo."
+     }
+    },
+    {
+     "id": "b2-u1-l2-w5",
+     "en": "wrap up",
+     "es": "cerrar, terminar algo",
+     "example": {
+      "en": "Let's {wrap up} the report before lunch.",
+      "es": "Cerremos el informe antes de almuerzo."
+     }
+    }
+   ],
+   "tip": {
+    "title": "¿Pasado simple o present perfect?",
+    "text": "Con un momento terminado (yesterday, last week, in May) usa pasado simple. Con un período que sigue abierto (so far, this week, since Monday) usa present perfect.",
+    "examples": [
+     {
+      "en": "We poured forty cubic meters yesterday.",
+      "es": "Ayer vaciamos cuarenta metros cúbicos."
+     },
+     {
+      "en": "We've poured two hundred cubic meters this week.",
+      "es": "Esta semana hemos vaciado doscientos metros cúbicos."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u1-l2-lis",
+    "audio": [
+     "How's the concrete work going?",
+     "We've poured about sixty percent, but we've been waiting for the new pump since Tuesday."
+    ],
+    "prompt": "What is slowing the work down?",
+    "options": [
+     "A pump that hasn't arrived",
+     "A lack of workers",
+     "Bad weather",
+     "A design change"
+    ],
+    "answer": "A pump that hasn't arrived",
+    "explanation": "«We've been waiting for the new pump since Tuesday»: esperan la bomba desde el martes."
+   },
+   "speak": [
+    {
+     "id": "b2-u1-l2-s1",
+     "en": "We're slightly ahead of schedule this week.",
+     "es": "Esta semana vamos un poco adelantados."
+    },
+    {
+     "id": "b2-u1-l2-s2",
+     "en": "So far, we've completed sixty percent of the work.",
+     "es": "Hasta ahora hemos completado el sesenta por ciento del trabajo."
+    },
+    {
+     "id": "b2-u1-l2-s3",
+     "en": "We've fallen behind because of the rain.",
+     "es": "Nos hemos atrasado por la lluvia."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u1-l2-q1",
+     "type": "mcq",
+     "focus": "Pasado simple o present perfect",
+     "prompt": "The crew ___ the last section yesterday.",
+     "options": [
+      "finished",
+      "has finished",
+      "has been finishing",
+      "finishes"
+     ],
+     "answer": "finished",
+     "explanation": "Yesterday es un momento terminado: pasado simple."
+    },
+    {
+     "id": "b2-u1-l2-q2",
+     "type": "cloze",
+     "focus": "Pasado simple o present perfect",
+     "prompt": "We ___ (move) fifty thousand tons so far this week.",
+     "accept": [
+      "have moved"
+     ],
+     "explanation": "So far this week: el período sigue abierto, así que va present perfect."
+    },
+    {
+     "id": "b2-u1-l2-q3",
+     "type": "order",
+     "focus": "Present perfect simple y continuo",
+     "es": "Llevamos esperando los repuestos desde el lunes.",
+     "answer": "We have been waiting for the parts since Monday.",
+     "accept": [
+      "Since Monday we have been waiting for the parts"
+     ],
+     "explanation": "Algo que empezó el lunes y sigue: have been waiting."
+    },
+    {
+     "id": "b2-u1-l2-q4",
+     "type": "translate",
+     "focus": "Pasado simple o present perfect",
+     "es": "Hasta ahora hemos terminado tres informes.",
+     "hint": "so far · finish · reports",
+     "accept": [
+      "So far we have finished three reports",
+      "We have finished three reports so far",
+      "So far we have completed three reports",
+      "We have completed three reports so far"
+     ],
+     "explanation": "So far puede ir al principio o al final, con present perfect."
+    },
+    {
+     "id": "b2-u1-l2-q5",
+     "type": "cloze",
+     "focus": "Present perfect simple y continuo",
+     "prompt": "How long ___ the pump been out of service?",
+     "es": "¿Cuánto tiempo lleva la bomba fuera de servicio?",
+     "accept": [
+      "has"
+     ],
+     "explanation": "The pump es singular: has. La pregunta es has + sujeto + been."
+    }
+   ]
+  },
+  {
+   "id": "b2-u1-l3",
+   "title": "Contar una historia",
+   "topic": "general",
+   "words": [
+    {
+     "id": "b2-u1-l3-w1",
+     "en": "out of the blue",
+     "es": "de repente, sin aviso",
+     "example": {
+      "en": "She called me {out of the blue} after ten years.",
+      "es": "Me llamó de repente después de diez años."
+     }
+    },
+    {
+     "id": "b2-u1-l3-w2",
+     "en": "end up",
+     "es": "terminar en una situación que no planeabas",
+     "example": {
+      "en": "We missed the bus and {ended up} walking home.",
+      "es": "Perdimos el bus y terminamos caminando a casa."
+     }
+    },
+    {
+     "id": "b2-u1-l3-w3",
+     "en": "at first",
+     "es": "al principio",
+     "example": {
+      "en": "{At first} I didn't like the city, but now I love it.",
+      "es": "Al principio no me gustaba la ciudad, pero ahora me encanta."
+     }
+    },
+    {
+     "id": "b2-u1-l3-w4",
+     "en": "turn out",
+     "es": "resultar ser",
+     "example": {
+      "en": "The shortcut {turned out} to be a dead end.",
+      "es": "El atajo resultó ser un callejón sin salida."
+     }
+    },
+    {
+     "id": "b2-u1-l3-w5",
+     "en": "by the time",
+     "es": "para cuando",
+     "example": {
+      "en": "{By the time} we arrived, the movie had started.",
+      "es": "Para cuando llegamos, la película había empezado."
+     }
+    }
+   ],
+   "tip": {
+    "title": "El pasado antes del pasado",
+    "text": "Usa had + participio para lo que ocurrió antes de otro momento del pasado. Así queda claro qué pasó primero.",
+    "examples": [
+     {
+      "en": "When I got to the station, the train had left.",
+      "es": "Cuando llegué a la estación, el tren ya se había ido."
+     },
+     {
+      "en": "I was tired because I hadn't slept.",
+      "es": "Andaba con sueño porque no había dormido."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u1-l3-lis",
+    "audio": "We'd booked a hotel near the beach, but when we got there, they'd given our room to someone else. We ended up staying with a friend, and honestly, it was better.",
+    "prompt": "Where did they sleep in the end?",
+    "options": [
+     "At a friend's place",
+     "At the hotel they had booked",
+     "In a different hotel",
+     "In their car"
+    ],
+    "answer": "At a friend's place",
+    "explanation": "«We ended up staying with a friend»: terminaron quedándose donde un amigo."
+   },
+   "speak": [
+    {
+     "id": "b2-u1-l3-s1",
+     "en": "You won't believe what happened to me.",
+     "es": "No vas a creer lo que me pasó."
+    },
+    {
+     "id": "b2-u1-l3-s2",
+     "en": "By the time I got there, everyone had left.",
+     "es": "Para cuando llegué, todos se habían ido."
+    },
+    {
+     "id": "b2-u1-l3-s3",
+     "en": "It turned out to be a great trip.",
+     "es": "Resultó ser un gran viaje."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u1-l3-q1",
+     "type": "mcq",
+     "focus": "Past perfect",
+     "prompt": "When we got to the theater, the play ___, so we missed the beginning.",
+     "options": [
+      "had already started",
+      "has already started",
+      "already starts",
+      "is already starting"
+     ],
+     "answer": "had already started",
+     "explanation": "La obra empezó antes de que llegaran: had + participio."
+    },
+    {
+     "id": "b2-u1-l3-q2",
+     "type": "cloze",
+     "focus": "Past perfect",
+     "prompt": "I couldn't get in because I ___ (leave) my keys at the office.",
+     "accept": [
+      "had left",
+      "left"
+     ],
+     "explanation": "Dejó las llaves antes de intentar entrar: had left es lo más preciso."
+    },
+    {
+     "id": "b2-u1-l3-q3",
+     "type": "order",
+     "focus": "Past perfect",
+     "es": "Para cuando llegamos, la comida se había acabado.",
+     "answer": "By the time we arrived the food had run out.",
+     "accept": [
+      "The food had run out by the time we arrived"
+     ],
+     "explanation": "By the time + pasado simple, y had + participio para lo anterior."
+    },
+    {
+     "id": "b2-u1-l3-q4",
+     "type": "translate",
+     "focus": "Expresiones para contar avances",
+     "es": "Al principio no me gustaba mi trabajo.",
+     "hint": "at first · my job",
+     "accept": [
+      "At first I did not like my job",
+      "I did not like my job at first",
+      "At first I didn't enjoy my job",
+      "I didn't enjoy my job at first"
+     ],
+     "explanation": "At first = al principio (y después cambió)."
+    },
+    {
+     "id": "b2-u1-l3-q5",
+     "type": "mcq",
+     "focus": "Expresiones para contar avances",
+     "prompt": "The meeting ___ to be a waste of time.",
+     "options": [
+      "turned out",
+      "ended up",
+      "ran into",
+      "caught up"
+     ],
+     "answer": "turned out",
+     "explanation": "Turn out to be = resultar ser. Con end up iría -ing: ended up being."
+    }
+   ]
+  },
+  {
+   "id": "b2-u1-l4",
+   "title": "Cambios en tu vida",
+   "topic": "general",
+   "words": [
+    {
+     "id": "b2-u1-l4-w1",
+     "en": "give up",
+     "es": "dejar un hábito, rendirse",
+     "example": {
+      "en": "My dad {gave up} smoking last year.",
+      "es": "Mi papá dejó de fumar el año pasado."
+     }
+    },
+    {
+     "id": "b2-u1-l4-w2",
+     "en": "take up",
+     "es": "empezar un pasatiempo o deporte",
+     "example": {
+      "en": "I've {taken up} cycling to stay in shape.",
+      "es": "Empecé a andar en bicicleta para mantenerme en forma."
+     }
+    },
+    {
+     "id": "b2-u1-l4-w3",
+     "en": "used to",
+     "es": "solía, antes hacía algo",
+     "example": {
+      "en": "I {used to} live in the north.",
+      "es": "Antes vivía en el norte."
+     }
+    },
+    {
+     "id": "b2-u1-l4-w4",
+     "en": "get better at",
+     "es": "mejorar en algo",
+     "example": {
+      "en": "I'm {getting better at} cooking.",
+      "es": "Estoy mejorando en la cocina."
+     }
+    },
+    {
+     "id": "b2-u1-l4-w5",
+     "en": "look forward to",
+     "es": "esperar con ganas",
+     "example": {
+      "en": "I'm {looking forward to} the long weekend.",
+      "es": "Espero con ganas el fin de semana largo."
+     }
+    }
+   ],
+   "tip": {
+    "title": "Used to, be used to y get used to",
+    "text": "Used to + verbo: algo que hacías antes y ya no. Be used to + -ing: estar acostumbrado a algo. Get used to + -ing: acostumbrarse.",
+    "examples": [
+     {
+      "en": "I used to work nights.",
+      "es": "Antes trabajaba de noche."
+     },
+     {
+      "en": "I'm used to working nights.",
+      "es": "Tengo la costumbre de trabajar de noche."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u1-l4-lis",
+    "audio": [
+     "Do you still play soccer on Saturdays?",
+     "Not since my knee surgery. I've taken up swimming instead, and I actually sleep better now."
+    ],
+    "prompt": "Why did the man stop playing soccer?",
+    "options": [
+     "Because of an operation",
+     "Because he moved away",
+     "Because he works on Saturdays",
+     "Because he didn't like his team"
+    ],
+    "answer": "Because of an operation",
+    "explanation": "«Not since my knee surgery»: no juega desde su operación de rodilla."
+   },
+   "speak": [
+    {
+     "id": "b2-u1-l4-s1",
+     "en": "I used to drink four coffees a day.",
+     "es": "Antes tomaba cuatro cafés al día."
+    },
+    {
+     "id": "b2-u1-l4-s2",
+     "en": "I'm not used to speaking English on the phone.",
+     "es": "No tengo costumbre de hablar inglés por teléfono."
+    },
+    {
+     "id": "b2-u1-l4-s3",
+     "en": "I'm really looking forward to seeing you.",
+     "es": "Tengo muchas ganas de verte."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u1-l4-q1",
+     "type": "mcq",
+     "focus": "used to / be used to",
+     "prompt": "I'm not used to ___ in the city; there's too much traffic.",
+     "options": [
+      "driving",
+      "drive",
+      "drove",
+      "driven"
+     ],
+     "answer": "driving",
+     "explanation": "Be used to lleva -ing."
+    },
+    {
+     "id": "b2-u1-l4-q2",
+     "type": "cloze",
+     "focus": "used to / be used to",
+     "prompt": "We look forward to ___ (hear) from you.",
+     "accept": [
+      "hearing"
+     ],
+     "explanation": "Look forward to también lleva -ing. Es un cierre típico de correo."
+    },
+    {
+     "id": "b2-u1-l4-q3",
+     "type": "order",
+     "focus": "Expresiones para contar avances",
+     "es": "He dejado de tomar café en la noche.",
+     "answer": "I have given up drinking coffee at night.",
+     "accept": [],
+     "explanation": "Give up + -ing = dejar de hacer algo."
+    },
+    {
+     "id": "b2-u1-l4-q4",
+     "type": "translate",
+     "focus": "used to / be used to",
+     "es": "Antes vivía en Santiago.",
+     "hint": "used to",
+     "accept": [
+      "I used to live in Santiago"
+     ],
+     "explanation": "Used to + verbo: era así antes y ya no."
+    },
+    {
+     "id": "b2-u1-l4-q5",
+     "type": "cloze",
+     "focus": "used to / be used to",
+     "prompt": "Did you ___ to play an instrument as a child?",
+     "es": "¿Tocabas algún instrumento en tu infancia?",
+     "accept": [
+      "use"
+     ],
+     "explanation": "Con did, el verbo vuelve a su forma base: did you use to."
+    }
+   ]
+  },
+  {
+   "id": "b2-u1-l5",
+   "title": "Resumen para el equipo",
+   "topic": "work",
+   "words": [
+    {
+     "id": "b2-u1-l5-w1",
+     "en": "overall",
+     "es": "en general",
+     "example": {
+      "en": "{Overall}, it was a productive week.",
+      "es": "En general, fue una semana productiva."
+     }
+    },
+    {
+     "id": "b2-u1-l5-w2",
+     "en": "setback",
+     "es": "contratiempo",
+     "example": {
+      "en": "The broken crane was a major {setback}.",
+      "es": "La grúa averiada fue un gran contratiempo."
+     }
+    },
+    {
+     "id": "b2-u1-l5-w3",
+     "en": "carry out",
+     "es": "llevar a cabo",
+     "example": {
+      "en": "We {carried out} two safety inspections.",
+      "es": "Llevamos a cabo dos inspecciones de seguridad."
+     }
+    },
+    {
+     "id": "b2-u1-l5-w4",
+     "en": "short of",
+     "es": "con falta de, escasos de",
+     "example": {
+      "en": "We're {short of} drivers this week.",
+      "es": "Esta semana estamos escasos de conductores."
+     }
+    },
+    {
+     "id": "b2-u1-l5-w5",
+     "en": "make up for",
+     "es": "compensar",
+     "example": {
+      "en": "We worked on Sunday to {make up for} the lost time.",
+      "es": "Trabajamos el domingo para compensar el tiempo perdido."
+     }
+    }
+   ],
+   "tip": {
+    "title": "Un reporte corto en 4 pasos",
+    "text": "1) Resumen: Overall… 2) Lo logrado: We've finished… 3) El problema: The only setback has been… 4) Lo que viene: Next week, we're going to…",
+    "examples": [
+     {
+      "en": "We've finished the first two levels.",
+      "es": "Terminamos los dos primeros niveles."
+     },
+     {
+      "en": "Next week, we're going to start the third one.",
+      "es": "La próxima semana vamos a empezar el tercero."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u1-l5-lis",
+    "audio": "Good morning. This is a quick update. Overall, it's been a good week. We've carried out all the inspections, and there have been no accidents. The only setback has been the crane, which has been out of service since Wednesday.",
+    "prompt": "What problem does the speaker mention?",
+    "options": [
+     "Equipment that isn't working",
+     "An accident on site",
+     "Inspections that were not done",
+     "A delay in payments"
+    ],
+    "answer": "Equipment that isn't working",
+    "explanation": "«The crane… has been out of service since Wednesday»: la grúa está fuera de servicio."
+   },
+   "speak": [
+    {
+     "id": "b2-u1-l5-s1",
+     "en": "Overall, it's been a productive week.",
+     "es": "En general, ha sido una semana productiva."
+    },
+    {
+     "id": "b2-u1-l5-s2",
+     "en": "The only setback has been the broken pump.",
+     "es": "El único contratiempo ha sido la bomba averiada."
+    },
+    {
+     "id": "b2-u1-l5-s3",
+     "en": "We're going to make up for the lost time next week.",
+     "es": "La próxima semana vamos a compensar el tiempo perdido."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u1-l5-q1",
+     "type": "mcq",
+     "focus": "Present perfect simple y continuo",
+     "prompt": "There ___ no accidents so far this year.",
+     "options": [
+      "have been",
+      "has been",
+      "was",
+      "are being"
+     ],
+     "answer": "have been",
+     "explanation": "Accidents es plural y el período sigue abierto: have been."
+    },
+    {
+     "id": "b2-u1-l5-q2",
+     "type": "cloze",
+     "focus": "Present perfect simple y continuo",
+     "prompt": "The crane ___ (be) out of service since Wednesday.",
+     "accept": [
+      "has been"
+     ],
+     "explanation": "Since + present perfect: has been."
+    },
+    {
+     "id": "b2-u1-l5-q3",
+     "type": "order",
+     "focus": "Expresiones para contar avances",
+     "es": "Tenemos que compensar el tiempo perdido.",
+     "answer": "We have to make up for the lost time.",
+     "accept": [],
+     "explanation": "Make up for + lo que se compensa."
+    },
+    {
+     "id": "b2-u1-l5-q4",
+     "type": "dictation",
+     "focus": "Present perfect simple y continuo",
+     "audio": "We've carried out all the inspections this month.",
+     "es": "Hemos llevado a cabo todas las inspecciones este mes.",
+     "accept": [
+      "We've carried out all the inspections this month."
+     ],
+     "explanation": "We've suena casi como «wiv»: es la contracción de we have."
+    },
+    {
+     "id": "b2-u1-l5-q5",
+     "type": "mcq",
+     "focus": "Expresiones para contar avances",
+     "prompt": "We're ___ operators, so two trucks are parked today.",
+     "options": [
+      "short of",
+      "making up for",
+      "carrying out",
+      "ahead of"
+     ],
+     "answer": "short of",
+     "explanation": "Short of = con falta de."
+    }
+   ]
+  }
+ ],
+ "control": [
+  {
+   "id": "b2-u1-c1",
+   "type": "mcq",
+   "focus": "Present perfect simple y continuo",
+   "prompt": "My sister ___ in Canada since 2020, and she loves it.",
+   "options": [
+    "has been living",
+    "lives",
+    "is living",
+    "lived"
+   ],
+   "answer": "has been living",
+   "explanation": "Since 2020 y sigue: has been living."
+  },
+  {
+   "id": "b2-u1-c2",
+   "type": "mcq",
+   "focus": "Pasado simple o present perfect",
+   "prompt": "I ___ my driver's license in 2015.",
+   "options": [
+    "got",
+    "have got",
+    "have been getting",
+    "had been getting"
+   ],
+   "answer": "got",
+   "explanation": "In 2015 es una fecha terminada: pasado simple."
+  },
+  {
+   "id": "b2-u1-c3",
+   "type": "cloze",
+   "focus": "Past perfect",
+   "prompt": "When I got home, my family had already ___ (eat) dinner.",
+   "accept": [
+    "eaten"
+   ],
+   "explanation": "Had + participio: eaten."
+  },
+  {
+   "id": "b2-u1-c4",
+   "type": "cloze",
+   "focus": "used to / be used to",
+   "prompt": "I'm used to ___ (work) outdoors.",
+   "accept": [
+    "working"
+   ],
+   "explanation": "Be used to + -ing."
+  },
+  {
+   "id": "b2-u1-c5",
+   "type": "order",
+   "focus": "Present perfect simple y continuo",
+   "es": "Ha estado trabajando en el presupuesto toda la mañana.",
+   "answer": "She has been working on the budget all morning.",
+   "accept": [
+    "All morning she has been working on the budget"
+   ],
+   "explanation": "Actividad que se extiende hasta ahora: has been working."
+  },
+  {
+   "id": "b2-u1-c6",
+   "type": "translate",
+   "focus": "used to / be used to",
+   "es": "Antes jugaba fútbol.",
+   "hint": "used to",
+   "accept": [
+    "I used to play soccer",
+    "I used to play football"
+   ],
+   "explanation": "Used to + verbo para un hábito que ya no existe."
+  },
+  {
+   "id": "b2-u1-c7",
+   "type": "dictation",
+   "focus": "Past perfect",
+   "audio": "By the time we got there, the store had closed.",
+   "es": "Para cuando llegamos, la tienda había cerrado.",
+   "accept": [
+    "By the time we got there, the store had closed."
+   ],
+   "explanation": "By the time + pasado, had + participio."
+  },
+  {
+   "id": "b2-u1-c8",
+   "type": "mcq",
+   "focus": "Expresiones para contar avances",
+   "prompt": "We were going to eat out, but we ___ ordering pizza.",
+   "options": [
+    "ended up",
+    "turned out",
+    "took up",
+    "ran into"
+   ],
+   "answer": "ended up",
+   "explanation": "End up + -ing = terminar haciendo algo."
+  }
+ ]
+}

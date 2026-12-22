@@ -1,0 +1,916 @@
+{
+ "id": "b2-u4",
+ "level": "B2",
+ "title": "Opinar, acordar y negociar",
+ "objectives": [
+  "Dar tu opinión y discrepar sin sonar brusco.",
+  "Contar lo que otra persona dijo.",
+  "Participar en una reunión y llegar a un acuerdo."
+ ],
+ "grammar": "Estilo indirecto, conectores de contraste y condiciones",
+ "situation": "Discutir una decisión con otras personas y cerrar un trato que sirva a todos.",
+ "lessons": [
+  {
+   "id": "b2-u4-l1",
+   "title": "Dar tu opinión",
+   "topic": "general",
+   "words": [
+    {
+     "id": "b2-u4-l1-w1",
+     "en": "as far as I know",
+     "es": "que yo sepa",
+     "example": {
+      "en": "{As far as I know}, the museum is free.",
+      "es": "Que yo sepa, el museo es gratis."
+     }
+    },
+    {
+     "id": "b2-u4-l1-w2",
+     "en": "to be honest",
+     "es": "para ser franco",
+     "example": {
+      "en": "{To be honest}, I preferred the first movie.",
+      "es": "Para ser franco, preferí la primera película."
+     }
+    },
+    {
+     "id": "b2-u4-l1-w3",
+     "en": "make sense",
+     "es": "tener sentido",
+     "example": {
+      "en": "Your explanation doesn't {make sense}.",
+      "es": "Tu explicación no tiene sentido."
+     }
+    },
+    {
+     "id": "b2-u4-l1-w4",
+     "en": "overrated",
+     "es": "sobrevalorado",
+     "example": {
+      "en": "I think that restaurant is {overrated}.",
+      "es": "Creo que ese restaurante está sobrevalorado."
+     }
+    },
+    {
+     "id": "b2-u4-l1-w5",
+     "en": "from my point of view",
+     "es": "desde mi punto de vista",
+     "example": {
+      "en": "{From my point of view}, it's too risky.",
+      "es": "Desde mi punto de vista, es demasiado riesgoso."
+     }
+    }
+   ],
+   "tip": {
+    "title": "Although, despite y however",
+    "text": "Although + sujeto + verbo. Despite + sustantivo o -ing. However va entre dos ideas completas, separado por punto y coma.",
+    "examples": [
+     {
+      "en": "Although it was raining, we went out.",
+      "es": "Aunque estaba lloviendo, salimos."
+     },
+     {
+      "en": "Despite the rain, we went out.",
+      "es": "A pesar de la lluvia, salimos."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u4-l1-lis",
+    "audio": "Everyone told me to watch that series. To be honest, I found the first few episodes pretty slow. Although the acting is excellent, I don't think I'll finish it.",
+    "prompt": "What does the speaker think of the series?",
+    "options": [
+     "It's well acted but slow",
+     "It's exciting from the start",
+     "The actors are bad",
+     "It ends too quickly"
+    ],
+    "answer": "It's well acted but slow",
+    "explanation": "«The acting is excellent», pero los primeros episodios le parecieron lentos."
+   },
+   "speak": [
+    {
+     "id": "b2-u4-l1-s1",
+     "en": "To be honest, I'm not convinced.",
+     "es": "Para ser franco, no me convence."
+    },
+    {
+     "id": "b2-u4-l1-s2",
+     "en": "That makes sense, but I see it differently.",
+     "es": "Tiene sentido, pero yo lo veo de otra manera."
+    },
+    {
+     "id": "b2-u4-l1-s3",
+     "en": "As far as I know, it's still open.",
+     "es": "Que yo sepa, sigue abierto."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u4-l1-q1",
+     "type": "mcq",
+     "focus": "although / despite / however",
+     "prompt": "___ the traffic, we arrived on time.",
+     "options": [
+      "Despite",
+      "Although",
+      "However",
+      "Even"
+     ],
+     "answer": "Despite",
+     "explanation": "Despite + sustantivo (the traffic)."
+    },
+    {
+     "id": "b2-u4-l1-q2",
+     "type": "cloze",
+     "focus": "although / despite / however",
+     "prompt": "___ he studied hard, he didn't pass.",
+     "es": "Aunque estudió mucho, no aprobó.",
+     "accept": [
+      "Although",
+      "Though",
+      "Even though"
+     ],
+     "explanation": "Aunque + sujeto + verbo: although, though o even though."
+    },
+    {
+     "id": "b2-u4-l1-q3",
+     "type": "order",
+     "focus": "although / despite / however",
+     "es": "A pesar del cansancio, terminó la carrera.",
+     "answer": "Despite being tired she finished the race.",
+     "accept": [
+      "She finished the race despite being tired"
+     ],
+     "explanation": "Despite + -ing."
+    },
+    {
+     "id": "b2-u4-l1-q4",
+     "type": "translate",
+     "focus": "Expresiones para opinar y negociar",
+     "es": "No tiene sentido.",
+     "hint": "make sense",
+     "accept": [
+      "It does not make sense",
+      "It makes no sense",
+      "That does not make sense",
+      "That makes no sense",
+      "This does not make sense",
+      "This makes no sense"
+     ],
+     "explanation": "Make sense = tener sentido (no «have sense»)."
+    },
+    {
+     "id": "b2-u4-l1-q5",
+     "type": "mcq",
+     "focus": "although / despite / however",
+     "prompt": "The apartment is small; ___, it's very close to the subway.",
+     "options": [
+      "however",
+      "despite",
+      "although",
+      "because"
+     ],
+     "answer": "however",
+     "explanation": "However une dos ideas completas con contraste."
+    }
+   ]
+  },
+  {
+   "id": "b2-u4-l2",
+   "title": "Estar de acuerdo o no",
+   "topic": "general",
+   "words": [
+    {
+     "id": "b2-u4-l2-w1",
+     "en": "see your point",
+     "es": "entender tu argumento",
+     "example": {
+      "en": "I {see your point}, but I still disagree.",
+      "es": "Entiendo tu argumento, pero sigo sin estar de acuerdo."
+     }
+    },
+    {
+     "id": "b2-u4-l2-w2",
+     "en": "agree on",
+     "es": "ponerse de acuerdo en",
+     "example": {
+      "en": "We couldn't {agree on} a place to eat.",
+      "es": "No pudimos ponernos de acuerdo en un lugar para comer."
+     }
+    },
+    {
+     "id": "b2-u4-l2-w3",
+     "en": "change my mind",
+     "es": "cambiar de opinión",
+     "example": {
+      "en": "I've {changed my mind} about the trip.",
+      "es": "Cambié de opinión sobre el viaje."
+     }
+    },
+    {
+     "id": "b2-u4-l2-w4",
+     "en": "compromise",
+     "es": "punto medio, acuerdo en que ambos ceden",
+     "example": {
+      "en": "We need to find a {compromise}.",
+      "es": "Tenemos que encontrar un punto medio."
+     }
+    },
+    {
+     "id": "b2-u4-l2-w5",
+     "en": "argue",
+     "es": "discutir, pelear con palabras",
+     "example": {
+      "en": "My brothers {argue} about everything.",
+      "es": "Mis hermanos discuten por todo."
+     }
+    }
+   ],
+   "tip": {
+    "title": "Agree with, on y to",
+    "text": "Agree with + persona u opinión. Agree on + tema que se decide. Agree to + verbo o propuesta. «Estoy de acuerdo» es I agree, no «I am agree».",
+    "examples": [
+     {
+      "en": "I agree with you.",
+      "es": "Estoy de acuerdo contigo."
+     },
+     {
+      "en": "We agreed to meet at six.",
+      "es": "Quedamos en juntarnos a las seis."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u4-l2-lis",
+    "audio": [
+     "I think we should drive. It's cheaper.",
+     "I see your point, but it's a nine-hour drive. What if we fly there and come back by bus?"
+    ],
+    "prompt": "What does the man propose?",
+    "options": [
+     "Flying one way and taking the bus back",
+     "Driving both ways",
+     "Taking the bus both ways",
+     "Canceling the trip"
+    ],
+    "answer": "Flying one way and taking the bus back",
+    "explanation": "«Fly there and come back by bus»: ida en avión y vuelta en bus."
+   },
+   "speak": [
+    {
+     "id": "b2-u4-l2-s1",
+     "en": "I see your point, but I'm not sure I agree.",
+     "es": "Entiendo tu argumento, pero no sé si estoy de acuerdo."
+    },
+    {
+     "id": "b2-u4-l2-s2",
+     "en": "You've changed my mind.",
+     "es": "Me hiciste cambiar de opinión."
+    },
+    {
+     "id": "b2-u4-l2-s3",
+     "en": "Let's find a compromise.",
+     "es": "Busquemos un punto medio."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u4-l2-q1",
+     "type": "mcq",
+     "focus": "agree with / on / to",
+     "prompt": "I completely ___ with your decision.",
+     "options": [
+      "agree",
+      "am agree",
+      "am agreed",
+      "agreeing"
+     ],
+     "answer": "agree",
+     "explanation": "Agree es un verbo: I agree, sin am."
+    },
+    {
+     "id": "b2-u4-l2-q2",
+     "type": "cloze",
+     "focus": "agree with / on / to",
+     "prompt": "They agreed ___ (pay) for the damage.",
+     "accept": [
+      "to pay"
+     ],
+     "explanation": "Agree to + verbo."
+    },
+    {
+     "id": "b2-u4-l2-q3",
+     "type": "order",
+     "focus": "agree with / on / to",
+     "es": "Todavía no nos hemos puesto de acuerdo en un precio.",
+     "answer": "We have not agreed on a price yet.",
+     "accept": [
+      "We have not yet agreed on a price"
+     ],
+     "explanation": "Agree on + lo que se decide."
+    },
+    {
+     "id": "b2-u4-l2-q4",
+     "type": "translate",
+     "focus": "agree with / on / to",
+     "es": "Estoy de acuerdo con ella.",
+     "hint": "agree",
+     "accept": [
+      "I agree with her"
+     ],
+     "explanation": "I agree with + persona."
+    },
+    {
+     "id": "b2-u4-l2-q5",
+     "type": "mcq",
+     "focus": "Expresiones para opinar y negociar",
+     "prompt": "She said no at first, but then she ___.",
+     "options": [
+      "changed her mind",
+      "saw her point",
+      "made sense",
+      "argued on"
+     ],
+     "answer": "changed her mind",
+     "explanation": "Change your mind = cambiar de opinión."
+    }
+   ]
+  },
+  {
+   "id": "b2-u4-l3",
+   "title": "Contar lo que dijeron",
+   "topic": "general",
+   "words": [
+    {
+     "id": "b2-u4-l3-w1",
+     "en": "warn",
+     "es": "advertir",
+     "example": {
+      "en": "He {warned} me not to swim there.",
+      "es": "Me advirtió que no nadara ahí."
+     }
+    },
+    {
+     "id": "b2-u4-l3-w2",
+     "en": "turn down",
+     "es": "rechazar",
+     "example": {
+      "en": "She {turned down} the job offer.",
+      "es": "Rechazó la oferta de trabajo."
+     }
+    },
+    {
+     "id": "b2-u4-l3-w3",
+     "en": "talk into",
+     "es": "convencer de hacer algo",
+     "example": {
+      "en": "My friends {talked me into} going.",
+      "es": "Mis amigos me convencieron de ir."
+     }
+    },
+    {
+     "id": "b2-u4-l3-w4",
+     "en": "apparently",
+     "es": "al parecer",
+     "example": {
+      "en": "{Apparently}, they're getting married.",
+      "es": "Al parecer, se van a casar."
+     }
+    },
+    {
+     "id": "b2-u4-l3-w5",
+     "en": "find out",
+     "es": "enterarse, averiguar",
+     "example": {
+      "en": "How did you {find out} about the party?",
+      "es": "¿Cómo te enteraste de la fiesta?"
+     }
+    }
+   ],
+   "tip": {
+    "title": "Contar lo que alguien dijo",
+    "text": "Al contarlo después, el verbo retrocede un tiempo: am → was, will → would, can → could. Say no lleva persona; tell sí: she told me.",
+    "examples": [
+     {
+      "en": "\"I'm busy.\" → He said he was busy.",
+      "es": "Dijo que tenía cosas que hacer."
+     },
+     {
+      "en": "\"Call me.\" → She told me to call her.",
+      "es": "Me dijo que la llamara."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u4-l3-lis",
+    "audio": [
+     "What did the doctor say?",
+     "She said it wasn't serious, but she told me to rest for a few days and come back if the pain didn't go away."
+    ],
+    "prompt": "What did the doctor tell the man to do?",
+    "options": [
+     "To rest for a few days",
+     "To go to the hospital",
+     "To take an X-ray",
+     "To exercise more"
+    ],
+    "answer": "To rest for a few days",
+    "explanation": "«She told me to rest for a few days»: que descansara unos días."
+   },
+   "speak": [
+    {
+     "id": "b2-u4-l3-s1",
+     "en": "She said she would be here by six.",
+     "es": "Dijo que iba a estar aquí a las seis."
+    },
+    {
+     "id": "b2-u4-l3-s2",
+     "en": "They told me not to worry.",
+     "es": "Me dijeron que no me preocupara."
+    },
+    {
+     "id": "b2-u4-l3-s3",
+     "en": "I just found out about it this morning.",
+     "es": "Me enteré recién esta mañana."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u4-l3-q1",
+     "type": "mcq",
+     "focus": "Estilo indirecto",
+     "prompt": "He ___ me that he was going to be late.",
+     "options": [
+      "told",
+      "said",
+      "spoke",
+      "talked"
+     ],
+     "answer": "told",
+     "explanation": "Tell + persona. Say no lleva la persona directa."
+    },
+    {
+     "id": "b2-u4-l3-q2",
+     "type": "cloze",
+     "focus": "Estilo indirecto",
+     "prompt": "\"I will help you.\" → She said she ___ help me.",
+     "es": "Dijo que me iba a ayudar.",
+     "accept": [
+      "would"
+     ],
+     "explanation": "Will pasa a would."
+    },
+    {
+     "id": "b2-u4-l3-q3",
+     "type": "order",
+     "focus": "Estilo indirecto",
+     "es": "Me preguntó dónde vivía.",
+     "answer": "He asked me where I lived.",
+     "accept": [],
+     "explanation": "Pregunta contada: sujeto + verbo, sin did."
+    },
+    {
+     "id": "b2-u4-l3-q4",
+     "type": "translate",
+     "focus": "Estilo indirecto",
+     "es": "Me dijo que esperara.",
+     "hint": "he · tell · wait",
+     "accept": [
+      "He told me to wait"
+     ],
+     "explanation": "Tell + persona + to + verbo para órdenes o pedidos."
+    },
+    {
+     "id": "b2-u4-l3-q5",
+     "type": "cloze",
+     "focus": "Estilo indirecto",
+     "prompt": "The guide warned us not ___ (feed) the animals.",
+     "accept": [
+      "to feed"
+     ],
+     "explanation": "Warn + persona + not to + verbo."
+    }
+   ]
+  },
+  {
+   "id": "b2-u4-l4",
+   "title": "Participar en una reunión",
+   "topic": "work",
+   "words": [
+    {
+     "id": "b2-u4-l4-w1",
+     "en": "raise",
+     "es": "plantear (un tema)",
+     "example": {
+      "en": "I'd like to {raise} a safety issue.",
+      "es": "Quisiera plantear un tema de seguridad."
+     }
+    },
+    {
+     "id": "b2-u4-l4-w2",
+     "en": "go over",
+     "es": "repasar, revisar punto por punto",
+     "example": {
+      "en": "Let's {go over} the main points again.",
+      "es": "Repasemos los puntos principales otra vez."
+     }
+    },
+    {
+     "id": "b2-u4-l4-w3",
+     "en": "follow up on",
+     "es": "hacer seguimiento a",
+     "example": {
+      "en": "I'll {follow up on} that with the supplier.",
+      "es": "Voy a hacer seguimiento a eso con el proveedor."
+     }
+    },
+    {
+     "id": "b2-u4-l4-w4",
+     "en": "on the same page",
+     "es": "en sintonía, con la misma idea",
+     "example": {
+      "en": "Let's make sure we're all {on the same page}.",
+      "es": "Asegurémonos de estar todos en sintonía."
+     }
+    },
+    {
+     "id": "b2-u4-l4-w5",
+     "en": "take on",
+     "es": "asumir (una tarea)",
+     "example": {
+      "en": "I can't {take on} any more work this week.",
+      "es": "No puedo asumir más trabajo esta semana."
+     }
+    }
+   ],
+   "tip": {
+    "title": "Intervenir con cortesía",
+    "text": "Would you mind + -ing es una forma muy cortés de pedir algo. Para aceptar se responde «Not at all» o «Of course not».",
+    "examples": [
+     {
+      "en": "Would you mind repeating that?",
+      "es": "¿Le molestaría repetir eso?"
+     },
+     {
+      "en": "Sorry to interrupt, but I have a question.",
+      "es": "Perdón por interrumpir, pero tengo una pregunta."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u4-l4-lis",
+    "audio": [
+     "Before we finish, who can follow up on the permits?",
+     "I can take that on, but I won't be able to start until Wednesday. Would that be a problem?"
+    ],
+    "prompt": "What does the man say about the permits?",
+    "options": [
+     "He can start on Wednesday",
+     "He finished them on Wednesday",
+     "He doesn't have time to help",
+     "Someone else should do it"
+    ],
+    "answer": "He can start on Wednesday",
+    "explanation": "«I won't be able to start until Wednesday»: los toma, pero desde el miércoles."
+   },
+   "speak": [
+    {
+     "id": "b2-u4-l4-s1",
+     "en": "Sorry to interrupt, but could I add something?",
+     "es": "Perdón por interrumpir, ¿podría agregar algo?"
+    },
+    {
+     "id": "b2-u4-l4-s2",
+     "en": "Would you mind going over that again?",
+     "es": "¿Le molestaría repasar eso otra vez?"
+    },
+    {
+     "id": "b2-u4-l4-s3",
+     "en": "Just to make sure we're on the same page.",
+     "es": "Solo para confirmar que estamos en sintonía."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u4-l4-q1",
+     "type": "mcq",
+     "focus": "Pedidos corteses (would you mind)",
+     "prompt": "Would you mind ___ the door?",
+     "options": [
+      "closing",
+      "to close",
+      "close",
+      "closed"
+     ],
+     "answer": "closing",
+     "explanation": "Would you mind + -ing."
+    },
+    {
+     "id": "b2-u4-l4-q2",
+     "type": "cloze",
+     "focus": "Pedidos corteses (would you mind)",
+     "prompt": "Would you mind ___ (send) me the slides after the meeting?",
+     "accept": [
+      "sending"
+     ],
+     "explanation": "Would you mind + -ing."
+    },
+    {
+     "id": "b2-u4-l4-q3",
+     "type": "order",
+     "focus": "Expresiones para opinar y negociar",
+     "es": "Me gustaría repasar primero el presupuesto.",
+     "answer": "I would like to go over the budget first.",
+     "accept": [
+      "First I would like to go over the budget"
+     ],
+     "explanation": "Go over = repasar."
+    },
+    {
+     "id": "b2-u4-l4-q4",
+     "type": "dictation",
+     "focus": "Expresiones para opinar y negociar",
+     "audio": "I'll follow up on that and let you know.",
+     "es": "Voy a hacer seguimiento a eso y te aviso.",
+     "accept": [
+      "I'll follow up on that and let you know."
+     ],
+     "explanation": "Follow up on = hacer seguimiento a."
+    },
+    {
+     "id": "b2-u4-l4-q5",
+     "type": "mcq",
+     "focus": "Expresiones para opinar y negociar",
+     "prompt": "Can I ___ something that worries me about the new schedule?",
+     "options": [
+      "raise",
+      "rise",
+      "take on",
+      "arise"
+     ],
+     "answer": "raise",
+     "explanation": "Raise lleva objeto (plantear algo). Rise y arise no llevan objeto."
+    }
+   ]
+  },
+  {
+   "id": "b2-u4-l5",
+   "title": "Llegar a un acuerdo",
+   "topic": "general",
+   "words": [
+    {
+     "id": "b2-u4-l5-w1",
+     "en": "afford",
+     "es": "permitirse pagar",
+     "example": {
+      "en": "We can't {afford} a new car this year.",
+      "es": "No podemos permitirnos un auto nuevo este año."
+     }
+    },
+    {
+     "id": "b2-u4-l5-w2",
+     "en": "throw in",
+     "es": "incluir de regalo",
+     "example": {
+      "en": "If you buy two, I'll {throw in} a third one.",
+      "es": "Si compras dos, te incluyo un tercero de regalo."
+     }
+    },
+    {
+     "id": "b2-u4-l5-w3",
+     "en": "fair",
+     "es": "justo, razonable",
+     "example": {
+      "en": "I think that's a {fair} price.",
+      "es": "Creo que es un precio justo."
+     }
+    },
+    {
+     "id": "b2-u4-l5-w4",
+     "en": "as long as",
+     "es": "siempre que, con tal de que",
+     "example": {
+      "en": "You can use my bike {as long as} you're careful.",
+      "es": "Puedes usar mi bicicleta siempre que tengas cuidado."
+     }
+    },
+    {
+     "id": "b2-u4-l5-w5",
+     "en": "unless",
+     "es": "a menos que",
+     "example": {
+      "en": "I won't go {unless} you come with me.",
+      "es": "No voy a menos que vengas conmigo."
+     }
+    }
+   ],
+   "tip": {
+    "title": "Condiciones para negociar",
+    "text": "If, as long as y unless van con presente aunque hables del futuro. Unless = if… not.",
+    "examples": [
+     {
+      "en": "I'll sign as long as you include the delivery.",
+      "es": "Firmo siempre que incluyan el despacho."
+     },
+     {
+      "en": "We won't sign unless you lower the price.",
+      "es": "No firmamos a menos que bajen el precio."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u4-l5-lis",
+    "audio": [
+     "I love the table, but it's a bit more than I can afford.",
+     "Well, if you pay in cash and take it today, I could give you ten percent off."
+    ],
+    "prompt": "What does the man offer?",
+    "options": [
+     "A discount under certain conditions",
+     "Free delivery",
+     "A second table for free",
+     "Payment in several months"
+    ],
+    "answer": "A discount under certain conditions",
+    "explanation": "«If you pay in cash and take it today»: 10% menos, con esas condiciones."
+   },
+   "speak": [
+    {
+     "id": "b2-u4-l5-s1",
+     "en": "Is there any room for negotiation?",
+     "es": "¿Hay margen para negociar?"
+    },
+    {
+     "id": "b2-u4-l5-s2",
+     "en": "If you throw in the chairs, we have a deal.",
+     "es": "Si incluye las sillas, tenemos trato."
+    },
+    {
+     "id": "b2-u4-l5-s3",
+     "en": "I'm afraid that's more than I can afford.",
+     "es": "Me temo que es más de lo que puedo pagar."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u4-l5-q1",
+     "type": "mcq",
+     "focus": "unless / as long as",
+     "prompt": "We'll miss the train ___ we leave right now.",
+     "options": [
+      "unless",
+      "if",
+      "as long as",
+      "because"
+     ],
+     "answer": "unless",
+     "explanation": "Unless = a menos que."
+    },
+    {
+     "id": "b2-u4-l5-q2",
+     "type": "cloze",
+     "focus": "unless / as long as",
+     "prompt": "I'll lend you the money as long as you ___ (pay) me back in March.",
+     "accept": [
+      "pay"
+     ],
+     "explanation": "As long as + presente."
+    },
+    {
+     "id": "b2-u4-l5-q3",
+     "type": "order",
+     "focus": "unless / as long as",
+     "es": "No lo voy a comprar a menos que me hagas un descuento.",
+     "answer": "I will not buy it unless you give me a discount.",
+     "accept": [
+      "Unless you give me a discount I will not buy it"
+     ],
+     "explanation": "Unless + presente."
+    },
+    {
+     "id": "b2-u4-l5-q4",
+     "type": "translate",
+     "focus": "Expresiones para opinar y negociar",
+     "es": "No puedo permitirme ese auto.",
+     "hint": "afford",
+     "accept": [
+      "I cannot afford that car"
+     ],
+     "explanation": "Can't afford + cosa."
+    },
+    {
+     "id": "b2-u4-l5-q5",
+     "type": "dictation",
+     "focus": "unless / as long as",
+     "audio": "You can stay as long as you don't make noise.",
+     "es": "Puedes quedarte siempre que no hagas ruido.",
+     "accept": [
+      "You can stay as long as you don't make noise."
+     ],
+     "explanation": "As long as = siempre que."
+    }
+   ]
+  }
+ ],
+ "control": [
+  {
+   "id": "b2-u4-c1",
+   "type": "mcq",
+   "focus": "Estilo indirecto",
+   "prompt": "She said she ___ the report the day before.",
+   "options": [
+    "had finished",
+    "has finished",
+    "finishes",
+    "will finish"
+   ],
+   "answer": "had finished",
+   "explanation": "Al contarlo, «I finished» retrocede a had finished."
+  },
+  {
+   "id": "b2-u4-c2",
+   "type": "mcq",
+   "focus": "although / despite / however",
+   "prompt": "___ it was late, nobody wanted to leave.",
+   "options": [
+    "Although",
+    "Despite",
+    "However",
+    "In spite"
+   ],
+   "answer": "Although",
+   "explanation": "Although + sujeto + verbo."
+  },
+  {
+   "id": "b2-u4-c3",
+   "type": "cloze",
+   "focus": "Pedidos corteses (would you mind)",
+   "prompt": "Would you mind ___ (wait) a few minutes?",
+   "accept": [
+    "waiting"
+   ],
+   "explanation": "Would you mind + -ing."
+  },
+  {
+   "id": "b2-u4-c4",
+   "type": "cloze",
+   "focus": "agree with / on / to",
+   "prompt": "We finally agreed ___ a date for the wedding.",
+   "es": "Por fin nos pusimos de acuerdo en una fecha para la boda.",
+   "accept": [
+    "on"
+   ],
+   "explanation": "Agree on + lo que se decide."
+  },
+  {
+   "id": "b2-u4-c5",
+   "type": "order",
+   "focus": "Estilo indirecto",
+   "es": "Nos dijeron que volviéramos el lunes.",
+   "answer": "They told us to come back on Monday.",
+   "accept": [],
+   "explanation": "Tell + persona + to + verbo."
+  },
+  {
+   "id": "b2-u4-c6",
+   "type": "translate",
+   "focus": "unless / as long as",
+   "es": "No voy a menos que tú vayas.",
+   "hint": "go · unless",
+   "accept": [
+    "I will not go unless you go",
+    "I am not going unless you go",
+    "I won't go unless you do",
+    "I'm not going unless you do",
+    "Unless you go I will not go"
+   ],
+   "explanation": "Unless + presente."
+  },
+  {
+   "id": "b2-u4-c7",
+   "type": "dictation",
+   "focus": "Expresiones para opinar y negociar",
+   "audio": "I see your point, but I haven't changed my mind.",
+   "es": "Entiendo tu argumento, pero no he cambiado de opinión.",
+   "accept": [
+    "I see your point, but I haven't changed my mind."
+   ],
+   "explanation": "See your point = entender tu argumento."
+  },
+  {
+   "id": "b2-u4-c8",
+   "type": "mcq",
+   "focus": "Expresiones para opinar y negociar",
+   "prompt": "They offered him the job, but he ___.",
+   "options": [
+    "turned it down",
+    "talked it into",
+    "found it out",
+    "threw it in"
+   ],
+   "answer": "turned it down",
+   "explanation": "Turn down = rechazar."
+  }
+ ]
+}

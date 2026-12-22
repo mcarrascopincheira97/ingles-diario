@@ -1,43 +1,62 @@
-// Inicio. En la etapa (b) aquí estará el botón "Empezar hoy" de la sesión diaria.
-
+// Inicio: un solo botón principal para practicar.
 import { h, btn, formatDate } from '../dom.js';
 import { DAY_MS, RETEST_DAYS } from '../../core/constants.js';
+import { dayNumber } from '../../core/dates.js';
+import { currentUnit, sessionKind } from '../../core/session.js';
 
 export async function render(root, ctx) {
-  const active = await ctx.db.get('meta', 'activeTest');
+  const activeTest = await ctx.db.get('meta', 'activeTest');
   const [last] = await ctx.tests();
-  if (!last && !active) return ctx.go('welcome');
+  if (!last && !activeTest) return ctx.go('welcome');
 
   const body = h('div', { class: 'screen-body' }, h('h1', { tabindex: -1 }, 'Inicio'));
   const actions = h('div', { class: 'actions' });
 
-  if (active) {
+  if (activeTest) {
     body.append(h('div', { class: 'card' }, h('p', { style: 'margin:0' }, 'Tienes un test de nivel sin terminar. Tu avance está guardado.')));
-    actions.append(btn('Continuar el test', () => ctx.go(active.phase === 'selfassess' ? 'selfassess' : 'test')));
+    actions.append(btn('Continuar el test', () => ctx.go(activeTest.phase === 'selfassess' ? 'selfassess' : 'test')));
   }
 
-  if (last) {
-    const r = last.result;
+  if (last && !activeTest) {
+    const today = dayNumber();
+    const { index } = ctx.content;
+    const [unitStates, cards, sessions, saved] = await Promise.all([ctx.db.getAll('units'), ctx.db.getAll('cards'), ctx.db.getAll('sessions'), ctx.db.get('meta', 'activeSession')]);
+    const states = new Map(unitStates.map((u) => [u.id, u]));
+    const resume = saved?.plan.day === today;
+    const done = !resume && sessions.at(-1)?.day === today;
+    const kind = sessionKind({ index, states, sessions, today });
+    const unit = currentUnit(index.units, states);
+    const part = states.get(unit?.id)?.part ?? 0;
+    const due = cards.filter((c) => c.due <= today).length;
+
+    const texts = {
+      daily: () => [`Lección ${Math.floor(part / 2) + 1} de ${unit.lessons.length}`, unit.lessons[Math.floor(part / 2)]?.title],
+      control: () => ['Control de la unidad', '12 preguntas. Apruebas con 80%.'],
+      reinforce: () => ['Refuerzo', 'Repasas lo que falló en el control antes de repetirlo.'],
+      return: () => ['Qué bueno verte de nuevo', 'Partimos con un repaso corto, sin contenido nuevo.'],
+      review: () => ['Repaso', 'Terminaste todas las unidades disponibles. Sigue repasando.'],
+    };
+    const [title, detail] = texts[kind]();
+    body.append(
+      h('div', { class: 'card' },
+        h('span', { class: 'eyebrow' }, done ? 'Listo por hoy · lo que sigue' : resume ? 'Sesión sin terminar' : 'Hoy'),
+        h('h2', { style: 'margin:4px 0 6px' }, unit ? unit.title : 'Repaso'),
+        h('p', { style: 'margin:0 0 4px' }, h('strong', {}, title), detail ? `: ${detail}` : ''),
+        h('p', { class: 'muted small', style: 'margin:0' }, [`Unos ${ctx.settings.duration} minutos`, due ? `${due} ${due === 1 ? 'repaso pendiente' : 'repasos pendientes'}` : null].filter(Boolean).join(' · '))),
+    );
     body.append(
       h('div', { class: 'card' },
         h('span', { class: 'eyebrow' }, 'Tu nivel estimado'),
-        h('p', { class: 'big-level', style: 'font-size:60px' }, r.global.label),
-        h('p', { class: 'muted small' }, `Test del ${formatDate(last.date)} · confiabilidad ${r.confidence}`),
-        btn('Ver resultado completo', () => ctx.go('result', { testId: last.id }), 'text', { class: 'btn btn-text btn-small' }),
-      ),
+        h('p', { class: 'big-level', style: 'font-size:48px' }, last.result.global.label),
+        btn('Ver resultado completo', () => ctx.go('result', { testId: last.id }), 'text', { class: 'btn btn-text btn-small' })),
     );
 
-    if (!active) {
-      const nextTest = last.date + RETEST_DAYS * DAY_MS;
-      if (Date.now() >= nextTest) {
-        body.append(btn('Repetir el test de nivel', () => ctx.go('test'), 'secondary'));
-      } else {
-        body.append(h('p', { class: 'muted small' }, `Podrás repetir el test desde el ${formatDate(nextTest)}.`));
-      }
-      body.append(h('p', { class: 'muted small', style: 'margin-top:16px' }, 'La sesión diaria se habilita en la etapa (b) del desarrollo.'));
-      actions.append(btn('Empezar hoy', null, 'primary', { disabled: true, 'aria-describedby': 'soon' }));
-      actions.append(h('span', { id: 'soon', class: 'sr-only' }, 'Disponible en la próxima etapa'));
-    }
+    const nextTest = last.date + RETEST_DAYS * DAY_MS;
+    if (Date.now() >= nextTest) body.append(btn('Repetir el test de nivel', () => ctx.go('test'), 'secondary'));
+    else body.append(h('p', { class: 'muted small' }, `Podrás repetir el test desde el ${formatDate(nextTest)}.`));
+
+    const start = () => ctx.go('session');
+    actions.append(resume ? btn('Continuar la sesión', start) : done ? btn('Hacer otra sesión', start, 'secondary') : btn('Empezar hoy', start));
   }
 
   root.append(body, actions);

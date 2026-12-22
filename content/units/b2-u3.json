@@ -1,0 +1,913 @@
+{
+ "id": "b2-u3",
+ "level": "B2",
+ "title": "Problemas, causas y soluciones",
+ "objectives": [
+  "Explicar qué salió mal y qué se debió hacer.",
+  "Reclamar y pedir ayuda con cortesía.",
+  "Describir la causa de una falla y proponer soluciones."
+ ],
+ "grammar": "Should have, tercer condicional y voz pasiva en pasado",
+ "situation": "Resolver un problema con una compra y analizar una falla en el trabajo.",
+ "lessons": [
+  {
+   "id": "b2-u3-l1",
+   "title": "Algo salió mal",
+   "topic": "general",
+   "words": [
+    {
+     "id": "b2-u3-l1-w1",
+     "en": "break down",
+     "es": "fallar, quedar en pana",
+     "example": {
+      "en": "Our car {broke down} on the highway.",
+      "es": "Nuestro auto quedó en pana en la carretera."
+     }
+    },
+    {
+     "id": "b2-u3-l1-w2",
+     "en": "mess up",
+     "es": "equivocarse, echar a perder",
+     "example": {
+      "en": "I {messed up} the recipe and had to start again.",
+      "es": "Eché a perder la receta y tuve que empezar de nuevo."
+     }
+    },
+    {
+     "id": "b2-u3-l1-w3",
+     "en": "figure out",
+     "es": "descubrir, entender cómo",
+     "example": {
+      "en": "I can't {figure out} how this remote works.",
+      "es": "No logro entender cómo funciona este control remoto."
+     }
+    },
+    {
+     "id": "b2-u3-l1-w4",
+     "en": "by mistake",
+     "es": "por error",
+     "example": {
+      "en": "I took someone else's bag {by mistake}.",
+      "es": "Me llevé el bolso de otra persona por error."
+     }
+    },
+    {
+     "id": "b2-u3-l1-w5",
+     "en": "get rid of",
+     "es": "deshacerse de",
+     "example": {
+      "en": "It's time to {get rid of} that old sofa.",
+      "es": "Es hora de deshacerse de ese sofá viejo."
+     }
+    }
+   ],
+   "tip": {
+    "title": "Should have: lo que debió pasar",
+    "text": "Should have + participio: era buena idea, pero no se hizo. Shouldn't have + participio: se hizo, pero fue un error.",
+    "examples": [
+     {
+      "en": "I should have called first.",
+      "es": "Debí haber llamado primero."
+     },
+     {
+      "en": "You shouldn't have paid in cash.",
+      "es": "No debiste haber pagado en efectivo."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u3-l1-lis",
+    "audio": [
+     "Why are you so late?",
+     "I got on the wrong train. I should have checked the platform, but I was in a hurry."
+    ],
+    "prompt": "Why was the man late?",
+    "options": [
+     "He took the wrong train",
+     "The train broke down",
+     "He forgot his ticket",
+     "The platform was closed"
+    ],
+    "answer": "He took the wrong train",
+    "explanation": "«I got on the wrong train»: se subió al tren equivocado."
+   },
+   "speak": [
+    {
+     "id": "b2-u3-l1-s1",
+     "en": "I should have checked the address.",
+     "es": "Debí haber revisado la dirección."
+    },
+    {
+     "id": "b2-u3-l1-s2",
+     "en": "Sorry, I took your keys by mistake.",
+     "es": "Perdón, me llevé tus llaves por error."
+    },
+    {
+     "id": "b2-u3-l1-s3",
+     "en": "Let's figure out what went wrong.",
+     "es": "Descubramos qué salió mal."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u3-l1-q1",
+     "type": "mcq",
+     "focus": "should have / shouldn't have",
+     "prompt": "I'm exhausted. I ___ to bed earlier last night.",
+     "options": [
+      "should have gone",
+      "should go",
+      "should went",
+      "must go"
+     ],
+     "answer": "should have gone",
+     "explanation": "Algo del pasado que no se hizo: should have + participio."
+    },
+    {
+     "id": "b2-u3-l1-q2",
+     "type": "cloze",
+     "focus": "should have / shouldn't have",
+     "prompt": "We shouldn't have ___ (eat) so much.",
+     "accept": [
+      "eaten"
+     ],
+     "explanation": "Shouldn't have + participio: eaten."
+    },
+    {
+     "id": "b2-u3-l1-q3",
+     "type": "order",
+     "focus": "should have / shouldn't have",
+     "es": "Debiste haberme dicho la verdad.",
+     "answer": "You should have told me the truth.",
+     "accept": [],
+     "explanation": "Should have + participio (told)."
+    },
+    {
+     "id": "b2-u3-l1-q4",
+     "type": "translate",
+     "focus": "should have / shouldn't have",
+     "es": "Debí haber llamado antes.",
+     "hint": "should have · earlier",
+     "accept": [
+      "I should have called earlier",
+      "I should have called before",
+      "I should have called sooner"
+     ],
+     "explanation": "Should have + participio."
+    },
+    {
+     "id": "b2-u3-l1-q5",
+     "type": "mcq",
+     "focus": "Expresiones para problemas y soluciones",
+     "prompt": "Our washing machine ___, so I'm washing everything by hand.",
+     "options": [
+      "broke down",
+      "messed up",
+      "figured out",
+      "got rid of"
+     ],
+     "answer": "broke down",
+     "explanation": "Break down = fallar (máquinas y vehículos)."
+    }
+   ]
+  },
+  {
+   "id": "b2-u3-l2",
+   "title": "Investigar una falla",
+   "topic": "work",
+   "words": [
+    {
+     "id": "b2-u3-l2-w1",
+     "en": "root cause",
+     "es": "causa raíz",
+     "example": {
+      "en": "We still need to find the {root cause}.",
+      "es": "Todavía tenemos que encontrar la causa raíz."
+     }
+    },
+    {
+     "id": "b2-u3-l2-w2",
+     "en": "wear out",
+     "es": "desgastarse",
+     "example": {
+      "en": "The bearings {wore out} sooner than expected.",
+      "es": "Los rodamientos se desgastaron antes de lo esperado."
+     }
+    },
+    {
+     "id": "b2-u3-l2-w3",
+     "en": "due to",
+     "es": "debido a",
+     "example": {
+      "en": "The road is closed {due to} an accident.",
+      "es": "El camino está cerrado debido a un accidente."
+     }
+    },
+    {
+     "id": "b2-u3-l2-w4",
+     "en": "leak",
+     "es": "fuga, filtración",
+     "example": {
+      "en": "There's a small oil {leak} under the truck.",
+      "es": "Hay una pequeña fuga de aceite debajo del camión."
+     }
+    },
+    {
+     "id": "b2-u3-l2-w5",
+     "en": "prevent",
+     "es": "evitar, impedir",
+     "example": {
+      "en": "Regular maintenance helps {prevent} failures.",
+      "es": "La mantención regular ayuda a evitar fallas."
+     }
+    }
+   ],
+   "tip": {
+    "title": "Pasiva: lo importante es qué pasó",
+    "text": "Usa was/were + participio cuando importa el hecho y no quién lo hizo. Es muy común en informes.",
+    "examples": [
+     {
+      "en": "The pump was replaced on Friday.",
+      "es": "La bomba fue reemplazada el viernes."
+     },
+     {
+      "en": "Two cables were damaged by the water.",
+      "es": "Dos cables fueron dañados por el agua."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u3-l2-lis",
+    "audio": "The conveyor stopped at two in the morning. At first, we thought it was an electrical problem, but it turned out that a roller had worn out. It should have been replaced last month.",
+    "prompt": "What caused the failure?",
+    "options": [
+     "A worn part",
+     "An electrical problem",
+     "An operator error",
+     "A power cut"
+    ],
+    "answer": "A worn part",
+    "explanation": "«A roller had worn out»: un polín se había desgastado. Lo eléctrico fue solo la primera sospecha."
+   },
+   "speak": [
+    {
+     "id": "b2-u3-l2-s1",
+     "en": "The failure was caused by a worn bearing.",
+     "es": "La falla fue causada por un rodamiento desgastado."
+    },
+    {
+     "id": "b2-u3-l2-s2",
+     "en": "Nobody was hurt in the incident.",
+     "es": "Nadie resultó herido en el incidente."
+    },
+    {
+     "id": "b2-u3-l2-s3",
+     "en": "We need to find the root cause.",
+     "es": "Tenemos que encontrar la causa raíz."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u3-l2-q1",
+     "type": "mcq",
+     "focus": "Voz pasiva en pasado",
+     "prompt": "The damaged cable ___ last night.",
+     "options": [
+      "was replaced",
+      "replaced",
+      "has replaced",
+      "was replacing"
+     ],
+     "answer": "was replaced",
+     "explanation": "El cable no reemplaza: es reemplazado. Was + participio."
+    },
+    {
+     "id": "b2-u3-l2-q2",
+     "type": "cloze",
+     "focus": "Voz pasiva en pasado",
+     "prompt": "The leaks were ___ (find) during the morning inspection.",
+     "accept": [
+      "found"
+     ],
+     "explanation": "Were + participio: found."
+    },
+    {
+     "id": "b2-u3-l2-q3",
+     "type": "order",
+     "focus": "Voz pasiva en pasado",
+     "es": "El accidente fue causado por una escalera rota.",
+     "answer": "The accident was caused by a broken ladder.",
+     "accept": [],
+     "explanation": "Was caused by = fue causado por."
+    },
+    {
+     "id": "b2-u3-l2-q4",
+     "type": "translate",
+     "focus": "Voz pasiva en pasado",
+     "es": "La máquina fue reparada ayer.",
+     "hint": "machine · repair",
+     "accept": [
+      "The machine was repaired yesterday",
+      "The machine was fixed yesterday",
+      "Yesterday the machine was repaired",
+      "Yesterday the machine was fixed"
+     ],
+     "explanation": "Was + participio."
+    },
+    {
+     "id": "b2-u3-l2-q5",
+     "type": "dictation",
+     "focus": "Expresiones para problemas y soluciones",
+     "audio": "The delay was due to a leak in the main pipe.",
+     "es": "El atraso se debió a una fuga en la tubería principal.",
+     "accept": [
+      "The delay was due to a leak in the main pipe."
+     ],
+     "explanation": "Due to = debido a."
+    }
+   ]
+  },
+  {
+   "id": "b2-u3-l3",
+   "title": "Si lo hubiera sabido",
+   "topic": "general",
+   "words": [
+    {
+     "id": "b2-u3-l3-w1",
+     "en": "regret",
+     "es": "arrepentirse de",
+     "example": {
+      "en": "I {regret} not learning to swim as a child.",
+      "es": "Me arrepiento de no haber aprendido a nadar en mi infancia."
+     }
+    },
+    {
+     "id": "b2-u3-l3-w2",
+     "en": "on purpose",
+     "es": "a propósito",
+     "example": {
+      "en": "I'm sure he didn't do it {on purpose}.",
+      "es": "Seguro que no lo hizo a propósito."
+     }
+    },
+    {
+     "id": "b2-u3-l3-w3",
+     "en": "otherwise",
+     "es": "de lo contrario",
+     "example": {
+      "en": "Write it down; {otherwise}, you'll forget.",
+      "es": "Anótalo; de lo contrario, se te va a olvidar."
+     }
+    },
+    {
+     "id": "b2-u3-l3-w4",
+     "en": "miss out on",
+     "es": "perderse una oportunidad",
+     "example": {
+      "en": "Don't {miss out on} this offer.",
+      "es": "No te pierdas esta oferta."
+     }
+    },
+    {
+     "id": "b2-u3-l3-w5",
+     "en": "in hindsight",
+     "es": "mirándolo ahora, en retrospectiva",
+     "example": {
+      "en": "{In hindsight}, moving here was a great decision.",
+      "es": "Mirándolo ahora, cambiarnos aquí fue una gran decisión."
+     }
+    }
+   ],
+   "tip": {
+    "title": "Imaginar un pasado distinto",
+    "text": "If + had + participio, would have + participio. Hablas de algo que ya no se puede cambiar.",
+    "examples": [
+     {
+      "en": "If I had known, I would have come.",
+      "es": "Si hubiera sabido, habría venido."
+     },
+     {
+      "en": "If it hadn't rained, we would have finished.",
+      "es": "Si no hubiera llovido, habríamos terminado."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u3-l3-lis",
+    "audio": [
+     "How was the concert?",
+     "I didn't go. If I'd known they were adding more tickets, I would have waited. I sold mine on Monday."
+    ],
+    "prompt": "What happened?",
+    "options": [
+     "He sold his ticket and missed the concert",
+     "He bought two tickets by mistake",
+     "The concert was called off",
+     "He arrived late at the concert"
+    ],
+    "answer": "He sold his ticket and missed the concert",
+    "explanation": "«I sold mine on Monday»: vendió su entrada y no fue."
+   },
+   "speak": [
+    {
+     "id": "b2-u3-l3-s1",
+     "en": "If I had known, I would have helped you.",
+     "es": "Si hubiera sabido, te habría ayudado."
+    },
+    {
+     "id": "b2-u3-l3-s2",
+     "en": "In hindsight, it wasn't a good idea.",
+     "es": "Mirándolo ahora, no fue una buena idea."
+    },
+    {
+     "id": "b2-u3-l3-s3",
+     "en": "I don't regret anything.",
+     "es": "No me arrepiento de nada."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u3-l3-q1",
+     "type": "mcq",
+     "focus": "Tercer condicional",
+     "prompt": "If we ___ earlier, we wouldn't have missed the flight.",
+     "options": [
+      "had left",
+      "would have left",
+      "have left",
+      "would leave"
+     ],
+     "answer": "had left",
+     "explanation": "En la parte con if va had + participio, nunca would."
+    },
+    {
+     "id": "b2-u3-l3-q2",
+     "type": "cloze",
+     "focus": "Tercer condicional",
+     "prompt": "If she had asked me, I would have ___ (say) yes.",
+     "accept": [
+      "said"
+     ],
+     "explanation": "Would have + participio: said."
+    },
+    {
+     "id": "b2-u3-l3-q3",
+     "type": "order",
+     "focus": "Tercer condicional",
+     "es": "Te habría llamado si hubiera sabido.",
+     "answer": "I would have called you if I had known.",
+     "accept": [
+      "If I had known I would have called you"
+     ],
+     "explanation": "Would have + participio, if + had + participio."
+    },
+    {
+     "id": "b2-u3-l3-q4",
+     "type": "translate",
+     "focus": "Tercer condicional",
+     "es": "Si hubiera sabido, habría venido.",
+     "hint": "know · come",
+     "accept": [
+      "If I had known I would have come",
+      "If I'd known I would have come",
+      "I would have come if I had known",
+      "I would have come if I'd known"
+     ],
+     "explanation": "If + had known, would have come."
+    },
+    {
+     "id": "b2-u3-l3-q5",
+     "type": "mcq",
+     "focus": "Expresiones para problemas y soluciones",
+     "prompt": "Take the highway; ___, you'll be stuck in traffic.",
+     "options": [
+      "otherwise",
+      "in hindsight",
+      "on purpose",
+      "although"
+     ],
+     "answer": "otherwise",
+     "explanation": "Otherwise = de lo contrario."
+    }
+   ]
+  },
+  {
+   "id": "b2-u3-l4",
+   "title": "Quejas y reclamos",
+   "topic": "general",
+   "words": [
+    {
+     "id": "b2-u3-l4-w1",
+     "en": "refund",
+     "es": "reembolso",
+     "example": {
+      "en": "I'd like a {refund}, please.",
+      "es": "Quisiera un reembolso, por favor."
+     }
+    },
+    {
+     "id": "b2-u3-l4-w2",
+     "en": "faulty",
+     "es": "defectuoso",
+     "example": {
+      "en": "The charger was {faulty}, so they gave me a new one.",
+      "es": "El cargador era defectuoso, así que me dieron uno nuevo."
+     }
+    },
+    {
+     "id": "b2-u3-l4-w3",
+     "en": "complain about",
+     "es": "reclamar por",
+     "example": {
+      "en": "The neighbors {complained about} the noise.",
+      "es": "Los vecinos reclamaron por el ruido."
+     }
+    },
+    {
+     "id": "b2-u3-l4-w4",
+     "en": "put up with",
+     "es": "soportar, aguantar",
+     "example": {
+      "en": "I can't {put up with} this heat anymore.",
+      "es": "Ya no puedo soportar este calor."
+     }
+    },
+    {
+     "id": "b2-u3-l4-w5",
+     "en": "sort out",
+     "es": "resolver, arreglar",
+     "example": {
+      "en": "Don't worry, we'll {sort out} the problem today.",
+      "es": "No te preocupes, hoy resolvemos el problema."
+     }
+    }
+   ],
+   "tip": {
+    "title": "Pedir con cortesía",
+    "text": "En una pregunta indirecta el orden es el de una frase normal: sujeto + verbo, sin do/does/did.",
+    "examples": [
+     {
+      "en": "Could you tell me where the office is?",
+      "es": "¿Me podría decir dónde está la oficina?"
+     },
+     {
+      "en": "I was wondering if you could help me.",
+      "es": "Quería saber si me podría ayudar."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u3-l4-lis",
+    "audio": [
+     "I bought these headphones last week, and one side doesn't work.",
+     "I'm sorry about that. I can't give you a refund without the receipt, but I can exchange them for a new pair."
+    ],
+    "prompt": "What does the man offer?",
+    "options": [
+     "To replace the headphones",
+     "To repair the headphones",
+     "To give the money back",
+     "To give a discount"
+    ],
+    "answer": "To replace the headphones",
+    "explanation": "«I can exchange them for a new pair»: ofrece cambiarlos, no devolver el dinero."
+   },
+   "speak": [
+    {
+     "id": "b2-u3-l4-s1",
+     "en": "I'd like to make a complaint.",
+     "es": "Quisiera hacer un reclamo."
+    },
+    {
+     "id": "b2-u3-l4-s2",
+     "en": "I was wondering if I could get a refund.",
+     "es": "Quería saber si me podrían dar un reembolso."
+    },
+    {
+     "id": "b2-u3-l4-s3",
+     "en": "Could you tell me when it will be ready?",
+     "es": "¿Me podría decir cuándo va a estar listo?"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u3-l4-q1",
+     "type": "mcq",
+     "focus": "Preguntas indirectas y corteses",
+     "prompt": "Could you tell me where ___?",
+     "options": [
+      "the restroom is",
+      "is the restroom",
+      "does the restroom is",
+      "the restroom"
+     ],
+     "answer": "the restroom is",
+     "explanation": "Pregunta indirecta: sujeto + verbo."
+    },
+    {
+     "id": "b2-u3-l4-q2",
+     "type": "cloze",
+     "focus": "Preguntas indirectas y corteses",
+     "prompt": "I was wondering ___ you could change my reservation.",
+     "es": "Quería saber si podría cambiar mi reserva.",
+     "accept": [
+      "if",
+      "whether"
+     ],
+     "explanation": "I was wondering if… = quería saber si…"
+    },
+    {
+     "id": "b2-u3-l4-q3",
+     "type": "order",
+     "focus": "Preguntas indirectas y corteses",
+     "es": "¿Sabes a qué hora cierra la tienda?",
+     "answer": "Do you know what time the store closes?",
+     "accept": [],
+     "explanation": "En la indirecta no va does: the store closes."
+    },
+    {
+     "id": "b2-u3-l4-q4",
+     "type": "translate",
+     "focus": "Expresiones para problemas y soluciones",
+     "es": "Quisiera un reembolso.",
+     "hint": "I'd like",
+     "accept": [
+      "I would like a refund",
+      "I would like to get a refund",
+      "I would like to have a refund",
+      "I want a refund"
+     ],
+     "explanation": "I'd like es más cortés que I want."
+    },
+    {
+     "id": "b2-u3-l4-q5",
+     "type": "mcq",
+     "focus": "Expresiones para problemas y soluciones",
+     "prompt": "I don't know how you ___ that noise every night.",
+     "options": [
+      "put up with",
+      "sort out",
+      "complain",
+      "get rid"
+     ],
+     "answer": "put up with",
+     "explanation": "Put up with = aguantar."
+    }
+   ]
+  },
+  {
+   "id": "b2-u3-l5",
+   "title": "Proponer soluciones",
+   "topic": "work",
+   "words": [
+    {
+     "id": "b2-u3-l5-w1",
+     "en": "workaround",
+     "es": "solución provisoria",
+     "example": {
+      "en": "It's not perfect, but it's a good {workaround}.",
+      "es": "No es perfecto, pero es una buena solución provisoria."
+     }
+    },
+    {
+     "id": "b2-u3-l5-w2",
+     "en": "come up with",
+     "es": "idear, proponer",
+     "example": {
+      "en": "The team {came up with} a better idea.",
+      "es": "El equipo ideó algo mejor."
+     }
+    },
+    {
+     "id": "b2-u3-l5-w3",
+     "en": "cut down on",
+     "es": "reducir (consumo o gasto)",
+     "example": {
+      "en": "We need to {cut down on} fuel consumption.",
+      "es": "Tenemos que reducir el consumo de combustible."
+     }
+    },
+    {
+     "id": "b2-u3-l5-w4",
+     "en": "look into",
+     "es": "investigar, revisar un asunto",
+     "example": {
+      "en": "I'll {look into} it and get back to you.",
+      "es": "Lo voy a revisar y te respondo."
+     }
+    },
+    {
+     "id": "b2-u3-l5-w5",
+     "en": "worth",
+     "es": "que vale la pena",
+     "example": {
+      "en": "It's {worth} checking the filters first.",
+      "es": "Vale la pena revisar primero los filtros."
+     }
+    }
+   ],
+   "tip": {
+    "title": "Suggest y worth",
+    "text": "Después de suggest, recommend y worth, el verbo va con -ing. No se dice «suggest to do» ni «suggest you to do».",
+    "examples": [
+     {
+      "en": "I suggest starting earlier.",
+      "es": "Sugiero empezar más temprano."
+     },
+     {
+      "en": "It's worth trying.",
+      "es": "Vale la pena intentarlo."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u3-l5-lis",
+    "audio": [
+     "The trucks are waiting almost twenty minutes at the crusher.",
+     "What if we changed the lunch schedule? If the shifts didn't all stop at the same time, the line would be much shorter."
+    ],
+    "prompt": "What does the man suggest?",
+    "options": [
+     "Having lunch at different times",
+     "Buying more trucks",
+     "Closing the crusher at lunch",
+     "Making the lunch break longer"
+    ],
+    "answer": "Having lunch at different times",
+    "explanation": "«If the shifts didn't all stop at the same time»: propone que no almuercen todos a la misma hora."
+   },
+   "speak": [
+    {
+     "id": "b2-u3-l5-s1",
+     "en": "Why don't we try a different approach?",
+     "es": "¿Por qué no probamos otro enfoque?"
+    },
+    {
+     "id": "b2-u3-l5-s2",
+     "en": "I suggest checking the numbers again.",
+     "es": "Sugiero revisar los números de nuevo."
+    },
+    {
+     "id": "b2-u3-l5-s3",
+     "en": "I'll look into it and get back to you.",
+     "es": "Lo voy a revisar y te respondo."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u3-l5-q1",
+     "type": "mcq",
+     "focus": "suggest / worth + -ing",
+     "prompt": "I suggest ___ the meeting to the afternoon.",
+     "options": [
+      "moving",
+      "to move",
+      "you to move",
+      "move"
+     ],
+     "answer": "moving",
+     "explanation": "Suggest + -ing."
+    },
+    {
+     "id": "b2-u3-l5-q2",
+     "type": "cloze",
+     "focus": "suggest / worth + -ing",
+     "prompt": "It's worth ___ (ask) the supplier for a discount.",
+     "accept": [
+      "asking"
+     ],
+     "explanation": "Worth + -ing."
+    },
+    {
+     "id": "b2-u3-l5-q3",
+     "type": "order",
+     "focus": "Expresiones para problemas y soluciones",
+     "es": "Tenemos que idear un plan mejor.",
+     "answer": "We have to come up with a better plan.",
+     "accept": [],
+     "explanation": "Come up with = idear."
+    },
+    {
+     "id": "b2-u3-l5-q4",
+     "type": "translate",
+     "focus": "suggest / worth + -ing",
+     "es": "Sugiero empezar temprano.",
+     "hint": "suggest · start",
+     "accept": [
+      "I suggest starting early",
+      "I suggest beginning early",
+      "I suggest that we start early",
+      "I suggest we start early"
+     ],
+     "explanation": "Suggest + -ing, o suggest (that) we + verbo."
+    },
+    {
+     "id": "b2-u3-l5-q5",
+     "type": "dictation",
+     "focus": "Expresiones para problemas y soluciones",
+     "audio": "We're trying to cut down on waiting times.",
+     "es": "Estamos tratando de reducir los tiempos de espera.",
+     "accept": [
+      "We're trying to cut down on waiting times."
+     ],
+     "explanation": "Cut down on = reducir."
+    }
+   ]
+  }
+ ],
+ "control": [
+  {
+   "id": "b2-u3-c1",
+   "type": "mcq",
+   "focus": "Tercer condicional",
+   "prompt": "If you had told me, I ___ you at the airport.",
+   "options": [
+    "would have met",
+    "would meet",
+    "had met",
+    "met"
+   ],
+   "answer": "would have met",
+   "explanation": "Would have + participio en la consecuencia."
+  },
+  {
+   "id": "b2-u3-c2",
+   "type": "mcq",
+   "focus": "should have / shouldn't have",
+   "prompt": "The soup is too salty. I ___ so much salt.",
+   "options": [
+    "shouldn't have added",
+    "shouldn't add",
+    "didn't should add",
+    "mustn't add"
+   ],
+   "answer": "shouldn't have added",
+   "explanation": "Se hizo y fue un error: shouldn't have + participio."
+  },
+  {
+   "id": "b2-u3-c3",
+   "type": "cloze",
+   "focus": "Voz pasiva en pasado",
+   "prompt": "The documents were ___ (send) to the wrong address.",
+   "accept": [
+    "sent"
+   ],
+   "explanation": "Were + participio: sent."
+  },
+  {
+   "id": "b2-u3-c4",
+   "type": "cloze",
+   "focus": "suggest / worth + -ing",
+   "prompt": "I recommend ___ (take) the train; it's faster.",
+   "accept": [
+    "taking"
+   ],
+   "explanation": "Recommend + -ing."
+  },
+  {
+   "id": "b2-u3-c5",
+   "type": "order",
+   "focus": "Preguntas indirectas y corteses",
+   "es": "¿Me puedes decir cuánto cuesta?",
+   "answer": "Can you tell me how much it costs?",
+   "accept": [],
+   "explanation": "Pregunta indirecta: how much it costs, sin does."
+  },
+  {
+   "id": "b2-u3-c6",
+   "type": "translate",
+   "focus": "should have / shouldn't have",
+   "es": "Debiste haber preguntado.",
+   "hint": "should have · ask",
+   "accept": [
+    "You should have asked"
+   ],
+   "explanation": "Should have + participio."
+  },
+  {
+   "id": "b2-u3-c7",
+   "type": "dictation",
+   "focus": "Tercer condicional",
+   "audio": "If I'd known, I would have waited.",
+   "es": "Si hubiera sabido, habría esperado.",
+   "accept": [
+    "If I'd known, I would have waited."
+   ],
+   "explanation": "I'd known = I had known."
+  },
+  {
+   "id": "b2-u3-c8",
+   "type": "mcq",
+   "focus": "Expresiones para problemas y soluciones",
+   "prompt": "The technician is ___ the problem right now.",
+   "options": [
+    "looking into",
+    "coming up with",
+    "putting up with",
+    "running into"
+   ],
+   "answer": "looking into",
+   "explanation": "Look into = investigar un asunto."
+  }
+ ]
+}

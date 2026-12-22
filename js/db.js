@@ -86,6 +86,7 @@ export async function requestPersistence() {
 
 export const DEFAULT_SETTINGS = {
   rate: 'normal', // 'normal' | 'slow'
+  duration: 8, // minutos por sesión: 5 | 8 | 15
 };
 
 export async function loadSettings() {

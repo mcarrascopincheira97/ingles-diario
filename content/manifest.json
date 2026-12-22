@@ -1,5 +1,5 @@
 {
-  "contentVersion": 2,
+  "contentVersion": 3,
   "variant": "en-US",
   "placement": [
     "placement/a1.json",
@@ -9,5 +9,11 @@
     "placement/c1.json"
   ],
   "selfassess": "selfassess.json",
-  "voiceSample": "Good morning. The safety meeting starts at seven."
+  "voiceSample": "Good morning. The safety meeting starts at seven.",
+  "units": [
+    "units/b2-u1.json",
+    "units/b2-u2.json",
+    "units/b2-u3.json",
+    "units/b2-u4.json"
+  ]
 }

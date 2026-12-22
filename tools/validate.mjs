@@ -176,6 +176,77 @@ if (!listMatch) {
   for (const f of mustCache) if (!assets.has(f)) err('sw.js', `falta precargar ${f.split(sep).join('/')}`);
 }
 
+// ---------- Unidades y lecciones ----------
+const distinct = (list) => new Set(list.map(normalize)).size === list.length;
+let lessonCount = 0;
+let wordCount = 0;
+let workLessons = 0;
+const seenQuiz = new Map();
+function checkExercise(e, where) {
+  registerId(e.id, where);
+  if (!isStr(e.focus)) err(where, 'falta focus');
+  if (!isStr(e.explanation)) err(where, 'falta explicación en español');
+  const key = normalize(e.prompt ?? e.answer ?? e.audio ?? e.es);
+  if (seenQuiz.has(key)) err(where, `ejercicio duplicado de ${seenQuiz.get(key)}`);
+  else seenQuiz.set(key, e.id);
+  if (e.type === 'mcq') {
+    if (!isStr(e.prompt)) err(where, 'falta prompt');
+    if (e.options?.length !== 4 || !e.options.every(isStr) || !distinct(e.options)) err(where, 'debe tener 4 opciones distintas');
+    if (!e.options?.includes(e.answer)) err(where, 'la respuesta no está entre las opciones');
+  } else if (e.type === 'cloze') {
+    if ((e.prompt?.match(/___/g) ?? []).length !== 1) err(where, 'debe tener exactamente un espacio ___');
+    if (!e.accept?.length || !e.accept.every(isStr)) err(where, 'faltan respuestas aceptadas');
+    if (!/\(.+\)/.test(e.prompt) && !isStr(e.es)) err(where, 'necesita el verbo entre paréntesis o la traducción');
+  } else if (e.type === 'order') {
+    if (!isStr(e.answer) || !isStr(e.es)) err(where, 'faltan la frase o su traducción');
+    const n = e.answer.split(' ').length;
+    if (n < 4 || n > 13) err(where, `tiene ${n} palabras para ordenar (de 4 a 13)`);
+    const letters = (s) => normalize(s).split(' ').sort().join(' ');
+    for (const a of e.accept) if (letters(a) !== letters(e.answer)) err(where, `variante con otras palabras: "${a}"`);
+  } else if (e.type === 'translate') {
+    if (!isStr(e.es) || !isStr(e.hint) || !e.accept?.length || !e.accept.every(isStr)) err(where, 'faltan es, hint o accept');
+  } else if (e.type === 'dictation') {
+    if (!isStr(e.audio) || !isStr(e.es) || e.accept?.[0] !== e.audio) err(where, 'dictado incompleto');
+  } else err(where, `tipo desconocido "${e.type}"`);
+}
+for (const file of manifest?.units ?? []) {
+  const u = readJson(`content/${file}`);
+  if (!u) continue;
+  registerId(u.id, file);
+  if (!LEVELS.includes(u.level)) err(u.id, 'nivel inválido');
+  if (!(u.objectives?.length >= 2 && u.objectives.length <= 3)) err(u.id, 'debe tener 2 o 3 objetivos');
+  if (![u.title, u.grammar, u.situation].every(isStr)) err(u.id, 'faltan título, gramática o situación');
+  if (u.lessons.length < 3 || u.lessons.length > 5) err(u.id, 'debe tener de 3 a 5 lecciones');
+  if (u.control.length !== 8) err(u.id, 'el control debe tener 8 preguntas');
+  const words = u.lessons.flatMap((l) => l.words);
+  if (words.length < 20 || words.length > 30) err(u.id, `tiene ${words.length} palabras (de 20 a 30)`);
+  for (const f of ['en', 'es']) if (!distinct(words.map((w) => w[f]))) err(u.id, `hay palabras con el mismo "${f}"`);
+  if (!distinct(words.map((w) => w.example.es))) err(u.id, 'hay ejemplos con la misma traducción');
+  for (const l of u.lessons) {
+    lessonCount++;
+    if (l.topic === 'work') workLessons++;
+    registerId(l.id, file);
+    if (!isStr(l.title) || !TOPICS.includes(l.topic)) err(l.id, 'título o tema inválido');
+    if (l.words.length !== 5 || l.speak.length !== 3 || l.quiz.length !== 5) err(l.id, 'debe tener 5 palabras, 3 frases para hablar y 5 preguntas');
+    for (const w of l.words) {
+      wordCount++;
+      registerId(w.id, l.id);
+      if (!/^[^{}]*\{[^{}]+\}[^{}]*$/.test(w.example.en)) err(w.id, 'el ejemplo debe marcar la palabra entre llaves una vez');
+      if (![w.en, w.es, w.example.es].every(isStr)) err(w.id, 'faltan textos');
+    }
+    for (const s of l.speak) {
+      registerId(s.id, l.id);
+      if (!isStr(s.en) || !isStr(s.es)) err(s.id, 'faltan textos');
+    }
+    const li = l.listening;
+    registerId(li.id, l.id);
+    if (li.options.length !== 4 || !distinct(li.options) || !li.options.includes(li.answer) || !isStr(li.explanation)) err(li.id, 'escucha inválida');
+    if (!isStr(l.tip.title) || !isStr(l.tip.text) || l.tip.examples.length < 1) err(l.id, 'falta la explicación de gramática');
+    l.quiz.forEach((e) => checkExercise(e, l.id + ' › ' + e.id));
+  }
+  u.control.forEach((e) => checkExercise(e, u.id + ' › ' + e.id));
+}
+
 // ---------- Audios pregrabados ----------
 const audioIndex = readJson('audio/index.json') ?? {};
 const spec = audioSpec();
@@ -198,6 +269,8 @@ for (const L of LEVELS) {
 }
 console.log(`Total: ${items.length} ítems, ${passages.size} textos de lectura, ${spec.length} audios.`);
 console.log(`Posición de la respuesta correcta en el JSON (1.ª a 4.ª): ${answerPos.slice(0, 4).join(' / ')} (la app baraja las opciones).`);
+
+console.log(`Ruta: ${manifest.units.length} unidades, ${lessonCount} lecciones (${workLessons} de trabajo), ${wordCount} palabras.`);
 
 if (warnings.length) {
   console.log(`\nAdvertencias (${warnings.length}):`);
