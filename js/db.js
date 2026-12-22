@@ -75,6 +75,38 @@ export async function clearAll() {
   });
 }
 
+// Lee todo para el respaldo: almacén → [{ key, value }].
+export async function dumpAll() {
+  const db = await openDB();
+  return new Promise((resolve, reject) => {
+    const tx = db.transaction(STORES, 'readonly');
+    const reqs = STORES.map((s) => [s, tx.objectStore(s).getAllKeys(), tx.objectStore(s).getAll()]);
+    tx.oncomplete = () => resolve(Object.fromEntries(reqs.map(([s, keys, values]) => [s, keys.result.map((key, i) => ({ key, value: values.result[i] }))])));
+    tx.onerror = () => reject(tx.error);
+  });
+}
+
+// Reemplaza todo por el respaldo en una sola operación: si algo falla, no cambia nada.
+export async function restoreAll(stores) {
+  const db = await openDB();
+  await new Promise((resolve, reject) => {
+    const tx = db.transaction(STORES, 'readwrite');
+    tx.oncomplete = resolve;
+    tx.onerror = () => reject(tx.error);
+    tx.onabort = () => reject(tx.error);
+    try {
+      for (const name of STORES) {
+        const store = tx.objectStore(name);
+        store.clear();
+        for (const { key, value } of stores[name]) store.keyPath ? store.put(value) : store.put(value, key);
+      }
+    } catch (e) {
+      tx.abort();
+      reject(e);
+    }
+  });
+}
+
 // Pide al navegador que no borre los datos si falta espacio (Safari 17+).
 export async function requestPersistence() {
   try {

@@ -1,4 +1,4 @@
-// Genera los audios en inglés con Kokoro (voz de código abierto, licencia Apache 2.0).
+// Genera los audios (inglés y español) con Kokoro (voz de código abierto, licencia Apache 2.0).
 // Se ejecuta en el computador, no en el teléfono. Solo genera los que faltan.
 //
 // Uso:  node tools/make-audio.mjs <carpeta-kokoro> [parte/total]
@@ -9,7 +9,7 @@ import { existsSync, mkdirSync, readdirSync, rmSync, writeFileSync } from 'node:
 import { createRequire } from 'node:module';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { audioSpec, ROOT, VOICES } from './audio-spec.mjs';
+import { audioSpec, ROOT, SPANISH_VOICE, VOICES } from './audio-spec.mjs';
 
 const dir = process.argv[2];
 if (!dir) {
@@ -59,7 +59,9 @@ if (missing.length) {
     const parts = [];
     let sr = 24000;
     for (const [i, line] of a.lines.entries()) {
-      const r = await tts.generate(line, { voice: VOICES[i % 2], speed: a.speed });
+      const r = a.phonemes
+        ? await tts.generate_from_ids(tts.tokenizer(a.phonemes, { truncation: true }).input_ids, { voice: SPANISH_VOICE, speed: a.speed })
+        : await tts.generate(line, { voice: VOICES[i % 2], speed: a.speed });
       sr = r.sampling_rate;
       parts.push(new Float32Array(Math.round(sr * (i ? 0.4 : 0.15))), clean(r.audio, sr));
     }

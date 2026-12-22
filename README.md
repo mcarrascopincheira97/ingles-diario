@@ -4,8 +4,8 @@ App para practicar inglés general y de trabajo todos los días, de A1 a C1.
 Funciona en el iPhone como una app instalada desde Safari, sin conexión, sin
 registro y sin enviar datos a ninguna parte.
 
-> Estado: test de nivel y sesión diaria con 4 unidades de nivel B2. Faltan el modo de escucha y el respaldo.
-> Este README se completará al final con las instrucciones de respaldo.
+> Estado: test de nivel, sesión diaria con 4 unidades de nivel B2, modo escucha y respaldo.
+> Faltan las unidades de los otros niveles, la racha y ajustar la mezcla de trabajo y general.
 
 ---
 
@@ -67,8 +67,39 @@ dentro de `sw.js`.
 Tu progreso **no se pierde** al actualizar: está guardado aparte (IndexedDB).
 Ojo: si **borras el ícono** de la app, iOS borra también tu progreso.
 
-## 4. Respaldo e importación
-Todavía no está disponible. Mientras tanto, no borres el ícono de la app: se perdería tu progreso.
+## 4. Respaldo y restauración
+
+**Guardar:** en la app, **Ajustes → Guardar respaldo → Guardar en Archivos**. Elige una carpeta
+de iCloud Drive para no perderlo si cambias de teléfono. Conviene hacerlo una vez a la semana.
+
+**Restaurar:** **Ajustes → Restaurar respaldo** y elige el archivo `ingles-diario-FECHA.json`.
+Reemplaza todo el progreso actual. En una instalación nueva, toca
+**Ya tengo un respaldo** en la primera pantalla: no hace falta repetir el test.
+
+La app no envía el archivo a ninguna parte: tú eliges dónde queda.
+
+## 5. Recordatorio diario
+
+La app no envía avisos. En el iPhone, la app **Atajos** puede hacerlo:
+**Automatización → + → Hora del día**, elige la hora, **Diariamente** y **Ejecutar inmediatamente**.
+Agrega la acción **Mostrar notificación** con el texto «Hora de practicar inglés».
+No uses «Abrir URL»: abre Safari, y ahí no está tu progreso.
+
+## 6. Modo escucha
+
+Desde Inicio, 10, 20 o 30 minutos de frases: inglés, pausa, español, inglés.
+La app debe quedar abierta en pantalla: iOS puede cortar el audio de una app web al
+bloquear el teléfono o cambiar de app.
+
+## 7. Qué revisar en el iPhone después de una actualización
+
+- [ ] Se abre desde el ícono, y en Ajustes aparece la versión nueva.
+- [ ] El progreso anterior sigue ahí.
+- [ ] En modo avión se puede empezar una sesión y suena el audio.
+- [ ] El teclado no tapa el botón «Comprobar».
+- [ ] El modo escucha pasa de una frase a otra solo y la pantalla no se apaga.
+- [ ] «Guardar respaldo» abre el menú de compartir y el archivo queda en Archivos.
+- [ ] «Restaurar respaldo» acepta ese archivo y recupera el progreso.
 
 ---
 
@@ -82,16 +113,16 @@ Requiere [Node.js](https://nodejs.org) en el computador.
 | `node tools/validate.mjs` | Revisa el contenido JSON (esquema, IDs, respuestas, distribución). |
 | `node --test tests/*.test.mjs` | Ejecuta los tests unitarios. |
 | `node tools/make-icons.mjs` | Regenera los íconos. |
-| `node tools/make-audio.mjs <carpeta>` | Genera los audios que falten. Necesita la voz Kokoro descargada (ver el inicio del archivo). |
+| `node tools/make-audio.mjs <carpeta>` | Genera los audios que falten, en inglés y español. Necesita la voz Kokoro descargada (ver el inicio del archivo). |
 
 Las voces son de [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (licencia Apache 2.0):
-Heart como voz principal y Michael como segunda voz en los diálogos. Son voces sintéticas.
+Heart como voz principal, Michael como segunda voz en los diálogos y Dora para el español. Son voces sintéticas.
 
 Estructura:
 
 ```
 index.html, app.css, manifest.webmanifest, sw.js   base de la PWA
-js/core/        lógica pura (test adaptativo, nivel, normalización)
+js/core/        lógica pura (test, sesión, repaso, modo escucha, respaldo)
 js/ui/screens/  pantallas
 js/db.js        IndexedDB con esquema versionado y migraciones
 js/audio.js     reproduce los audios en inglés pregrabados

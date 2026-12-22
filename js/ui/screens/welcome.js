@@ -1,7 +1,13 @@
 import { h, btn } from '../dom.js';
+import { restorePicker } from '../restore.js';
 
 export async function render(root, ctx) {
   const active = await ctx.db.get('meta', 'activeTest');
+  const problem = h('p', { class: 'bad', role: 'alert', hidden: true });
+  const restore = restorePicker(ctx, (text) => {
+    problem.textContent = text;
+    problem.hidden = false;
+  });
   root.append(
     h('div', { class: 'screen-body' },
       h('span', { class: 'eyebrow', style: 'margin-top:28px' }, 'Test de nivel'),
@@ -15,8 +21,11 @@ export async function render(root, ctx) {
         h('li', {}, 'Si sales, tu avance queda guardado.'),
       ),
       h('p', { class: 'notice' }, 'Algunas preguntas tienen audio. Sube el volumen o usa audífonos.'),
+      problem,
+      restore,
     ),
     h('div', { class: 'actions' },
+      btn('Ya tengo un respaldo', () => restore.click(), 'text'),
       btn(active ? 'Continuar el test' : 'Empezar el test de nivel', () => ctx.go(active?.phase === 'selfassess' ? 'selfassess' : 'test')),
     ),
   );

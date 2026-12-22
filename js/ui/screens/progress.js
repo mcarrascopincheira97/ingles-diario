@@ -5,11 +5,12 @@ import { MASTERED_DAYS } from '../../core/srs.js';
 
 export async function render(root, ctx) {
   const today = dayNumber();
-  const [sessions, cards, tests] = await Promise.all([ctx.db.getAll('sessions'), ctx.db.getAll('cards'), ctx.tests()]);
+  const [sessions, cards, tests, listened = []] = await Promise.all([ctx.db.getAll('sessions'), ctx.db.getAll('cards'), ctx.tests(), ctx.db.get('meta', 'listening')]);
   const week = sessions.filter((s) => today - s.day < 7);
+  const heard = listened.filter((x) => today - x.day < 7);
   const words = cards.filter((c) => ctx.content.index.words.has(c.id));
-  const days = new Set(week.map((s) => s.day)).size;
-  const minutes = week.reduce((a, s) => a + s.minutes, 0);
+  const days = new Set([...week, ...heard].map((s) => s.day)).size;
+  const minutes = [...week, ...heard].reduce((a, s) => a + s.minutes, 0);
   const stat = (n, label) => h('div', { class: 'stat' }, h('strong', {}, String(n)), label);
   root.append(
     h('div', { class: 'screen-body' },

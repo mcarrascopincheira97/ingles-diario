@@ -1,6 +1,6 @@
 // Punto de entrada: arranque, navegación entre pantallas y actualizaciones.
 
-import { openDB, get, put, del, getAll, clearAll, loadSettings, saveSettings, requestPersistence } from './db.js';
+import { openDB, get, put, del, getAll, clearAll, dumpAll, restoreAll, loadSettings, saveSettings, requestPersistence } from './db.js';
 import { loadContent } from './content.js';
 import * as audio from './audio.js';
 import { h, btn } from './ui/dom.js';
@@ -9,12 +9,13 @@ import * as test from './ui/screens/test.js';
 import * as selfassess from './ui/screens/selfassess.js';
 import * as result from './ui/screens/result.js';
 import * as session from './ui/screens/session.js';
+import * as listening from './ui/screens/listening.js';
 import * as home from './ui/screens/home.js';
 import * as route from './ui/screens/route.js';
 import * as progress from './ui/screens/progress.js';
 import * as settings from './ui/screens/settings.js';
 
-const SCREENS = { welcome, test, selfassess, result, session, home, route, progress, settings };
+const SCREENS = { welcome, test, selfassess, result, session, listening, home, route, progress, settings };
 const TABS = [
   ['home', 'Inicio'],
   ['route', 'Ruta'],
@@ -32,7 +33,7 @@ const ctx = {
   settings: null,
   content: null,
   audio,
-  db: { get, put, del, getAll, clearAll },
+  db: { get, put, del, getAll, clearAll, dumpAll, restoreAll },
   go,
   async saveSettings(patch) {
     ctx.settings = { ...ctx.settings, ...patch };

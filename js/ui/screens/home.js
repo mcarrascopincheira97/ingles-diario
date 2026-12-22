@@ -47,8 +47,16 @@ export async function render(root, ctx) {
     body.append(
       h('div', { class: 'card' },
         h('span', { class: 'eyebrow' }, 'Tu nivel estimado'),
-        h('p', { class: 'big-level', style: 'font-size:48px' }, last.result.global.label),
-        btn('Ver resultado completo', () => ctx.go('result', { testId: last.id }), 'text', { class: 'btn btn-text btn-small' })),
+        h('div', { class: 'level-line' },
+          h('p', { class: 'big-level' }, last.result.global.label),
+          btn('Ver resultado', () => ctx.go('result', { testId: last.id }), 'text', { class: 'btn btn-text btn-small', style: 'width:auto' }))),
+    );
+
+    body.append(
+      h('div', { class: 'card' },
+        h('h2', { style: 'margin:0 0 6px' }, 'Modo escucha'),
+        h('p', { class: 'muted small', style: 'margin:0 0 12px' }, 'Escucha frases en inglés y español sin tocar la pantalla.'),
+        btn('Abrir modo escucha', () => ctx.go('listening'), 'secondary')),
     );
 
     const nextTest = last.date + RETEST_DAYS * DAY_MS;

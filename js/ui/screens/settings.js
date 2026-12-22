@@ -1,6 +1,8 @@
-// Ajustes: duración de la sesión, velocidad de voz y reinicio del progreso.
+// Ajustes: duración, velocidad de voz, recordatorio, respaldo y reinicio del progreso.
 
-import { h, btn } from '../dom.js';
+import { h, btn, announce, formatDate } from '../dom.js';
+import { makeBackup, backupName } from '../../core/backup.js';
+import { restorePicker } from '../restore.js';
 import { DEFAULT_SETTINGS } from '../../db.js';
 
 export async function render(root, ctx) {
@@ -10,6 +12,7 @@ export async function render(root, ctx) {
       const b = h('button', { type: 'button', class: 'option center', 'aria-pressed': String(ctx.settings[key] === value) }, label);
       b.addEventListener('click', async () => {
         await ctx.saveSettings({ [key]: value });
+        prepareBackup();
         buttons.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
       });
       return b;
@@ -18,6 +21,42 @@ export async function render(root, ctx) {
   }
 
   ctx.audio.preload('sample');
+
+  // ---------- Respaldo ----------
+  // El archivo se prepara antes: iOS exige que «Compartir» se abra en el instante del toque.
+  let backup = null;
+  async function prepareBackup() {
+    const now = Date.now();
+    const text = JSON.stringify(makeBackup(await ctx.db.dumpAll(), now));
+    backup = new File([text], backupName(now), { type: 'application/json' });
+  }
+  await prepareBackup();
+
+  const status = h('p', { class: 'small', hidden: true, style: 'margin-top:12px' });
+  function say(text, ok = true) {
+    status.hidden = false;
+    status.className = `small ${ok ? 'ok' : 'bad'}`;
+    status.textContent = text;
+    announce(text);
+  }
+
+  async function exportBackup() {
+    if (navigator.canShare?.({ files: [backup] })) {
+      try {
+        await navigator.share({ files: [backup] });
+        say('Listo. Comprueba que el archivo quedó en la app Archivos.');
+      } catch (e) {
+        if (e.name !== 'AbortError') say('No se pudo abrir el menú para guardar. Inténtalo de nuevo.', false);
+      }
+      return;
+    }
+    const url = URL.createObjectURL(backup);
+    h('a', { href: url, download: backup.name }).click();
+    setTimeout(() => URL.revokeObjectURL(url), 60000);
+    say('Se descargó el archivo de respaldo.');
+  }
+
+  const restore = restorePicker(ctx, say);
 
   async function reset() {
     if (!confirm('¿Borrar todo tu progreso? Se eliminarán tus tests, tu avance y tus ajustes.')) return;
@@ -47,6 +86,25 @@ export async function render(root, ctx) {
       choices('rate', [['normal', 'Normal'], ['slow', 'Lenta']]),
       h('p', { class: 'muted small', style: 'margin-top:8px' }, 'El test de nivel siempre usa velocidad normal.'),
       btn('Probar la voz', () => ctx.audio.play('sample', { rate: ctx.settings.rate }), 'secondary', { style: 'margin-top:12px' }),
+
+      h('h2', {}, 'Recordatorio diario'),
+      h('p', { class: 'muted small' }, 'Esta app no envía avisos. La app Atajos del iPhone puede hacerlo por ti.'),
+      h('details', {},
+        h('summary', {}, 'Ver los pasos'),
+        h('ol', { class: 'steps' },
+          h('li', {}, 'Abre la app Atajos y toca «Automatización».'),
+          h('li', {}, 'Toca + y elige «Hora del día».'),
+          h('li', {}, 'Elige la hora, «Diariamente» y «Ejecutar inmediatamente». Toca «Siguiente».'),
+          h('li', {}, 'Crea una automatización vacía, agrega la acción «Mostrar notificación» y escribe «Hora de practicar inglés».'),
+          h('li', {}, 'Guarda. Cuando llegue el aviso, abre Inglés Diario desde su ícono.')),
+        h('p', { class: 'muted small' }, 'Los nombres pueden variar un poco según tu versión de iOS. No uses la acción «Abrir URL»: abre Safari, y ahí no está tu progreso.')),
+
+      h('h2', {}, 'Respaldo'),
+      h('p', { class: 'muted small' }, 'Guarda una copia de tu progreso en la app Archivos. Si borras la app o cambias de teléfono, la recuperas desde ahí.'),
+      btn('Guardar respaldo', exportBackup, 'secondary', { style: 'margin-bottom:8px' }),
+      btn('Restaurar respaldo', () => restore.click(), 'secondary'),
+      restore,
+      status,
 
       h('h2', {}, 'Datos'),
       h('p', { class: 'muted small' }, 'Tu progreso se guarda solo en este teléfono. Nada se envía a internet.'),
