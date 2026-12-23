@@ -119,6 +119,7 @@ export async function requestPersistence() {
 export const DEFAULT_SETTINGS = {
   rate: 'normal', // 'normal' | 'slow'
   duration: 8, // minutos por sesión: 5 | 8 | 15
+  work: 30, // % de lecciones de trabajo: 15 | 30 | 50 | 70
 };
 
 export async function loadSettings() {

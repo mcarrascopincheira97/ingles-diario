@@ -3,6 +3,8 @@
 // Formato 1: { app, format, createdAt, stores: { almacén: [{ key, value }] } }
 // Si cambia el formato, sube BACKUP_FORMAT y convierte aquí los respaldos anteriores.
 
+import { WORK_CHOICES } from './route.js';
+
 export const BACKUP_APP = 'ingles-diario';
 export const BACKUP_FORMAT = 1;
 
@@ -21,7 +23,7 @@ const isNum = Number.isFinite;
 
 // Lo mínimo que la app necesita para no fallar con cada registro.
 const CHECKS = {
-  settings: (v, k) => k === 'app' && isObj(v) && (v.duration === undefined || [5, 8, 15].includes(v.duration)) && (v.rate === undefined || ['normal', 'slow'].includes(v.rate)),
+  settings: (v, k) => k === 'app' && isObj(v) && (v.duration === undefined || [5, 8, 15].includes(v.duration)) && (v.rate === undefined || ['normal', 'slow'].includes(v.rate)) && (v.work === undefined || WORK_CHOICES.includes(v.work)),
   cards: (v) => typeof v.id === 'string' && [v.S, v.D, v.due, v.last].every(isNum),
   reviews: (v) => isNum(v.id),
   sessions: (v) => [v.id, v.day, v.total, v.correct, v.minutes].every(isNum),

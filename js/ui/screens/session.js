@@ -27,6 +27,7 @@ async function loadOrPlan(ctx) {
     states: new Map(units.map((u) => [u.id, u])),
     cards, sessions, today,
     duration: ctx.settings.duration,
+    work: ctx.settings.work,
     seed: Date.now(),
   });
   const active = { plan, i: 0, results: [], speak: [], ms: 0 };

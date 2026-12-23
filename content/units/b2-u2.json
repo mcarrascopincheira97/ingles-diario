@@ -646,7 +646,133 @@
      "answer": "in case",
      "explanation": "In case = por si."
     }
-   ]
+   ],
+   "alt": {
+    "id": "b2-u2-l4b",
+    "title": "Pronosticar el proyecto",
+    "topic": "work",
+    "words": [
+     "b2-u2-l4-w1",
+     "b2-u2-l4-w2",
+     {
+      "id": "b2-u2-l4b-w3",
+      "en": "shortage",
+      "es": "escasez",
+      "example": {
+       "en": "There's a {shortage} of skilled welders.",
+       "es": "Hay escasez de soldadores calificados."
+      }
+     },
+     "b2-u2-l4-w3",
+     {
+      "id": "b2-u2-l4b-w5",
+      "en": "forecast",
+      "es": "proyección, pronóstico",
+      "example": {
+       "en": "The {forecast} shows lower production in June.",
+       "es": "La proyección muestra menor producción en junio."
+      }
+     }
+    ],
+    "listening": {
+     "id": "b2-u2-l4b-lis",
+     "audio": [
+      "Do you think we'll finish the road by Friday?",
+      "It's unlikely. The rain is bound to slow us down, and we might run out of gravel. Monday is more realistic."
+     ],
+     "prompt": "When does the second speaker expect to finish?",
+     "options": [
+      "On Monday",
+      "On Friday",
+      "On Thursday",
+      "Next month"
+     ],
+     "answer": "On Monday",
+     "explanation": "«Monday is more realistic»: ve más realista terminar el lunes."
+    },
+    "speak": [
+     {
+      "id": "b2-u2-l4b-s1",
+      "en": "The delivery is likely to arrive late.",
+      "es": "Es probable que el despacho llegue tarde."
+     },
+     {
+      "id": "b2-u2-l4b-s2",
+      "en": "We're unlikely to meet the target this month.",
+      "es": "Es poco probable que cumplamos la meta este mes."
+     },
+     {
+      "id": "b2-u2-l4b-s3",
+      "en": "Something is bound to go wrong, so let's have a backup plan.",
+      "es": "Algo va a salir mal, seguro, así que tengamos un plan alternativo."
+     }
+    ],
+    "quiz": [
+     {
+      "id": "b2-u2-l4b-q1",
+      "type": "mcq",
+      "focus": "Probabilidad (likely, bound to)",
+      "prompt": "With half of the trucks out of service, we're ___ to reach the target.",
+      "options": [
+       "unlikely",
+       "likely",
+       "bound",
+       "probably"
+      ],
+      "answer": "unlikely",
+      "explanation": "Con la mitad de los camiones detenidos, es poco probable: unlikely to."
+     },
+     {
+      "id": "b2-u2-l4b-q2",
+      "type": "cloze",
+      "focus": "Probabilidad (likely, bound to)",
+      "prompt": "The new pump is likely ___ (cost) more than we planned.",
+      "accept": [
+       "to cost"
+      ],
+      "explanation": "Likely lleva to + verbo."
+     },
+     {
+      "id": "b2-u2-l4b-q3",
+      "type": "order",
+      "focus": "Expresiones para planes y plazos",
+      "es": "Mañana nos vamos a quedar sin cemento.",
+      "answer": "We are going to run out of cement tomorrow.",
+      "accept": [
+       "Tomorrow we are going to run out of cement"
+      ],
+      "explanation": "Run out of = quedarse sin algo."
+     },
+     {
+      "id": "b2-u2-l4b-q4",
+      "type": "translate",
+      "focus": "Probabilidad (likely, bound to)",
+      "es": "Es probable que el proyecto se atrase.",
+      "hint": "project · likely · be late",
+      "accept": [
+       "The project is likely to be late",
+       "It is likely that the project will be late",
+       "The project is likely to be delayed",
+       "It is likely that the project will be delayed"
+      ],
+      "explanation": "The project + is likely to + verbo."
+     },
+     {
+      "id": "b2-u2-l4b-q5",
+      "type": "mcq",
+      "focus": "Expresiones para planes y plazos",
+      "prompt": "Order extra filters, ___ the delivery takes longer than expected.",
+      "options": [
+       "just in case",
+       "as soon as",
+       "by then",
+       "in advance"
+      ],
+      "answer": "just in case",
+      "explanation": "Just in case = por si acaso. Va seguido de presente."
+     }
+    ]
+   }
   },
   {
    "id": "b2-u2-l5",
@@ -806,7 +932,138 @@
      ],
      "explanation": "Set aside = reservar. El participio de set es igual: set."
     }
-   ]
+   ],
+   "alt": {
+    "id": "b2-u2-l5b",
+    "title": "Planificar el fin de semana",
+    "topic": "general",
+    "words": [
+     "b2-u2-l5-w5",
+     {
+      "id": "b2-u2-l5b-w2",
+      "en": "errand",
+      "es": "trámite, diligencia",
+      "example": {
+       "en": "I have a few {errands} to run on Saturday.",
+       "es": "Tengo que hacer unos trámites el sábado."
+      }
+     },
+     {
+      "id": "b2-u2-l5b-w3",
+      "en": "sleep in",
+      "es": "dormir hasta tarde",
+      "example": {
+       "en": "I love to {sleep in} on Sundays.",
+       "es": "Me encanta dormir hasta tarde los domingos."
+      }
+     },
+     "b2-u2-l5-w3",
+     {
+      "id": "b2-u2-l5b-w5",
+      "en": "play it by ear",
+      "es": "ir viendo sobre la marcha",
+      "example": {
+       "en": "We have no plans, so let's {play it by ear}.",
+       "es": "No tenemos planes, así que vamos viendo sobre la marcha."
+      }
+     }
+    ],
+    "listening": {
+     "id": "b2-u2-l5b-lis",
+     "audio": [
+      "What time are we leaving on Saturday?",
+      "As soon as the kids wake up. If we wait until lunchtime, the highway will be packed."
+     ],
+     "prompt": "Why do they want to leave early?",
+     "options": [
+      "To avoid the traffic",
+      "To have lunch at home",
+      "To pick up the kids",
+      "To avoid the rain"
+     ],
+     "answer": "To avoid the traffic",
+     "explanation": "«The highway will be packed»: más tarde la carretera va a estar llena."
+    },
+    "speak": [
+     {
+      "id": "b2-u2-l5b-s1",
+      "en": "I'll call you as soon as I land.",
+      "es": "Te llamo apenas aterrice."
+     },
+     {
+      "id": "b2-u2-l5b-s2",
+      "en": "Let's play it by ear on Sunday.",
+      "es": "El domingo vamos viendo."
+     },
+     {
+      "id": "b2-u2-l5b-s3",
+      "en": "We won't eat until everyone gets here.",
+      "es": "No vamos a comer hasta que lleguen todos."
+     }
+    ],
+    "quiz": [
+     {
+      "id": "b2-u2-l5b-q1",
+      "type": "mcq",
+      "focus": "when / until / as soon as + presente",
+      "prompt": "I'll send you a message when the plane ___.",
+      "options": [
+       "lands",
+       "will land",
+       "landed",
+       "is going to land"
+      ],
+      "answer": "lands",
+      "explanation": "Después de when, el futuro se dice en presente."
+     },
+     {
+      "id": "b2-u2-l5b-q2",
+      "type": "cloze",
+      "focus": "when / until / as soon as + presente",
+      "prompt": "Let's have dinner before the movie ___ (start).",
+      "accept": [
+       "starts"
+      ],
+      "explanation": "Before + presente, aunque hables del futuro."
+     },
+     {
+      "id": "b2-u2-l5b-q3",
+      "type": "order",
+      "focus": "when / until / as soon as + presente",
+      "es": "Voy a lavar los platos después de que termine este programa.",
+      "answer": "I will do the dishes after this show ends.",
+      "accept": [
+       "After this show ends I will do the dishes"
+      ],
+      "explanation": "After + presente. El will va en la otra parte."
+     },
+     {
+      "id": "b2-u2-l5b-q4",
+      "type": "translate",
+      "focus": "when / until / as soon as + presente",
+      "es": "Te aviso apenas sepa.",
+      "hint": "let you know · as soon as",
+      "accept": [
+       "I will let you know as soon as I know",
+       "As soon as I know I will let you know",
+       "I will let you know as soon as I find out",
+       "As soon as I find out I will let you know"
+      ],
+      "explanation": "As soon as + presente."
+     },
+     {
+      "id": "b2-u2-l5b-q5",
+      "type": "dictation",
+      "focus": "when / until / as soon as + presente",
+      "audio": "We'll go to the beach when it gets warmer.",
+      "es": "Iremos a la playa cuando haga más calor.",
+      "accept": [
+       "We'll go to the beach when it gets warmer."
+      ],
+      "explanation": "We'll suena casi como «wil»: es la contracción de we will."
+     }
+    ]
+   }
   }
  ],
  "control": [

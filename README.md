@@ -4,8 +4,8 @@ App para practicar inglés general y de trabajo todos los días, de A1 a C1.
 Funciona en el iPhone como una app instalada desde Safari, sin conexión, sin
 registro y sin enviar datos a ninguna parte.
 
-> Estado: test de nivel, sesión diaria con 4 unidades de nivel B2, modo escucha y respaldo.
-> Faltan las unidades de los otros niveles, la racha y ajustar la mezcla de trabajo y general.
+> Estado: test de nivel, sesión diaria con 4 unidades de nivel B2, racha, modo escucha y respaldo.
+> Faltan las unidades de los otros niveles.
 
 ---
 
@@ -91,7 +91,14 @@ Desde Inicio, 10, 20 o 30 minutos de frases: inglés, pausa, español, inglés.
 La app debe quedar abierta en pantalla: iOS puede cortar el audio de una app web al
 bloquear el teléfono o cambiar de app.
 
-## 7. Qué revisar en el iPhone después de una actualización
+## 7. Racha y contenido de trabajo
+
+- **Racha:** cuenta los días en que practicaste. Un día perdido no la rompe si retomas al
+  siguiente; dos días seguidos sin practicar, sí. El modo escucha también cuenta.
+- **Contenido de trabajo** (Ajustes): 15, 30, 50 o 70% de las lecciones. Cambia la versión de las
+  lecciones que vienen; lo que ya empezaste se mantiene.
+
+## 8. Qué revisar en el iPhone después de una actualización
 
 - [ ] Se abre desde el ícono, y en Ajustes aparece la versión nueva.
 - [ ] El progreso anterior sigue ahí.

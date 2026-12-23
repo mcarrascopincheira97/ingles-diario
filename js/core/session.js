@@ -6,6 +6,9 @@
 import { retrievability, review, inferGrade } from './srs.js';
 import { wordExercise, modeFor, authored } from './exercise.js';
 import { shuffle } from './rng.js';
+import { withAlt, partsOf, currentUnit, lessonsByUnit } from './route.js';
+
+export { currentUnit };
 
 export const SESSION = {
   parts: { 5: 1, 8: 2, 15: 2 },
@@ -17,11 +20,12 @@ export const SESSION = {
   passRatio: 0.8,
 };
 
-export function indexUnits(units) {
+export function indexUnits(source) {
+  const units = source.map((u) => ({ ...u, lessons: u.lessons.map(withAlt) }));
   const words = new Map();
   const exercises = new Map();
   for (const u of units) {
-    for (const l of u.lessons) {
+    for (const l of u.lessons.flatMap((x) => (x.alt ? [x, x.alt] : [x]))) {
       for (const w of l.words) words.set(w.id, { ...w, unit: u.id });
       for (const e of l.quiz) exercises.set(e.id, e);
     }
@@ -30,8 +34,6 @@ export function indexUnits(units) {
   return { units, words, exercises };
 }
 
-const partsOf = (unit) => unit.lessons.length * 2;
-export const currentUnit = (units, states) => units.find((u) => states.get(u.id)?.status !== 'passed') ?? null;
 const stateOf = (states, unit) => states.get(unit.id) ?? { id: unit.id, part: 0, status: 'active', reinforce: null, attempts: 0 };
 
 // Precisión de las últimas 3 sesiones, o null si hay pocas respuestas.
@@ -51,11 +53,12 @@ export function sessionKind({ index, states, sessions, today }) {
   return st.part >= partsOf(unit) ? 'control' : 'daily';
 }
 
-export function planSession({ index, states, cards, sessions, today, duration, seed }) {
+export function planSession({ index, states, cards, sessions, today, duration, work, seed }) {
   const rng = { rng: seed >>> 0 };
   const kind = sessionKind({ index, states, sessions, today });
   const unit = currentUnit(index.units, states);
   const st = unit && stateOf(states, unit);
+  const route = unit && lessonsByUnit({ units: index.units, states, work }).get(unit.id);
   const known = new Set(cards.map((c) => c.id));
   const accuracy = recentAccuracy(sessions);
   const poolOf = (word) => [...index.words.values()].filter((w) => w.unit === word.unit);
@@ -74,10 +77,10 @@ export function planSession({ index, states, cards, sessions, today, duration, s
     return [...due, ...extra].map(reviewStep);
   };
 
-  const plan = { kind, unitId: unit?.id ?? null, day: today, duration, parts: 0, steps: [] };
+  const plan = { kind, unitId: unit?.id ?? null, day: today, duration, parts: 0, alts: [], steps: [] };
 
   if (kind === 'control') {
-    const words = shuffle(rng, unit.lessons.flatMap((l) => l.words)).slice(0, 4);
+    const words = shuffle(rng, route.flatMap((l) => l.words)).slice(0, 4);
     const steps = [
       ...words.map((w) => ({ k: 'ex', src: 'control', wordId: w.id, ex: wordExercise(index.words.get(w.id), poolOf(index.words.get(w.id)), 'cloze', rng) })),
       ...unit.control.map((e) => ({ k: 'ex', src: 'control', ex: authored(e, rng) })),
@@ -89,8 +92,8 @@ export function planSession({ index, states, cards, sessions, today, duration, s
   if (kind === 'reinforce') {
     const failed = st.reinforce;
     const focuses = new Set(failed.map((id) => index.exercises.get(id)?.focus).filter(Boolean));
-    const lessons = unit.lessons.filter((l) => l.quiz.some((q) => focuses.has(q.focus))).slice(0, 2);
-    const related = shuffle(rng, unit.lessons.flatMap((l) => l.quiz).filter((q) => focuses.has(q.focus))).slice(0, 6);
+    const lessons = route.filter((l) => l.quiz.some((q) => focuses.has(q.focus))).slice(0, 2);
+    const related = shuffle(rng, route.flatMap((l) => l.quiz).filter((q) => focuses.has(q.focus))).slice(0, 6);
     const failedWords = failed.filter((id) => index.words.has(id)).map((id) => index.words.get(id));
     plan.steps = [
       ...lessons.map((l) => ({ k: 'tip', tip: l.tip })),
@@ -114,13 +117,14 @@ export function planSession({ index, states, cards, sessions, today, duration, s
   let room = SESSION.newPerDay - cards.filter((c) => c.added === today && index.words.has(c.id)).length;
   const parts = [];
   for (let p = st.part; p < partsOf(unit) && parts.length < want; p++) {
-    const lesson = unit.lessons[Math.floor(p / 2)];
+    const lesson = route[Math.floor(p / 2)];
     const isA = p % 2 === 0;
     const words = isA ? lesson.words.slice(0, 3) : lesson.words.slice(3);
     const fresh = words.filter((w) => !known.has(w.id));
     if (fresh.length > room) break;
     room -= fresh.length;
     parts.push({ lesson, isA, words, fresh });
+    if (lesson === unit.lessons[Math.floor(p / 2)].alt) plan.alts.push(lesson.id);
   }
   plan.parts = parts.length;
   plan.steps = reviews(SESSION.reviews[duration], accuracy != null && accuracy < 0.6 ? 10 : parts.length ? 0 : 8);
@@ -173,7 +177,10 @@ export function finishSession({ plan, results, state, unit }) {
   let next = null;
   if (unit) {
     next = { id: unit.id, part: 0, status: 'active', reinforce: null, attempts: 0, ...state };
-    if (plan.kind === 'daily' || plan.kind === 'return') next.part += plan.parts;
+    if (plan.kind === 'daily' || plan.kind === 'return') {
+      next.part += plan.parts;
+      if (plan.alts?.length) next.alts = [...new Set([...(next.alts ?? []), ...plan.alts])];
+    }
     if (plan.kind === 'reinforce') next.reinforce = null;
     if (plan.kind === 'control') {
       const ratio = scored.length ? correct / scored.length : 0;

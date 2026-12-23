@@ -84,6 +84,12 @@ Cada lección tiene `topic` (`general` o `work`) y:
 | `speak` | 3 frases para repetir: `en` y `es`. |
 | `quiz` | 5 ejercicios. Los 2 primeros van en la parte A de la lección y los otros 3 en la B. |
 
+Una lección puede tener `alt`: otra versión con la misma gramática y el tema contrario
+(general ↔ trabajo). La app elige una de las dos según el % de trabajo de Ajustes. Su forma es
+la de una lección, con dos atajos: en `words` se puede poner el `id` de una palabra de la original
+para reutilizarla, y si falta `tip` se usa el de la original. Las palabras que pregunta el
+control deben estar en ambas versiones.
+
 Tipos de ejercicio (todos con `id`, `focus` y `explanation`):
 
 | `type` | Campos |

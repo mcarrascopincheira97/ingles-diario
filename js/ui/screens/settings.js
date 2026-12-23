@@ -3,6 +3,7 @@
 import { h, btn, announce, formatDate } from '../dom.js';
 import { makeBackup, backupName } from '../../core/backup.js';
 import { restorePicker } from '../restore.js';
+import { WORK_CHOICES } from '../../core/route.js';
 import { DEFAULT_SETTINGS } from '../../db.js';
 
 export async function render(root, ctx) {
@@ -81,6 +82,10 @@ export async function render(root, ctx) {
       h('h2', { id: 'duration-label' }, 'Duración de la sesión'),
       choices('duration', [[5, '5 min'], [8, '8 min'], [15, '15 min']]),
       h('p', { class: 'muted small', style: 'margin-top:8px' }, 'Se aplica desde la próxima sesión que empieces.'),
+
+      h('h2', { id: 'work-label' }, 'Contenido de trabajo'),
+      choices('work', WORK_CHOICES.map((n) => [n, `${n}%`])),
+      h('p', { class: 'muted small', style: 'margin-top:8px' }, 'El resto es inglés general. Se aplica desde la próxima lección que empieces y es aproximado.'),
 
       h('h2', { id: 'rate-label' }, 'Velocidad de la voz'),
       choices('rate', [['normal', 'Normal'], ['slow', 'Lenta']]),

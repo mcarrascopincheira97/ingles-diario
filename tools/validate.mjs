@@ -181,6 +181,7 @@ const distinct = (list) => new Set(list.map(normalize)).size === list.length;
 let lessonCount = 0;
 let wordCount = 0;
 let workLessons = 0;
+let altCount = 0;
 const seenQuiz = new Map();
 function checkExercise(e, where) {
   registerId(e.id, where);
@@ -218,17 +219,31 @@ for (const file of manifest?.units ?? []) {
   if (![u.title, u.grammar, u.situation].every(isStr)) err(u.id, 'faltan título, gramática o situación');
   if (u.lessons.length < 3 || u.lessons.length > 5) err(u.id, 'debe tener de 3 a 5 lecciones');
   if (u.control.length !== 8) err(u.id, 'el control debe tener 8 preguntas');
-  const words = u.lessons.flatMap((l) => l.words);
-  if (words.length < 20 || words.length > 30) err(u.id, `tiene ${words.length} palabras (de 20 a 30)`);
+  const base = u.lessons.flatMap((l) => l.words);
+  if (base.length < 20 || base.length > 30) err(u.id, `tiene ${base.length} palabras (de 20 a 30)`);
+  const all = u.lessons.flatMap((l) => (l.alt ? [l, l.alt] : [l]));
+  const words = all.flatMap((l) => l.words).filter((w) => typeof w !== 'string');
   for (const f of ['en', 'es']) if (!distinct(words.map((w) => w[f]))) err(u.id, `hay palabras con el mismo "${f}"`);
   if (!distinct(words.map((w) => w.example.es))) err(u.id, 'hay ejemplos con la misma traducción');
   for (const l of u.lessons) {
-    lessonCount++;
-    if (l.topic === 'work') workLessons++;
+    if (!l.alt) continue;
+    altCount++;
+    if (l.alt.topic === l.topic) err(l.alt.id, 'la versión alternativa debe tener otro tema');
+    if (l.alt.alt) err(l.alt.id, 'una alternativa no puede tener otra alternativa');
+    for (const w of l.alt.words) if (typeof w === 'string' && !l.words.some((x) => x.id === w)) err(l.alt.id, `reutiliza una palabra que no existe: ${w}`);
+    // El control evalúa la gramática de la lección: la alternativa debe practicarla también.
+    const focuses = new Set(l.alt.quiz.map((q) => q.focus));
+    if (!l.quiz.some((q) => focuses.has(q.focus) && !q.focus.startsWith('Expresiones'))) err(l.alt.id, 'no practica la gramática de la original');
+  }
+  for (const l of all) {
+    const isAlt = !u.lessons.includes(l);
+    if (!isAlt) lessonCount++;
+    if (!isAlt && l.topic === 'work') workLessons++;
     registerId(l.id, file);
     if (!isStr(l.title) || !TOPICS.includes(l.topic)) err(l.id, 'título o tema inválido');
     if (l.words.length !== 5 || l.speak.length !== 3 || l.quiz.length !== 5) err(l.id, 'debe tener 5 palabras, 3 frases para hablar y 5 preguntas');
     for (const w of l.words) {
+      if (typeof w === 'string') continue;
       wordCount++;
       registerId(w.id, l.id);
       if (!/^[^{}]*\{[^{}]+\}[^{}]*$/.test(w.example.en)) err(w.id, 'el ejemplo debe marcar la palabra entre llaves una vez');
@@ -241,7 +256,7 @@ for (const file of manifest?.units ?? []) {
     const li = l.listening;
     registerId(li.id, l.id);
     if (li.options.length !== 4 || !distinct(li.options) || !li.options.includes(li.answer) || !isStr(li.explanation)) err(li.id, 'escucha inválida');
-    if (!isStr(l.tip.title) || !isStr(l.tip.text) || l.tip.examples.length < 1) err(l.id, 'falta la explicación de gramática');
+    if (!(isAlt && !l.tip) && (!isStr(l.tip.title) || !isStr(l.tip.text) || l.tip.examples.length < 1)) err(l.id, 'falta la explicación de gramática');
     l.quiz.forEach((e) => checkExercise(e, l.id + ' › ' + e.id));
   }
   u.control.forEach((e) => checkExercise(e, u.id + ' › ' + e.id));
@@ -270,7 +285,7 @@ for (const L of LEVELS) {
 console.log(`Total: ${items.length} ítems, ${passages.size} textos de lectura, ${spec.length} audios.`);
 console.log(`Posición de la respuesta correcta en el JSON (1.ª a 4.ª): ${answerPos.slice(0, 4).join(' / ')} (la app baraja las opciones).`);
 
-console.log(`Ruta: ${manifest.units.length} unidades, ${lessonCount} lecciones (${workLessons} de trabajo), ${wordCount} palabras.`);
+console.log(`Ruta: ${manifest.units.length} unidades, ${lessonCount} lecciones (${workLessons} de trabajo), ${altCount} versiones alternativas, ${wordCount} palabras.`);
 
 if (warnings.length) {
   console.log(`\nAdvertencias (${warnings.length}):`);

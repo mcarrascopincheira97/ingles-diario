@@ -325,7 +325,150 @@
      ],
      "explanation": "Due to = debido a."
     }
-   ]
+   ],
+   "alt": {
+    "id": "b2-u3-l2b",
+    "title": "Percances en la casa",
+    "topic": "general",
+    "words": [
+     "b2-u3-l2-w4",
+     {
+      "id": "b2-u3-l2b-w2",
+      "en": "flood",
+      "es": "inundar",
+      "example": {
+       "en": "The kitchen was {flooded} by a broken pipe.",
+       "es": "La cocina se inundó por una cañería rota."
+      }
+     },
+     {
+      "id": "b2-u3-l2b-w3",
+      "en": "tow",
+      "es": "remolcar, llevarse con grúa",
+      "example": {
+       "en": "My car was {towed} last night.",
+       "es": "Anoche una grúa se llevó mi auto."
+      }
+     },
+     {
+      "id": "b2-u3-l2b-w4",
+      "en": "break into",
+      "es": "entrar a robar a",
+      "example": {
+       "en": "Someone {broke into} my neighbor's house.",
+       "es": "Alguien entró a robar a la casa de mi vecina."
+      }
+     },
+     "b2-u3-l2-w2"
+    ],
+    "tip": {
+     "title": "Pasiva: lo importante es qué pasó",
+     "text": "Usa was/were + participio cuando importa el hecho y no quién lo hizo. En español solemos decir «me robaron» o «se rompió».",
+     "examples": [
+      {
+       "en": "My wallet was stolen on the bus.",
+       "es": "Me robaron la billetera en el bus."
+      },
+      {
+       "en": "All the flights were canceled.",
+       "es": "Cancelaron todos los vuelos."
+      }
+     ]
+    },
+    "listening": {
+     "id": "b2-u3-l2b-lis",
+     "audio": "We came back from vacation and the living room was flooded. A pipe had burst on the second floor. The carpet was ruined, but luckily the photos weren't damaged.",
+     "prompt": "What was not damaged?",
+     "options": [
+      "The photos",
+      "The carpet",
+      "The living room",
+      "The pipe"
+     ],
+     "answer": "The photos",
+     "explanation": "«The photos weren't damaged»: las fotos no se dañaron."
+    },
+    "speak": [
+     {
+      "id": "b2-u3-l2b-s1",
+      "en": "My phone was stolen on the subway.",
+      "es": "Me robaron el teléfono en el metro."
+     },
+     {
+      "id": "b2-u3-l2b-s2",
+      "en": "The concert was canceled at the last minute.",
+      "es": "Cancelaron el concierto a última hora."
+     },
+     {
+      "id": "b2-u3-l2b-s3",
+      "en": "Luckily, nothing was damaged.",
+      "es": "Por suerte, no se dañó nada."
+     }
+    ],
+    "quiz": [
+     {
+      "id": "b2-u3-l2b-q1",
+      "type": "mcq",
+      "focus": "Voz pasiva en pasado",
+      "prompt": "My bike ___ outside the gym last week.",
+      "options": [
+       "was stolen",
+       "stole",
+       "has stolen",
+       "was stealing"
+      ],
+      "answer": "was stolen",
+      "explanation": "La bicicleta no roba: la robaron. Was + participio."
+     },
+     {
+      "id": "b2-u3-l2b-q2",
+      "type": "cloze",
+      "focus": "Voz pasiva en pasado",
+      "prompt": "The letters were ___ (deliver) to the wrong house.",
+      "accept": [
+       "delivered"
+      ],
+      "explanation": "Were + participio: delivered."
+     },
+     {
+      "id": "b2-u3-l2b-q3",
+      "type": "order",
+      "focus": "Voz pasiva en pasado",
+      "es": "El puente fue destruido por el terremoto.",
+      "answer": "The bridge was destroyed by the earthquake.",
+      "accept": [],
+      "explanation": "Was + participio + by + quien o lo que lo causó."
+     },
+     {
+      "id": "b2-u3-l2b-q4",
+      "type": "translate",
+      "focus": "Voz pasiva en pasado",
+      "es": "La ventana fue reparada ayer.",
+      "hint": "window · repair",
+      "accept": [
+       "The window was repaired yesterday",
+       "Yesterday the window was repaired",
+       "The window was fixed yesterday",
+       "Yesterday the window was fixed"
+      ],
+      "explanation": "Was + participio: was repaired."
+     },
+     {
+      "id": "b2-u3-l2b-q5",
+      "type": "mcq",
+      "focus": "Expresiones para problemas y soluciones",
+      "prompt": "There was a water ___ under the sink, so we called a plumber.",
+      "options": [
+       "leak",
+       "refund",
+       "workload",
+       "tow"
+      ],
+      "answer": "leak",
+      "explanation": "Leak = fuga, filtración."
+     }
+    ]
+   }
   },
   {
    "id": "b2-u3-l3",
@@ -489,7 +632,139 @@
      "answer": "otherwise",
      "explanation": "Otherwise = de lo contrario."
     }
-   ]
+   ],
+   "alt": {
+    "id": "b2-u3-l3b",
+    "title": "Lecciones aprendidas",
+    "topic": "work",
+    "words": [
+     "b2-u3-l3-w5",
+     {
+      "id": "b2-u3-l3b-w2",
+      "en": "overlook",
+      "es": "pasar por alto",
+      "example": {
+       "en": "We {overlooked} a crack in the wall.",
+       "es": "Pasamos por alto una grieta en el muro."
+      }
+     },
+     {
+      "id": "b2-u3-l3b-w3",
+      "en": "underestimate",
+      "es": "subestimar",
+      "example": {
+       "en": "We {underestimated} the cost of the fuel.",
+       "es": "Subestimamos el costo del combustible."
+      }
+     },
+     "b2-u3-l3-w3",
+     {
+      "id": "b2-u3-l3b-w5",
+      "en": "on site",
+      "es": "en terreno, en la obra",
+      "example": {
+       "en": "There was no doctor {on site}.",
+       "es": "No había personal médico en terreno."
+      }
+     }
+    ],
+    "listening": {
+     "id": "b2-u3-l3b-lis",
+     "audio": [
+      "What would you have done differently?",
+      "I would have ordered the steel earlier. If we'd had it in March, we wouldn't have lost those three weeks."
+     ],
+     "prompt": "What caused the delay?",
+     "options": [
+      "The steel was ordered too late",
+      "The steel was too expensive",
+      "The crew was too small",
+      "The design was wrong"
+     ],
+     "answer": "The steel was ordered too late",
+     "explanation": "«I would have ordered the steel earlier»: el acero se pidió tarde."
+    },
+    "speak": [
+     {
+      "id": "b2-u3-l3b-s1",
+      "en": "If we had checked the valve, this wouldn't have happened.",
+      "es": "Si hubiéramos revisado la válvula, esto no habría pasado."
+     },
+     {
+      "id": "b2-u3-l3b-s2",
+      "en": "In hindsight, we should have hired more people.",
+      "es": "Mirándolo ahora, debimos haber contratado más gente."
+     },
+     {
+      "id": "b2-u3-l3b-s3",
+      "en": "Without the strike, we would have finished on time.",
+      "es": "Sin la huelga, habríamos terminado a tiempo."
+     }
+    ],
+    "quiz": [
+     {
+      "id": "b2-u3-l3b-q1",
+      "type": "mcq",
+      "focus": "Tercer condicional",
+      "prompt": "If they ___ us about the delay, we would have changed the plan.",
+      "options": [
+       "had told",
+       "would have told",
+       "told",
+       "have told"
+      ],
+      "answer": "had told",
+      "explanation": "La parte con if lleva had + participio, nunca would."
+     },
+     {
+      "id": "b2-u3-l3b-q2",
+      "type": "cloze",
+      "focus": "Tercer condicional",
+      "prompt": "If the brakes had worked, the truck would have ___ (stop).",
+      "accept": [
+       "stopped"
+      ],
+      "explanation": "Would have + participio: stopped."
+     },
+     {
+      "id": "b2-u3-l3b-q3",
+      "type": "order",
+      "focus": "Tercer condicional",
+      "es": "Habríamos ahorrado dinero si hubiéramos arrendado la grúa.",
+      "answer": "We would have saved money if we had rented the crane.",
+      "accept": [
+       "If we had rented the crane we would have saved money"
+      ],
+      "explanation": "Would have + participio, y had + participio después de if."
+     },
+     {
+      "id": "b2-u3-l3b-q4",
+      "type": "translate",
+      "focus": "Tercer condicional",
+      "es": "Si hubiera llovido, habríamos parado.",
+      "hint": "rain · stop",
+      "accept": [
+       "If it had rained we would have stopped",
+       "We would have stopped if it had rained"
+      ],
+      "explanation": "If it had rained, we would have stopped."
+     },
+     {
+      "id": "b2-u3-l3b-q5",
+      "type": "mcq",
+      "focus": "Expresiones para problemas y soluciones",
+      "prompt": "Wear your harness; ___, you can't go up.",
+      "options": [
+       "otherwise",
+       "in hindsight",
+       "on purpose",
+       "due to"
+      ],
+      "answer": "otherwise",
+      "explanation": "Otherwise = de lo contrario."
+     }
+    ]
+   }
   },
   {
    "id": "b2-u3-l4",
@@ -653,7 +928,139 @@
      "answer": "put up with",
      "explanation": "Put up with = aguantar."
     }
-   ]
+   ],
+   "alt": {
+    "id": "b2-u3-l4b",
+    "title": "Reclamar a un proveedor",
+    "topic": "work",
+    "words": [
+     {
+      "id": "b2-u3-l4b-w1",
+      "en": "supplier",
+      "es": "proveedor",
+      "example": {
+       "en": "Our {supplier} sent the wrong pipes.",
+       "es": "Nuestro proveedor mandó las tuberías equivocadas."
+      }
+     },
+     "b2-u3-l4-w2",
+     {
+      "id": "b2-u3-l4b-w3",
+      "en": "invoice",
+      "es": "factura",
+      "example": {
+       "en": "The {invoice} doesn't match the order.",
+       "es": "La factura no coincide con el pedido."
+      }
+     },
+     {
+      "id": "b2-u3-l4b-w4",
+      "en": "warranty",
+      "es": "garantía",
+      "example": {
+       "en": "The motor is still under {warranty}.",
+       "es": "El motor todavía está en garantía."
+      }
+     },
+     "b2-u3-l4-w5"
+    ],
+    "listening": {
+     "id": "b2-u3-l4b-lis",
+     "audio": [
+      "Hello, I'm calling about order number forty-two. Two of the pumps are faulty.",
+      "I'm very sorry. Could you tell me when they were delivered? If it was less than a month ago, we'll replace them for free."
+     ],
+     "prompt": "What does the supplier want to know?",
+     "options": [
+      "The delivery date",
+      "The order number",
+      "The price of the pumps",
+      "The name of the driver"
+     ],
+     "answer": "The delivery date",
+     "explanation": "«Could you tell me when they were delivered?»: pregunta cuándo las entregaron."
+    },
+    "speak": [
+     {
+      "id": "b2-u3-l4b-s1",
+      "en": "I'm calling about an order that hasn't arrived.",
+      "es": "Llamo por un pedido que no ha llegado."
+     },
+     {
+      "id": "b2-u3-l4b-s2",
+      "en": "Could you tell me when the parts will be shipped?",
+      "es": "¿Me puede decir cuándo van a despachar los repuestos?"
+     },
+     {
+      "id": "b2-u3-l4b-s3",
+      "en": "I'd appreciate it if you could send a new invoice.",
+      "es": "Le agradecería que mandara una factura nueva."
+     }
+    ],
+    "quiz": [
+     {
+      "id": "b2-u3-l4b-q1",
+      "type": "mcq",
+      "focus": "Preguntas indirectas y corteses",
+      "prompt": "Do you know when ___?",
+      "options": [
+       "the truck will arrive",
+       "will the truck arrive",
+       "will arrive the truck",
+       "does the truck arrive"
+      ],
+      "answer": "the truck will arrive",
+      "explanation": "En una pregunta indirecta el orden es normal: the truck will arrive."
+     },
+     {
+      "id": "b2-u3-l4b-q2",
+      "type": "cloze",
+      "focus": "Preguntas indirectas y corteses",
+      "prompt": "Could you check ___ the parts are in stock?",
+      "es": "¿Podría revisar si los repuestos están en bodega?",
+      "accept": [
+       "if",
+       "whether"
+      ],
+      "explanation": "If o whether, cuando la respuesta es sí o no."
+     },
+     {
+      "id": "b2-u3-l4b-q3",
+      "type": "order",
+      "focus": "Preguntas indirectas y corteses",
+      "es": "¿Me puede decir quién firmó la guía de despacho?",
+      "answer": "Could you tell me who signed the delivery note?",
+      "accept": [],
+      "explanation": "Could you tell me + quién, cuándo o dónde + orden normal."
+     },
+     {
+      "id": "b2-u3-l4b-q4",
+      "type": "translate",
+      "focus": "Preguntas indirectas y corteses",
+      "es": "Quisiera hacer un reclamo.",
+      "hint": "would like · make · complaint",
+      "accept": [
+       "I would like to make a complaint",
+       "I would like to file a complaint"
+      ],
+      "explanation": "Would like to es más cortés que want to."
+     },
+     {
+      "id": "b2-u3-l4b-q5",
+      "type": "mcq",
+      "focus": "Expresiones para problemas y soluciones",
+      "prompt": "The motor failed after two weeks, but it's still under ___.",
+      "options": [
+       "warranty",
+       "invoice",
+       "refund",
+       "supplier"
+      ],
+      "answer": "warranty",
+      "explanation": "Under warranty = en garantía."
+     }
+    ]
+   }
   },
   {
    "id": "b2-u3-l5",
@@ -812,7 +1219,127 @@
      ],
      "explanation": "Cut down on = reducir."
     }
-   ]
+   ],
+   "alt": {
+    "id": "b2-u3-l5b",
+    "title": "Buscar una solución",
+    "topic": "general",
+    "words": [
+     "b2-u3-l5-w5",
+     {
+      "id": "b2-u3-l5b-w2",
+      "en": "do without",
+      "es": "arreglárselas sin",
+      "example": {
+       "en": "We can't {do without} a fridge in summer.",
+       "es": "No podemos arreglárnoslas sin refrigerador en verano."
+      }
+     },
+     "b2-u3-l5-w4",
+     "b2-u3-l5-w2",
+     {
+      "id": "b2-u3-l5b-w5",
+      "en": "give it a try",
+      "es": "intentarlo, probar",
+      "example": {
+       "en": "It looks hard, but let's {give it a try}.",
+       "es": "Se ve difícil, pero intentémoslo."
+      }
+     }
+    ],
+    "listening": {
+     "id": "b2-u3-l5b-lis",
+     "audio": [
+      "Our electricity bill has doubled this winter.",
+      "I'd suggest sealing the windows first. It's cheap, and it's worth doing before you buy a new heater."
+     ],
+     "prompt": "What should they do first?",
+     "options": [
+      "Seal the windows",
+      "Buy a heater",
+      "Change electricity company",
+      "Turn off the lights"
+     ],
+     "answer": "Seal the windows",
+     "explanation": "«I'd suggest sealing the windows first»: primero sellar las ventanas."
+    },
+    "speak": [
+     {
+      "id": "b2-u3-l5b-s1",
+      "en": "What if we shared the cost?",
+      "es": "¿Y si compartiéramos el gasto?"
+     },
+     {
+      "id": "b2-u3-l5b-s2",
+      "en": "I'd suggest talking to your neighbor first.",
+      "es": "Yo sugeriría hablar primero con tu vecino."
+     },
+     {
+      "id": "b2-u3-l5b-s3",
+      "en": "It's not worth arguing about it.",
+      "es": "No vale la pena discutir por eso."
+     }
+    ],
+    "quiz": [
+     {
+      "id": "b2-u3-l5b-q1",
+      "type": "mcq",
+      "focus": "suggest / worth + -ing",
+      "prompt": "She suggested ___ a taxi because of the rain.",
+      "options": [
+       "taking",
+       "to take",
+       "took",
+       "us to take"
+      ],
+      "answer": "taking",
+      "explanation": "Suggest + -ing: suggested taking."
+     },
+     {
+      "id": "b2-u3-l5b-q2",
+      "type": "cloze",
+      "focus": "suggest / worth + -ing",
+      "prompt": "That museum is really worth ___ (visit).",
+      "accept": [
+       "visiting"
+      ],
+      "explanation": "Worth + -ing = vale la pena."
+     },
+     {
+      "id": "b2-u3-l5b-q3",
+      "type": "order",
+      "focus": "suggest / worth + -ing",
+      "es": "No creo que valga la pena reparar este teléfono.",
+      "answer": "I do not think it is worth repairing this phone.",
+      "accept": [],
+      "explanation": "Worth + -ing. La negación va al principio: I do not think."
+     },
+     {
+      "id": "b2-u3-l5b-q4",
+      "type": "translate",
+      "focus": "suggest / worth + -ing",
+      "es": "Sugiero esperar.",
+      "hint": "suggest · wait",
+      "accept": [
+       "I suggest waiting",
+       "I suggest that we wait",
+       "I suggest we wait"
+      ],
+      "explanation": "Suggest + -ing, o suggest that + persona + verbo."
+     },
+     {
+      "id": "b2-u3-l5b-q5",
+      "type": "dictation",
+      "focus": "Expresiones para problemas y soluciones",
+      "audio": "She came up with a great idea for the party.",
+      "es": "A ella se le ocurrió una gran idea para la fiesta.",
+      "accept": [
+       "She came up with a great idea for the party."
+      ],
+      "explanation": "Come up with = idear. «Came up» suena unido: «keimap»."
+     }
+    ]
+   }
   }
  ],
  "control": [

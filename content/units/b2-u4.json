@@ -491,7 +491,133 @@
      ],
      "explanation": "Warn + persona + not to + verbo."
     }
-   ]
+   ],
+   "alt": {
+    "id": "b2-u4-l3b",
+    "title": "Informar lo que pidió el cliente",
+    "topic": "work",
+    "words": [
+     {
+      "id": "b2-u4-l3b-w1",
+      "en": "point out",
+      "es": "señalar, hacer notar",
+      "example": {
+       "en": "The client {pointed out} two mistakes in the drawing.",
+       "es": "El cliente señaló dos errores en el plano."
+      }
+     },
+     "b2-u4-l3-w1",
+     "b2-u4-l3-w2",
+     {
+      "id": "b2-u4-l3b-w4",
+      "en": "approval",
+      "es": "aprobación",
+      "example": {
+       "en": "We're waiting for the client's {approval}.",
+       "es": "Estamos esperando la aprobación del cliente."
+      }
+     },
+     {
+      "id": "b2-u4-l3b-w5",
+      "en": "get back to",
+      "es": "responderle más tarde a",
+      "example": {
+       "en": "I'll {get back to} you tomorrow morning.",
+       "es": "Te respondo mañana en la mañana."
+      }
+     }
+    ],
+    "listening": {
+     "id": "b2-u4-l3b-lis",
+     "audio": [
+      "How did the call with the client go?",
+      "They said the design looked good, but they asked us to reduce the cost. They told me they would decide on Friday."
+     ],
+     "prompt": "What did the client ask for?",
+     "options": [
+      "A lower cost",
+      "A new design",
+      "More time",
+      "Another call"
+     ],
+     "answer": "A lower cost",
+     "explanation": "«They asked us to reduce the cost»: pidieron bajar el costo."
+    },
+    "speak": [
+     {
+      "id": "b2-u4-l3b-s1",
+      "en": "The client said the budget was too high.",
+      "es": "El cliente dijo que el presupuesto era muy alto."
+     },
+     {
+      "id": "b2-u4-l3b-s2",
+      "en": "They asked us to send the report today.",
+      "es": "Nos pidieron que mandáramos el informe hoy."
+     },
+     {
+      "id": "b2-u4-l3b-s3",
+      "en": "She told me the permit had been approved.",
+      "es": "Me dijo que habían aprobado el permiso."
+     }
+    ],
+    "quiz": [
+     {
+      "id": "b2-u4-l3b-q1",
+      "type": "mcq",
+      "focus": "Estilo indirecto",
+      "prompt": "The supervisor ___ that the road was closed.",
+      "options": [
+       "said",
+       "told",
+       "asked",
+       "spoke"
+      ],
+      "answer": "said",
+      "explanation": "Say no necesita decir a quién. Con told iría una persona: told us that…"
+     },
+     {
+      "id": "b2-u4-l3b-q2",
+      "type": "cloze",
+      "focus": "Estilo indirecto",
+      "prompt": "\"We can start on Monday.\" → They said they ___ start on Monday.",
+      "es": "Dijeron que podían empezar el lunes.",
+      "accept": [
+       "could"
+      ],
+      "explanation": "Can pasa a could."
+     },
+     {
+      "id": "b2-u4-l3b-q3",
+      "type": "order",
+      "focus": "Estilo indirecto",
+      "es": "Me preguntaron si el informe estaba listo.",
+      "answer": "They asked me if the report was ready.",
+      "accept": [],
+      "explanation": "Pregunta de sí o no: asked + if + orden normal."
+     },
+     {
+      "id": "b2-u4-l3b-q4",
+      "type": "translate",
+      "focus": "Estilo indirecto",
+      "es": "Nos dijeron que paráramos.",
+      "hint": "tell · stop",
+      "accept": [
+       "They told us to stop"
+      ],
+      "explanation": "Una orden contada: told + persona + to + verbo."
+     },
+     {
+      "id": "b2-u4-l3b-q5",
+      "type": "cloze",
+      "focus": "Estilo indirecto",
+      "prompt": "The manager asked everyone ___ (wear) a helmet.",
+      "accept": [
+       "to wear"
+      ],
+      "explanation": "Un pedido contado: asked + persona + to + verbo."
+     }
+    ]
+   }
   },
   {
    "id": "b2-u4-l4",
@@ -810,7 +936,136 @@
      ],
      "explanation": "As long as = siempre que."
     }
-   ]
+   ],
+   "alt": {
+    "id": "b2-u4-l5b",
+    "title": "Negociar con un proveedor",
+    "topic": "work",
+    "words": [
+     {
+      "id": "b2-u4-l5b-w1",
+      "en": "quote",
+      "es": "cotización",
+      "example": {
+       "en": "Could you send us a {quote} by Friday?",
+       "es": "¿Nos puede mandar una cotización a más tardar el viernes?"
+      }
+     },
+     "b2-u4-l5-w4",
+     "b2-u4-l5-w5",
+     {
+      "id": "b2-u4-l5b-w4",
+      "en": "in bulk",
+      "es": "al por mayor, en grandes cantidades",
+      "example": {
+       "en": "It's cheaper to buy cement {in bulk}.",
+       "es": "Es más barato comprar cemento al por mayor."
+      }
+     },
+     {
+      "id": "b2-u4-l5b-w5",
+      "en": "meet halfway",
+      "es": "ceder un poco cada parte",
+      "example": {
+       "en": "Let's {meet halfway} on the price.",
+       "es": "Cedamos un poco cada uno en el precio."
+      }
+     }
+    ],
+    "listening": {
+     "id": "b2-u4-l5b-lis",
+     "audio": [
+      "Your price is higher than the others we've received.",
+      "I understand. I can lower it by five percent as long as you sign a two-year contract."
+     ],
+     "prompt": "What does the supplier want in return?",
+     "options": [
+      "A two-year contract",
+      "A bigger order",
+      "Payment in advance",
+      "A higher price"
+     ],
+     "answer": "A two-year contract",
+     "explanation": "«As long as you sign a two-year contract»: a cambio pide un contrato de dos años."
+    },
+    "speak": [
+     {
+      "id": "b2-u4-l5b-s1",
+      "en": "We can't sign unless the delivery is included.",
+      "es": "No podemos firmar a menos que el despacho esté incluido."
+     },
+     {
+      "id": "b2-u4-l5b-s2",
+      "en": "Would you lower the price if we ordered more?",
+      "es": "¿Bajaría el precio si pidiéramos más?"
+     },
+     {
+      "id": "b2-u4-l5b-s3",
+      "en": "That works for us, as long as we get it in writing.",
+      "es": "Nos sirve, siempre que quede por escrito."
+     }
+    ],
+    "quiz": [
+     {
+      "id": "b2-u4-l5b-q1",
+      "type": "mcq",
+      "focus": "unless / as long as",
+      "prompt": "We'll have to cancel the order ___ the parts arrive by Monday.",
+      "options": [
+       "unless",
+       "if",
+       "as long as",
+       "because"
+      ],
+      "answer": "unless",
+      "explanation": "Unless = a menos que: si no llegan, se cancela."
+     },
+     {
+      "id": "b2-u4-l5b-q2",
+      "type": "cloze",
+      "focus": "unless / as long as",
+      "prompt": "You can use the crane as long as you ___ (have) a license.",
+      "accept": [
+       "have"
+      ],
+      "explanation": "As long as + presente."
+     },
+     {
+      "id": "b2-u4-l5b-q3",
+      "type": "order",
+      "focus": "unless / as long as",
+      "es": "No van a despachar a menos que paguemos por adelantado.",
+      "answer": "They will not deliver unless we pay in advance.",
+      "accept": [
+       "Unless we pay in advance they will not deliver"
+      ],
+      "explanation": "Unless + presente, sin otra negación."
+     },
+     {
+      "id": "b2-u4-l5b-q4",
+      "type": "translate",
+      "focus": "Expresiones para opinar y negociar",
+      "es": "Necesitamos una cotización.",
+      "hint": "need · quote",
+      "accept": [
+       "We need a quote",
+       "We need a quotation"
+      ],
+      "explanation": "Quote (o quotation) = cotización."
+     },
+     {
+      "id": "b2-u4-l5b-q5",
+      "type": "dictation",
+      "focus": "unless / as long as",
+      "audio": "We can wait as long as the price doesn't change.",
+      "es": "Podemos esperar siempre que el precio no cambie.",
+      "accept": [
+       "We can wait as long as the price doesn't change."
+      ],
+      "explanation": "As long as suena unido: «aslongas»."
+     }
+    ]
+   }
   }
  ],
  "control": [

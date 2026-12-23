@@ -5,6 +5,7 @@
 // Se puede unir así porque todos los MP3 son iguales por dentro: 24 kHz, mono y
 // 64 kbps constantes, en cuadros de 192 bytes que duran 24 ms.
 import { shuffle } from './rng.js';
+import { lessonsByUnit } from './route.js';
 
 export const FRAME_BYTES = 192;
 export const FRAME_SECONDS = 0.024;
@@ -20,14 +21,15 @@ export function silence(seconds) {
 const seconds = (bytes) => (bytes / FRAME_BYTES) * FRAME_SECONDS;
 
 // Primero lo que ya estudiaste; si es poco, se completa con lo que sigue en la ruta.
-export function listeningPool({ index, states, cards }) {
+export function listeningPool({ index, states, cards, work }) {
   const known = new Set(cards.map((c) => c.id));
   const seen = [];
   const next = [];
+  const route = lessonsByUnit({ units: index.units, states, work });
   for (const u of index.units) {
     const st = states.get(u.id);
     const part = st?.status === 'passed' ? Infinity : st?.part ?? 0;
-    u.lessons.forEach((l, i) => {
+    route.get(u.id).forEach((l, i) => {
       for (const w of l.words) (known.has(w.id) ? seen : next).push({ id: w.id, en: w.example.en.replace(/[{}]/g, ''), es: w.example.es });
       for (const s of l.speak) (part >= (i + 1) * 2 ? seen : next).push({ id: s.id, en: s.en, es: s.es });
     });

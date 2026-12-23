@@ -7,7 +7,7 @@ const RATE = { normal: 1, slow: 0.75 };
 
 export async function render(root, ctx) {
   const [unitStates, cards] = await Promise.all([ctx.db.getAll('units'), ctx.db.getAll('cards')]);
-  const pool = listeningPool({ index: ctx.content.index, states: new Map(unitStates.map((u) => [u.id, u])), cards });
+  const pool = listeningPool({ index: ctx.content.index, states: new Map(unitStates.map((u) => [u.id, u])), cards, work: ctx.settings.work });
   const rate = RATE[ctx.settings.rate] ?? 1;
   const startedAt = Date.now();
   const player = new Audio();

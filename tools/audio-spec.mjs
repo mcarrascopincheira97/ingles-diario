@@ -30,8 +30,10 @@ export function audioSpec() {
     const u = read(file);
     const add = (id, text) => list.push({ id, lines: [].concat(text).map(say), speed: SPEED[u.level] });
     const addSpanish = (id, text) => list.push({ id: `${id}-es`, lines: [text], phonemes: spanishPhonemes(text), speed: 0.95 });
-    for (const l of u.lessons) {
+    const lessons = u.lessons.flatMap((l) => (l.alt ? [l, l.alt] : [l]));
+    for (const l of lessons) {
       for (const w of l.words) {
+        if (typeof w === 'string') continue; // palabra reutilizada de la original
         add(w.id, w.example.en.replace(/[{}]/g, ''));
         addSpanish(w.id, w.example.es);
       }
@@ -41,7 +43,7 @@ export function audioSpec() {
         addSpanish(x.id, x.es);
       }
     }
-    for (const e of [...u.lessons.flatMap((l) => l.quiz), ...u.control]) if (e.type === 'dictation') add(e.id, e.audio);
+    for (const e of [...lessons.flatMap((l) => l.quiz), ...u.control]) if (e.type === 'dictation') add(e.id, e.audio);
   }
   return list.map((a) => {
     const hash = createHash('sha256').update(JSON.stringify(a.phonemes ? [a.phonemes, SPANISH_VOICE, a.speed] : [a.lines, VOICES, a.speed])).digest('hex').slice(0, 8);
