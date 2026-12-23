@@ -1,0 +1,1320 @@
+{
+ "id": "b2-u7",
+ "level": "B2",
+ "title": "Comparar y explicar datos",
+ "objectives": [
+  "Comparar opciones con precisión.",
+  "Describir cambios y cantidades.",
+  "Explicar causas y consecuencias."
+ ],
+ "grammar": "Comparativos con matiz, the more… the more, cuantificadores y conectores de causa",
+ "situation": "Elegir entre dos departamentos y presentar los indicadores del mes.",
+ "lessons": [
+  {
+   "id": "b2-u7-l1",
+   "title": "Comparar opciones",
+   "topic": "general",
+   "words": [
+    {
+     "id": "b2-u7-l1-w1",
+     "en": "by far",
+     "es": "por lejos",
+     "example": {
+      "en": "This is {by far} the best pizza in town.",
+      "es": "Esta es, por lejos, la mejor pizza de la ciudad."
+     }
+    },
+    {
+     "id": "b2-u7-l1-w2",
+     "en": "slightly",
+     "es": "levemente, un poco",
+     "example": {
+      "en": "This one is {slightly} cheaper.",
+      "es": "Este es levemente más barato."
+     }
+    },
+    {
+     "id": "b2-u7-l1-w3",
+     "en": "affordable",
+     "es": "de precio razonable",
+     "example": {
+      "en": "We found an {affordable} apartment.",
+      "es": "Encontramos un departamento a un precio razonable."
+     }
+    },
+    {
+     "id": "b2-u7-l1-w4",
+     "en": "spacious",
+     "es": "amplio, espacioso",
+     "example": {
+      "en": "The living room is really {spacious}.",
+      "es": "La sala es muy amplia."
+     }
+    },
+    {
+     "id": "b2-u7-l1-w5",
+     "en": "downside",
+     "es": "desventaja",
+     "example": {
+      "en": "The only {downside} is the noise.",
+      "es": "La única desventaja es el ruido."
+     }
+    }
+   ],
+   "tip": {
+    "title": "Comparar con matiz",
+    "text": "Much o far + comparativo: mucho más. Slightly o a bit: un poco más. As… as: tan… como. Not as… as: no tan… como.",
+    "examples": [
+     {
+      "en": "It's far more expensive than I thought.",
+      "es": "Es mucho más caro de lo que pensaba."
+     },
+     {
+      "en": "It's not as far as it looks.",
+      "es": "No está tan lejos como parece."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u7-l1-lis",
+    "audio": [
+     "Which apartment did you like better?",
+     "The first one is far more modern, but the second is nearly as big and much cheaper. I'd go for the second."
+    ],
+    "prompt": "Why does the second speaker prefer the second apartment?",
+    "options": [
+     "It costs less",
+     "It is more modern",
+     "It is bigger",
+     "It is closer to work"
+    ],
+    "answer": "It costs less",
+    "explanation": "«The second is… much cheaper»: es mucho más barato."
+   },
+   "speak": [
+    {
+     "id": "b2-u7-l1-s1",
+     "en": "It's much quieter than my old place.",
+     "es": "Es mucho más tranquilo que donde vivía antes."
+    },
+    {
+     "id": "b2-u7-l1-s2",
+     "en": "It's not as expensive as I expected.",
+     "es": "No es tan caro como esperaba."
+    },
+    {
+     "id": "b2-u7-l1-s3",
+     "en": "This one is by far the best option.",
+     "es": "Esta es, por lejos, la mejor opción."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u7-l1-q1",
+     "type": "mcq",
+     "focus": "Comparativos (far, slightly, as… as)",
+     "prompt": "This phone is ___ better than my old one.",
+     "options": [
+      "much",
+      "very",
+      "more",
+      "many"
+     ],
+     "answer": "much",
+     "explanation": "Con un comparativo se usa much, no very. Better ya es comparativo (mejor): no lleva more."
+    },
+    {
+     "id": "b2-u7-l1-q2",
+     "type": "cloze",
+     "focus": "Comparativos (far, slightly, as… as)",
+     "prompt": "My new job isn't as stressful ___ the last one.",
+     "es": "Mi nuevo trabajo no es tan estresante como el anterior.",
+     "accept": [
+      "as"
+     ],
+     "explanation": "Not as… as = no tan… como."
+    },
+    {
+     "id": "b2-u7-l1-q3",
+     "type": "order",
+     "focus": "Comparativos (far, slightly, as… as)",
+     "es": "El tren es un poco más rápido que el bus.",
+     "answer": "The train is slightly faster than the bus.",
+     "accept": [],
+     "explanation": "Slightly + comparativo + than."
+    },
+    {
+     "id": "b2-u7-l1-q4",
+     "type": "translate",
+     "focus": "Comparativos (far, slightly, as… as)",
+     "es": "Es mucho más fácil de lo que pensaba.",
+     "hint": "much · think",
+     "accept": [
+      "It is much easier than I thought",
+      "It is a lot easier than I thought",
+      "It is far easier than I thought",
+      "It is way easier than I thought"
+     ],
+     "explanation": "Much + easier + than I thought."
+    },
+    {
+     "id": "b2-u7-l1-q5",
+     "type": "mcq",
+     "focus": "Expresiones para comparar y medir",
+     "prompt": "I love the house. The only ___ is that it's far from work.",
+     "options": [
+      "downside",
+      "average",
+      "enough",
+      "effort"
+     ],
+     "answer": "downside",
+     "explanation": "Downside = desventaja."
+    }
+   ],
+   "alt": {
+    "id": "b2-u7-l1b",
+    "title": "Comparar proveedores",
+    "topic": "work",
+    "words": [
+     {
+      "id": "b2-u7-l1b-w1",
+      "en": "lead time",
+      "es": "plazo de entrega",
+      "example": {
+       "en": "Their {lead time} is only two weeks.",
+       "es": "Su plazo de entrega es de solo dos semanas."
+      }
+     },
+     "b2-u7-l1-w2",
+     {
+      "id": "b2-u7-l1b-w3",
+      "en": "cost-effective",
+      "es": "conveniente, rentable",
+      "example": {
+       "en": "Renting is more {cost-effective} than buying.",
+       "es": "Arrendar es más conveniente que comprar."
+      }
+     },
+     {
+      "id": "b2-u7-l1b-w4",
+      "en": "durable",
+      "es": "resistente, que dura mucho",
+      "example": {
+       "en": "These tires are more {durable}.",
+       "es": "Estos neumáticos son más resistentes."
+      }
+     },
+     "b2-u7-l1-w1"
+    ],
+    "listening": {
+     "id": "b2-u7-l1b-lis",
+     "audio": [
+      "Which supplier should we choose?",
+      "The first one is slightly cheaper, but the second delivers twice as fast. In our case, time matters more than price."
+     ],
+     "prompt": "What matters most to them?",
+     "options": [
+      "Fast delivery",
+      "A low price",
+      "A long warranty",
+      "The size of the company"
+     ],
+     "answer": "Fast delivery",
+     "explanation": "«Time matters more than price»: les importa más el plazo."
+    },
+    "speak": [
+     {
+      "id": "b2-u7-l1b-s1",
+      "en": "The new model uses far less fuel.",
+      "es": "El modelo nuevo usa mucho menos combustible."
+     },
+     {
+      "id": "b2-u7-l1b-s2",
+      "en": "Their service isn't as good as it used to be.",
+      "es": "Su servicio no es tan bueno como antes."
+     },
+     {
+      "id": "b2-u7-l1b-s3",
+      "en": "It's twice as expensive, but it lasts longer.",
+      "es": "Cuesta el doble, pero dura más."
+     }
+    ],
+    "quiz": [
+     {
+      "id": "b2-u7-l1b-q1",
+      "type": "mcq",
+      "focus": "Comparativos (far, slightly, as… as)",
+      "prompt": "The new route is ___ safer than the old one.",
+      "options": [
+       "far",
+       "very",
+       "more",
+       "so"
+      ],
+      "answer": "far",
+      "explanation": "Con un comparativo: far, much o a lot. Safer ya es comparativo: no lleva more."
+     },
+     {
+      "id": "b2-u7-l1b-q2",
+      "type": "cloze",
+      "focus": "Comparativos (far, slightly, as… as)",
+      "prompt": "This loader isn't as powerful ___ the other one.",
+      "es": "Este cargador no es tan potente como el otro.",
+      "accept": [
+       "as"
+      ],
+      "explanation": "Not as… as = no tan… como."
+     },
+     {
+      "id": "b2-u7-l1b-q3",
+      "type": "order",
+      "focus": "Comparativos (far, slightly, as… as)",
+      "es": "Sus precios son un poco más altos que los nuestros.",
+      "answer": "Their prices are slightly higher than ours.",
+      "accept": [],
+      "explanation": "Slightly + comparativo + than."
+     },
+     {
+      "id": "b2-u7-l1b-q4",
+      "type": "translate",
+      "focus": "Comparativos (far, slightly, as… as)",
+      "es": "Este camión es mucho más grande.",
+      "hint": "much · big",
+      "accept": [
+       "This truck is much bigger",
+       "This truck is a lot bigger",
+       "This truck is far bigger",
+       "This truck is way bigger"
+      ],
+      "explanation": "Much + bigger."
+     },
+     {
+      "id": "b2-u7-l1b-q5",
+      "type": "dictation",
+      "focus": "Comparativos (far, slightly, as… as)",
+      "audio": "It's twice as fast as the old machine.",
+      "es": "Es el doble de rápido que la máquina antigua.",
+      "accept": [
+       "It's twice as fast as the old machine."
+      ],
+      "explanation": "Twice as… as = el doble de… que."
+     }
+    ]
+   }
+  },
+  {
+   "id": "b2-u7-l2",
+   "title": "Presentar indicadores",
+   "topic": "work",
+   "words": [
+    {
+     "id": "b2-u7-l2-w1",
+     "en": "increase",
+     "es": "aumentar",
+     "example": {
+      "en": "Production {increased} by five percent.",
+      "es": "La producción aumentó un cinco por ciento."
+     }
+    },
+    {
+     "id": "b2-u7-l2-w2",
+     "en": "go down",
+     "es": "bajar",
+     "example": {
+      "en": "Costs {went down} in October.",
+      "es": "Los costos bajaron en octubre."
+     }
+    },
+    {
+     "id": "b2-u7-l2-w3",
+     "en": "steady",
+     "es": "estable, constante",
+     "example": {
+      "en": "Output has been {steady} since March.",
+      "es": "La producción ha estado estable desde marzo."
+     }
+    },
+    {
+     "id": "b2-u7-l2-w4",
+     "en": "peak",
+     "es": "llegar al máximo",
+     "example": {
+      "en": "Demand {peaked} in July.",
+      "es": "La demanda llegó a su máximo en julio."
+     }
+    },
+    {
+     "id": "b2-u7-l2-w5",
+     "en": "average",
+     "es": "promedio",
+     "example": {
+      "en": "The {average} is ninety tons per hour.",
+      "es": "El promedio es de noventa toneladas por hora."
+     }
+    }
+   ],
+   "tip": {
+    "title": "By, to y from",
+    "text": "By indica cuánto cambió. To indica a qué valor llegó. From… to muestra el inicio y el final.",
+    "examples": [
+     {
+      "en": "Costs rose by ten percent.",
+      "es": "Los costos subieron un diez por ciento."
+     },
+     {
+      "en": "Costs rose to ten million.",
+      "es": "Los costos subieron a diez millones."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u7-l2-lis",
+    "audio": "Let's look at the numbers. Availability went up from eighty to eighty-six percent, which is our best result this year. Fuel use fell by four percent. Cycle times, however, stayed the same.",
+    "prompt": "What did not change?",
+    "options": [
+     "Cycle times",
+     "Fuel use",
+     "Availability",
+     "Production costs"
+    ],
+    "answer": "Cycle times",
+    "explanation": "«Cycle times… stayed the same»: los tiempos de ciclo siguieron igual."
+   },
+   "speak": [
+    {
+     "id": "b2-u7-l2-s1",
+     "en": "Production went up by six percent last month.",
+     "es": "La producción subió un seis por ciento el mes pasado."
+    },
+    {
+     "id": "b2-u7-l2-s2",
+     "en": "Availability dropped from ninety to eighty percent.",
+     "es": "La disponibilidad bajó de noventa a ochenta por ciento."
+    },
+    {
+     "id": "b2-u7-l2-s3",
+     "en": "As you can see, the trend is positive.",
+     "es": "Como pueden ver, la tendencia es positiva."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u7-l2-q1",
+     "type": "mcq",
+     "focus": "Describir cambios (by, to, from)",
+     "prompt": "Sales rose ___ five percent, from one hundred to one hundred and five.",
+     "options": [
+      "by",
+      "to",
+      "at",
+      "until"
+     ],
+     "answer": "by",
+     "explanation": "By indica cuánto cambió."
+    },
+    {
+     "id": "b2-u7-l2-q2",
+     "type": "cloze",
+     "focus": "Describir cambios (by, to, from)",
+     "prompt": "Fuel use fell ___ twelve to nine liters per hour.",
+     "es": "El consumo bajó de doce a nueve litros por hora.",
+     "accept": [
+      "from"
+     ],
+     "explanation": "From… to: inicio y final."
+    },
+    {
+     "id": "b2-u7-l2-q3",
+     "type": "order",
+     "focus": "Describir cambios (by, to, from)",
+     "es": "Los costos han bajado un diez por ciento este año.",
+     "answer": "Costs have gone down by ten percent this year.",
+     "accept": [
+      "This year costs have gone down by ten percent"
+     ],
+     "explanation": "By + cuánto cambió."
+    },
+    {
+     "id": "b2-u7-l2-q4",
+     "type": "translate",
+     "focus": "Describir cambios (by, to, from)",
+     "es": "La producción subió un cinco por ciento.",
+     "hint": "production · go up · by",
+     "accept": [
+      "Production went up by five percent",
+      "Production went up by 5 percent",
+      "Production went up by 5%",
+      "Production went up five percent",
+      "Production increased by five percent",
+      "Production increased by 5%",
+      "Production rose by five percent"
+     ],
+     "explanation": "Went up + by + cuánto."
+    },
+    {
+     "id": "b2-u7-l2-q5",
+     "type": "dictation",
+     "focus": "Describir cambios (by, to, from)",
+     "audio": "The average dropped to eighty tons per hour.",
+     "es": "El promedio bajó a ochenta toneladas por hora.",
+     "accept": [
+      "The average dropped to eighty tons per hour."
+     ],
+     "explanation": "To + el valor al que llegó."
+    }
+   ]
+  },
+  {
+   "id": "b2-u7-l3",
+   "title": "Cuanto más, mejor",
+   "topic": "general",
+   "words": [
+    {
+     "id": "b2-u7-l3-w1",
+     "en": "the sooner the better",
+     "es": "cuanto antes, mejor",
+     "example": {
+      "en": "Call him now; {the sooner the better}.",
+      "es": "Llámalo ahora; cuanto antes, mejor."
+     }
+    },
+    {
+     "id": "b2-u7-l3-w2",
+     "en": "as far as I'm concerned",
+     "es": "en lo que a mí respecta",
+     "example": {
+      "en": "{As far as I'm concerned}, it's a great idea.",
+      "es": "En lo que a mí respecta, es una gran idea."
+     }
+    },
+    {
+     "id": "b2-u7-l3-w3",
+     "en": "pay off",
+     "es": "dar resultado",
+     "example": {
+      "en": "All that practice finally {paid off}.",
+      "es": "Toda esa práctica por fin dio resultado."
+     }
+    },
+    {
+     "id": "b2-u7-l3-w4",
+     "en": "effort",
+     "es": "esfuerzo",
+     "example": {
+      "en": "Learning a language takes {effort}.",
+      "es": "Aprender un idioma requiere esfuerzo."
+     }
+    },
+    {
+     "id": "b2-u7-l3-w5",
+     "en": "get the most out of",
+     "es": "aprovechar al máximo",
+     "example": {
+      "en": "How can I {get the most out of} the course?",
+      "es": "¿Cómo puedo aprovechar al máximo el curso?"
+     }
+    }
+   ],
+   "tip": {
+    "title": "The more…, the more…",
+    "text": "The + comparativo…, the + comparativo: cuanto más…, más… Con superlativos, usa ever + present perfect: the best I've ever seen.",
+    "examples": [
+     {
+      "en": "The more you practice, the easier it gets.",
+      "es": "Mientras más practicas, más fácil se hace."
+     },
+     {
+      "en": "It's the best movie I've ever seen.",
+      "es": "Es la mejor película que he visto."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u7-l3-lis",
+    "audio": [
+     "How did you learn to cook so well?",
+     "I just kept trying. The more I cooked, the less I needed the recipes. My first cake was the worst thing I've ever made."
+    ],
+    "prompt": "What helped the second speaker learn?",
+    "options": [
+     "Practicing a lot",
+     "Taking a course",
+     "Following every recipe",
+     "Watching videos"
+    ],
+    "answer": "Practicing a lot",
+    "explanation": "«The more I cooked, the less I needed the recipes»: aprendió practicando."
+   },
+   "speak": [
+    {
+     "id": "b2-u7-l3-s1",
+     "en": "The more I travel, the more I want to see.",
+     "es": "Mientras más viajo, más quiero conocer."
+    },
+    {
+     "id": "b2-u7-l3-s2",
+     "en": "It's the hardest thing I've ever done.",
+     "es": "Es lo más difícil que he hecho."
+    },
+    {
+     "id": "b2-u7-l3-s3",
+     "en": "In the end, all the effort paid off.",
+     "es": "Al final, todo el esfuerzo dio resultado."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u7-l3-q1",
+     "type": "mcq",
+     "focus": "the more… the more y superlativos",
+     "prompt": "The ___ you sleep, the worse you feel.",
+     "options": [
+      "less",
+      "least",
+      "fewer",
+      "little"
+     ],
+     "answer": "less",
+     "explanation": "The + comparativo: the less. Fewer solo va con cosas que se cuentan."
+    },
+    {
+     "id": "b2-u7-l3-q2",
+     "type": "cloze",
+     "focus": "the more… the more y superlativos",
+     "prompt": "The more you read, ___ more you learn.",
+     "es": "Mientras más lees, más aprendes.",
+     "accept": [
+      "the"
+     ],
+     "explanation": "Las dos partes llevan the."
+    },
+    {
+     "id": "b2-u7-l3-q3",
+     "type": "order",
+     "focus": "the more… the more y superlativos",
+     "es": "Este es el mejor libro que he leído.",
+     "answer": "This is the best book I have ever read.",
+     "accept": [],
+     "explanation": "Superlativo + I have ever + participio."
+    },
+    {
+     "id": "b2-u7-l3-q4",
+     "type": "translate",
+     "focus": "the more… the more y superlativos",
+     "es": "Cuanto antes, mejor.",
+     "hint": "soon · good",
+     "accept": [
+      "The sooner the better"
+     ],
+     "explanation": "The + comparativo, the + comparativo."
+    },
+    {
+     "id": "b2-u7-l3-q5",
+     "type": "cloze",
+     "focus": "the more… the more y superlativos",
+     "prompt": "It's the ___ (funny) movie I've seen in years.",
+     "accept": [
+      "funniest"
+     ],
+     "explanation": "Superlativo de funny: funniest."
+    }
+   ]
+  },
+  {
+   "id": "b2-u7-l4",
+   "title": "Hablar de cantidades",
+   "topic": "general",
+   "words": [
+    {
+     "id": "b2-u7-l4-w1",
+     "en": "plenty of",
+     "es": "de sobra, bastante",
+     "example": {
+      "en": "Don't rush; we have {plenty of} time.",
+      "es": "No te apures, tenemos tiempo de sobra."
+     }
+    },
+    {
+     "id": "b2-u7-l4-w2",
+     "en": "hardly any",
+     "es": "casi nada de, casi ningún",
+     "example": {
+      "en": "There's {hardly any} milk left.",
+      "es": "No queda casi nada de leche."
+     }
+    },
+    {
+     "id": "b2-u7-l4-w3",
+     "en": "a couple of",
+     "es": "un par de",
+     "example": {
+      "en": "I'll be back in {a couple of} minutes.",
+      "es": "Vuelvo en un par de minutos."
+     }
+    },
+    {
+     "id": "b2-u7-l4-w4",
+     "en": "leftovers",
+     "es": "sobras de comida",
+     "example": {
+      "en": "We had {leftovers} for lunch.",
+      "es": "Almorzamos sobras."
+     }
+    },
+    {
+     "id": "b2-u7-l4-w5",
+     "en": "enough",
+     "es": "suficiente",
+     "example": {
+      "en": "Is there {enough} room for everyone?",
+      "es": "¿Hay suficiente espacio para todos?"
+     }
+    }
+   ],
+   "tip": {
+    "title": "Few, a few, little y a little",
+    "text": "A few (se cuenta) y a little (no se cuenta): algo hay. Few y little, sin a: casi no hay. Plenty of y hardly any sirven para los dos casos.",
+    "examples": [
+     {
+      "en": "I have a few friends here.",
+      "es": "Tengo algunos amigos aquí."
+     },
+     {
+      "en": "Few people know the truth.",
+      "es": "Poca gente sabe la verdad."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u7-l4-lis",
+    "audio": [
+     "Should I buy more bread for tomorrow?",
+     "No, there's plenty. But there's hardly any cheese, so get some. And we still have a few tomatoes."
+    ],
+    "prompt": "What do they need to buy?",
+    "options": [
+     "Cheese",
+     "Bread",
+     "Tomatoes",
+     "Nothing"
+    ],
+    "answer": "Cheese",
+    "explanation": "«There's hardly any cheese, so get some»: casi no queda queso."
+   },
+   "speak": [
+    {
+     "id": "b2-u7-l4-s1",
+     "en": "There are only a few tickets left.",
+     "es": "Quedan solo unas pocas entradas."
+    },
+    {
+     "id": "b2-u7-l4-s2",
+     "en": "We have plenty of time.",
+     "es": "Tenemos tiempo de sobra."
+    },
+    {
+     "id": "b2-u7-l4-s3",
+     "en": "I drink hardly any coffee these days.",
+     "es": "Últimamente casi no tomo café."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u7-l4-q1",
+     "type": "mcq",
+     "focus": "Cuantificadores (few, plenty of, hardly any)",
+     "prompt": "We have ___ food, so don't bring anything.",
+     "options": [
+      "plenty of",
+      "hardly any",
+      "a few",
+      "few"
+     ],
+     "answer": "plenty of",
+     "explanation": "Hay de sobra: plenty of. Food no se cuenta, así que no lleva few."
+    },
+    {
+     "id": "b2-u7-l4-q2",
+     "type": "cloze",
+     "focus": "Cuantificadores (few, plenty of, hardly any)",
+     "prompt": "Could you lend me a ___ dollars until Friday?",
+     "es": "¿Me puedes prestar unos pocos dólares hasta el viernes?",
+     "accept": [
+      "few",
+      "couple of",
+      "couple"
+     ],
+     "explanation": "A few + algo que se cuenta: unos pocos."
+    },
+    {
+     "id": "b2-u7-l4-q3",
+     "type": "order",
+     "focus": "Cuantificadores (few, plenty of, hardly any)",
+     "es": "Casi no queda agua en la botella.",
+     "answer": "There is hardly any water in the bottle.",
+     "accept": [
+      "In the bottle there is hardly any water"
+     ],
+     "explanation": "Hardly any ya es negativo: no lleva not."
+    },
+    {
+     "id": "b2-u7-l4-q4",
+     "type": "translate",
+     "focus": "Cuantificadores (few, plenty of, hardly any)",
+     "es": "No tenemos suficiente tiempo.",
+     "hint": "enough",
+     "accept": [
+      "We do not have enough time"
+     ],
+     "explanation": "Enough va antes del sustantivo."
+    },
+    {
+     "id": "b2-u7-l4-q5",
+     "type": "mcq",
+     "focus": "Cuantificadores (few, plenty of, hardly any)",
+     "prompt": "He has ___ patience, so try not to make him wait.",
+     "options": [
+      "little",
+      "few",
+      "a few",
+      "many"
+     ],
+     "answer": "little",
+     "explanation": "Patience no se cuenta y es poca: little."
+    }
+   ],
+   "alt": {
+    "id": "b2-u7-l4b",
+    "title": "Revisar el stock",
+    "topic": "work",
+    "words": [
+     {
+      "id": "b2-u7-l4b-w1",
+      "en": "in stock",
+      "es": "disponible en bodega",
+      "example": {
+       "en": "The filters aren't {in stock}.",
+       "es": "Los filtros no están disponibles en bodega."
+      }
+     },
+     {
+      "id": "b2-u7-l4b-w2",
+      "en": "spare part",
+      "es": "repuesto",
+      "example": {
+       "en": "We ordered a {spare part} for the pump.",
+       "es": "Pedimos un repuesto para la bomba."
+      }
+     },
+     "b2-u7-l4-w1",
+     "b2-u7-l4-w2",
+     {
+      "id": "b2-u7-l4b-w5",
+      "en": "run low on",
+      "es": "estar quedándose sin",
+      "example": {
+       "en": "We're {running low on} diesel.",
+       "es": "Nos está quedando poco diésel."
+      }
+     }
+    ],
+    "listening": {
+     "id": "b2-u7-l4b-lis",
+     "audio": [
+      "Do we have enough filters for the month?",
+      "We have plenty of oil filters, but hardly any air filters. I ordered a few more this morning."
+     ],
+     "prompt": "What are they almost out of?",
+     "options": [
+      "Air filters",
+      "Oil filters",
+      "Fuel",
+      "Tires"
+     ],
+     "answer": "Air filters",
+     "explanation": "«Hardly any air filters»: casi no quedan filtros de aire."
+    },
+    "speak": [
+     {
+      "id": "b2-u7-l4b-s1",
+      "en": "We have hardly any spare parts left.",
+      "es": "Casi no nos quedan repuestos."
+     },
+     {
+      "id": "b2-u7-l4b-s2",
+      "en": "There's plenty of work for everyone.",
+      "es": "Hay trabajo de sobra para todos."
+     },
+     {
+      "id": "b2-u7-l4b-s3",
+      "en": "We only need a few more minutes.",
+      "es": "Solo necesitamos unos minutos más."
+     }
+    ],
+    "quiz": [
+     {
+      "id": "b2-u7-l4b-q1",
+      "type": "mcq",
+      "focus": "Cuantificadores (few, plenty of, hardly any)",
+      "prompt": "We have ___ helmets, so every visitor can get one.",
+      "options": [
+       "plenty of",
+       "hardly any",
+       "little",
+       "much"
+      ],
+      "answer": "plenty of",
+      "explanation": "Hay de sobra: plenty of."
+     },
+     {
+      "id": "b2-u7-l4b-q2",
+      "type": "cloze",
+      "focus": "Cuantificadores (few, plenty of, hardly any)",
+      "prompt": "There are only a ___ operators on the night shift.",
+      "es": "Hay solo unos pocos operadores en el turno de noche.",
+      "accept": [
+       "few",
+       "couple of",
+       "couple"
+      ],
+      "explanation": "A few + algo que se cuenta: unos pocos."
+     },
+     {
+      "id": "b2-u7-l4b-q3",
+      "type": "order",
+      "focus": "Cuantificadores (few, plenty of, hardly any)",
+      "es": "Casi no queda combustible en el estanque.",
+      "answer": "There is hardly any fuel left in the tank.",
+      "accept": [],
+      "explanation": "Hardly any ya es negativo: no lleva not."
+     },
+     {
+      "id": "b2-u7-l4b-q4",
+      "type": "translate",
+      "focus": "Cuantificadores (few, plenty of, hardly any)",
+      "es": "No tenemos suficientes repuestos.",
+      "hint": "enough · spare parts",
+      "accept": [
+       "We do not have enough spare parts",
+       "We do not have enough parts"
+      ],
+      "explanation": "Enough va antes del sustantivo."
+     },
+     {
+      "id": "b2-u7-l4b-q5",
+      "type": "mcq",
+      "focus": "Cuantificadores (few, plenty of, hardly any)",
+      "prompt": "There was very ___ dust yesterday because of the rain.",
+      "options": [
+       "little",
+       "few",
+       "many",
+       "a few"
+      ],
+      "answer": "little",
+      "explanation": "Dust no se cuenta y había poco: little."
+     }
+    ]
+   }
+  },
+  {
+   "id": "b2-u7-l5",
+   "title": "Explicar un atraso",
+   "topic": "work",
+   "words": [
+    {
+     "id": "b2-u7-l5-w1",
+     "en": "therefore",
+     "es": "por lo tanto",
+     "example": {
+      "en": "The road is closed; {therefore}, we must wait.",
+      "es": "El camino está cerrado; por lo tanto, debemos esperar."
+     }
+    },
+    {
+     "id": "b2-u7-l5-w2",
+     "en": "as a result",
+     "es": "como resultado",
+     "example": {
+      "en": "The pump failed. {As a result}, we lost two days.",
+      "es": "La bomba falló. Como resultado, perdimos dos días."
+     }
+    },
+    {
+     "id": "b2-u7-l5-w3",
+     "en": "lead to",
+     "es": "llevar a, provocar",
+     "example": {
+      "en": "Small errors can {lead to} big accidents.",
+      "es": "Los errores pequeños pueden provocar grandes accidentes."
+     }
+    },
+    {
+     "id": "b2-u7-l5-w4",
+     "en": "critical path",
+     "es": "ruta crítica",
+     "example": {
+      "en": "This task is on the {critical path}.",
+      "es": "Esta tarea está en la ruta crítica."
+     }
+    },
+    {
+     "id": "b2-u7-l5-w5",
+     "en": "unexpected",
+     "es": "inesperado",
+     "example": {
+      "en": "We had an {unexpected} problem.",
+      "es": "Tuvimos un problema inesperado."
+     }
+    }
+   ],
+   "tip": {
+    "title": "Because, because of y as a result",
+    "text": "Because + frase completa. Because of + sustantivo. As a result y therefore presentan la consecuencia y llevan coma.",
+    "examples": [
+     {
+      "en": "We stopped because it was raining.",
+      "es": "Paramos porque estaba lloviendo."
+     },
+     {
+      "en": "We stopped because of the rain.",
+      "es": "Paramos por la lluvia."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u7-l5-lis",
+    "audio": "The foundation work finished a week late because of the rain. As a result, the steel team couldn't start on time. Since this task is on the critical path, the whole project will be delayed.",
+    "prompt": "Why will the whole project be late?",
+    "options": [
+     "The delayed task is on the critical path",
+     "The steel was too expensive",
+     "The team was too small",
+     "The design changed"
+    ],
+    "answer": "The delayed task is on the critical path",
+    "explanation": "«Since this task is on the critical path»: como está en la ruta crítica, atrasa todo."
+   },
+   "speak": [
+    {
+     "id": "b2-u7-l5-s1",
+     "en": "We're late because of the strike.",
+     "es": "Vamos con atraso por la huelga."
+    },
+    {
+     "id": "b2-u7-l5-s2",
+     "en": "As a result, we need two more weeks.",
+     "es": "Como resultado, necesitamos dos semanas más."
+    },
+    {
+     "id": "b2-u7-l5-s3",
+     "en": "This could lead to further delays.",
+     "es": "Esto podría provocar más atrasos."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u7-l5-q1",
+     "type": "mcq",
+     "focus": "Causa y consecuencia",
+     "prompt": "The road was closed ___ the snow.",
+     "options": [
+      "because of",
+      "because",
+      "therefore",
+      "as a result"
+     ],
+     "answer": "because of",
+     "explanation": "Because of + sustantivo."
+    },
+    {
+     "id": "b2-u7-l5-q2",
+     "type": "cloze",
+     "focus": "Causa y consecuencia",
+     "prompt": "We couldn't pour the concrete ___ it was too cold.",
+     "es": "No pudimos vaciar el hormigón porque hacía demasiado frío.",
+     "accept": [
+      "because",
+      "since",
+      "as"
+     ],
+     "explanation": "Because + frase completa."
+    },
+    {
+     "id": "b2-u7-l5-q3",
+     "type": "order",
+     "focus": "Causa y consecuencia",
+     "es": "La huelga provocó un atraso de tres semanas.",
+     "answer": "The strike led to a delay of three weeks.",
+     "accept": [],
+     "explanation": "Lead to = provocar. Pasado: led to."
+    },
+    {
+     "id": "b2-u7-l5-q4",
+     "type": "translate",
+     "focus": "Causa y consecuencia",
+     "es": "Paramos por el viento.",
+     "hint": "stop · because of",
+     "accept": [
+      "We stopped because of the wind",
+      "Because of the wind we stopped"
+     ],
+     "explanation": "Because of + sustantivo."
+    },
+    {
+     "id": "b2-u7-l5-q5",
+     "type": "dictation",
+     "focus": "Causa y consecuencia",
+     "audio": "The truck broke down, and as a result, we finished late.",
+     "es": "El camión falló y, como resultado, terminamos tarde.",
+     "accept": [
+      "The truck broke down, and as a result, we finished late."
+     ],
+     "explanation": "As a result suena unido: «asarisolt»."
+    }
+   ],
+   "alt": {
+    "id": "b2-u7-l5b",
+    "title": "Explicar por qué",
+    "topic": "general",
+    "words": [
+     {
+      "id": "b2-u7-l5b-w1",
+      "en": "oversleep",
+      "es": "despertarse tarde sin querer",
+      "example": {
+       "en": "I {overslept} and missed the bus.",
+       "es": "Me desperté tarde y perdí el bus."
+      }
+     },
+     "b2-u7-l5-w2",
+     {
+      "id": "b2-u7-l5b-w3",
+      "en": "thanks to",
+      "es": "gracias a",
+      "example": {
+       "en": "We found it {thanks to} your directions.",
+       "es": "Lo encontramos gracias a tus indicaciones."
+      }
+     },
+     {
+      "id": "b2-u7-l5b-w4",
+      "en": "change of plans",
+      "es": "cambio de planes",
+      "example": {
+       "en": "There's been a {change of plans}.",
+       "es": "Hubo un cambio de planes."
+      }
+     },
+     "b2-u7-l5-w5"
+    ],
+    "listening": {
+     "id": "b2-u7-l5b-lis",
+     "audio": [
+      "Why weren't you at the party?",
+      "Because of my son. He got a fever that afternoon, so there was a change of plans."
+     ],
+     "prompt": "Why did the second speaker miss the party?",
+     "options": [
+      "A child was sick",
+      "The car broke down",
+      "It was raining",
+      "The date changed"
+     ],
+     "answer": "A child was sick",
+     "explanation": "«He got a fever»: a su hijo le dio fiebre."
+    },
+    "speak": [
+     {
+      "id": "b2-u7-l5b-s1",
+      "en": "We stayed home because of the storm.",
+      "es": "Nos quedamos en casa por la tormenta."
+     },
+     {
+      "id": "b2-u7-l5b-s2",
+      "en": "I'm late because I missed the bus.",
+      "es": "Vengo tarde porque perdí el bus."
+     },
+     {
+      "id": "b2-u7-l5b-s3",
+      "en": "It all worked out, thanks to you.",
+      "es": "Todo salió bien, gracias a ti."
+     }
+    ],
+    "quiz": [
+     {
+      "id": "b2-u7-l5b-q1",
+      "type": "mcq",
+      "focus": "Causa y consecuencia",
+      "prompt": "We canceled the picnic ___ the weather.",
+      "options": [
+       "because of",
+       "because",
+       "therefore",
+       "as a result"
+      ],
+      "answer": "because of",
+      "explanation": "Because of + sustantivo."
+     },
+     {
+      "id": "b2-u7-l5b-q2",
+      "type": "cloze",
+      "focus": "Causa y consecuencia",
+      "prompt": "I didn't call you ___ I lost my phone.",
+      "es": "No te llamé porque perdí el teléfono.",
+      "accept": [
+       "because",
+       "since",
+       "as"
+      ],
+      "explanation": "Because + frase completa."
+     },
+     {
+      "id": "b2-u7-l5b-q3",
+      "type": "order",
+      "focus": "Causa y consecuencia",
+      "es": "No pudo dormir por el ruido.",
+      "answer": "She could not sleep because of the noise.",
+      "accept": [
+       "Because of the noise she could not sleep"
+      ],
+      "explanation": "Because of + sustantivo."
+     },
+     {
+      "id": "b2-u7-l5b-q4",
+      "type": "translate",
+      "focus": "Causa y consecuencia",
+      "es": "Llegamos tarde por el tráfico.",
+      "hint": "late · because of · traffic",
+      "accept": [
+       "We were late because of the traffic",
+       "We arrived late because of the traffic",
+       "We got there late because of the traffic",
+       "We were late because of traffic",
+       "We arrived late because of traffic",
+       "We got here late because of the traffic"
+      ],
+      "explanation": "Because of + sustantivo."
+     },
+     {
+      "id": "b2-u7-l5b-q5",
+      "type": "dictation",
+      "focus": "Causa y consecuencia",
+      "audio": "It rained all day, and as a result, the game was canceled.",
+      "es": "Llovió todo el día y, como resultado, cancelaron el partido.",
+      "accept": [
+       "It rained all day, and as a result, the game was canceled."
+      ],
+      "explanation": "As a result suena unido: «asarisolt»."
+     }
+    ]
+   }
+  }
+ ],
+ "control": [
+  {
+   "id": "b2-u7-c1",
+   "type": "mcq",
+   "focus": "Comparativos (far, slightly, as… as)",
+   "prompt": "My sister's house is ___ bigger than mine.",
+   "options": [
+    "a lot",
+    "very",
+    "more",
+    "as"
+   ],
+   "answer": "a lot",
+   "explanation": "Con un comparativo: a lot, much o far. Nunca very."
+  },
+  {
+   "id": "b2-u7-c2",
+   "type": "cloze",
+   "focus": "Comparativos (far, slightly, as… as)",
+   "prompt": "The movie wasn't as good ___ the book.",
+   "es": "La película no fue tan buena como el libro.",
+   "accept": [
+    "as"
+   ],
+   "explanation": "Not as… as = no tan… como."
+  },
+  {
+   "id": "b2-u7-c3",
+   "type": "mcq",
+   "focus": "Describir cambios (by, to, from)",
+   "prompt": "The price went up ___ ten to twelve dollars.",
+   "options": [
+    "from",
+    "at",
+    "for",
+    "until"
+   ],
+   "answer": "from",
+   "explanation": "From… to: inicio y final."
+  },
+  {
+   "id": "b2-u7-c4",
+   "type": "cloze",
+   "focus": "Describir cambios (by, to, from)",
+   "prompt": "The temperature dropped ___ five degrees, from twenty to fifteen.",
+   "es": "La temperatura bajó cinco grados, de veinte a quince.",
+   "accept": [
+    "by"
+   ],
+   "explanation": "By indica cuánto cambió."
+  },
+  {
+   "id": "b2-u7-c5",
+   "type": "order",
+   "focus": "the more… the more y superlativos",
+   "es": "Mientras más practicas, mejor lo haces.",
+   "answer": "The more you practice the better you get.",
+   "accept": [],
+   "explanation": "The + comparativo…, the + comparativo…"
+  },
+  {
+   "id": "b2-u7-c6",
+   "type": "translate",
+   "focus": "the more… the more y superlativos",
+   "es": "Es el mejor café que he probado.",
+   "hint": "ever · try",
+   "accept": [
+    "It is the best coffee I have ever tried",
+    "This is the best coffee I have ever tried",
+    "It is the best coffee I have ever had",
+    "This is the best coffee I have ever had",
+    "It is the best coffee I have ever tasted",
+    "It is the best coffee I have tried"
+   ],
+   "explanation": "Superlativo + I have ever + participio."
+  },
+  {
+   "id": "b2-u7-c7",
+   "type": "mcq",
+   "focus": "Cuantificadores (few, plenty of, hardly any)",
+   "prompt": "There were ___ people at the beach, so it was very quiet.",
+   "options": [
+    "few",
+    "little",
+    "plenty of",
+    "much"
+   ],
+   "answer": "few",
+   "explanation": "People se cuenta y había pocas: few."
+  },
+  {
+   "id": "b2-u7-c8",
+   "type": "mcq",
+   "focus": "Causa y consecuencia",
+   "prompt": "The flight was canceled ___ the storm.",
+   "options": [
+    "because of",
+    "because",
+    "as a result",
+    "so that"
+   ],
+   "answer": "because of",
+   "explanation": "Because of + sustantivo."
+  }
+ ]
+}

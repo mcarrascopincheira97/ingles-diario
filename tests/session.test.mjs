@@ -59,6 +59,22 @@ test('nunca más de 8 palabras nuevas por día ni más de 5 preguntas de quiz', 
   }
   assert.ok(w.cards.filter((c) => index.words.has(c.id)).length <= 8);
 });
+test('varias sesiones el mismo día: ninguna queda vacía y la práctica extra no mueve los repasos', () => {
+  const w = world({ duration: 15 });
+  let extra = 0;
+  for (let i = 0; i < 6; i++) {
+    const before = JSON.stringify(w.cards);
+    const { plan, summary } = play(w, 0.8);
+    assert.ok(plan.steps.length >= 5 && summary.total >= 5, `sesión ${i + 1}: ${plan.steps.length} pasos`);
+    if (!plan.steps.every((x) => x.src === 'extra')) continue;
+    extra++;
+    assert.equal(JSON.stringify(w.cards), before);
+  }
+  assert.ok(extra > 0);
+  // También con todas las unidades aprobadas y los repasos del día hechos.
+  const states = new Map(index.units.map((u) => [u.id, { id: u.id, part: 10, status: 'passed' }]));
+  assert.ok(planSession({ ...w, states }).steps.length >= 5);
+});
 test('adaptación: sobre 90% avanza más, bajo 60% avanza menos', () => {
   const hist = (correct) => [{ day: 99, total: 20, correct }];
   assert.equal(planSession({ ...start(), sessions: hist(20) }).parts, 3);

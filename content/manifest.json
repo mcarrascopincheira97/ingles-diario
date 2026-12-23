@@ -1,5 +1,5 @@
 {
-  "contentVersion": 4,
+  "contentVersion": 5,
   "variant": "en-US",
   "placement": [
     "placement/a1.json",
@@ -14,6 +14,10 @@
     "units/b2-u1.json",
     "units/b2-u2.json",
     "units/b2-u3.json",
-    "units/b2-u4.json"
+    "units/b2-u4.json",
+    "units/b2-u5.json",
+    "units/b2-u6.json",
+    "units/b2-u7.json",
+    "units/b2-u8.json"
   ]
 }

@@ -6,7 +6,7 @@ import { planSession, finishSession, cardAfter } from '../../core/session.js';
 import { check, solution, plain } from '../../core/exercise.js';
 
 const STEP_CAP_MS = 2 * 60 * 1000; // una pausa larga no cuenta como práctica
-const LABELS = { review: 'Repaso', new: 'Palabra nueva', listening: 'Escucha', quiz: 'Pregunta', control: 'Control de unidad', retry: 'Otra vez' };
+const LABELS = { review: 'Repaso', new: 'Palabra nueva', listening: 'Escucha', quiz: 'Pregunta', extra: 'Práctica extra', control: 'Control de unidad', retry: 'Otra vez' };
 const ASK = {
   mcq: 'Elige la opción correcta.',
   listen: 'Escucha y responde.',

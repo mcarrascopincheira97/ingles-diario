@@ -98,6 +98,11 @@ function applyWaitingUpdate() {
   if (swRegistration?.waiting) swRegistration.waiting.postMessage('SKIP_WAITING');
 }
 
+// Si la descarga de audios quedó a medias, continúa donde iba.
+function completeAudio() {
+  navigator.serviceWorker.ready.then((reg) => reg.active?.postMessage('ADD_AUDIO'));
+}
+
 async function registerSW() {
   if (!('serviceWorker' in navigator)) return;
   try {
@@ -117,9 +122,12 @@ async function registerSW() {
     });
     // iOS no recarga la app al volver a ella: revisamos si hay versión nueva.
     document.addEventListener('visibilitychange', () => {
-      if (document.visibilityState === 'visible') swRegistration.update().catch(() => {});
+      if (document.visibilityState !== 'visible') return;
+      swRegistration.update().catch(() => {});
+      completeAudio();
     });
     if (SAFE_TO_UPDATE.has(current)) applyWaitingUpdate();
+    completeAudio();
   } catch (e) {
     console.warn('Service worker no registrado:', e);
   }

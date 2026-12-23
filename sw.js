@@ -1,15 +1,17 @@
 // Service worker: guarda la app y el contenido en el teléfono para usarla sin conexión.
 //
-// AL PUBLICAR UNA VERSIÓN NUEVA: cambia VERSION (por ejemplo 'd-1' → 'd-2').
+// AL PUBLICAR UNA VERSIÓN NUEVA: cambia VERSION (por ejemplo 'e-1' → 'e-2').
 // Así el teléfono descarga los archivos nuevos. Tu progreso no se toca: vive en
 // IndexedDB, separado de esta caché.
 // Si agregas un archivo (por ejemplo un JSON de contenido), súmalo a ASSETS.
 // El validador (node tools/validate.mjs) avisa si falta alguno.
 
-const VERSION = 'd-1';
+const VERSION = 'e-1';
 const CACHE = `ingles-${VERSION}`;
 // Los audios van aparte: al actualizar solo se descargan los nuevos.
 const AUDIO_CACHE = 'audio-ingles';
+// Tiempo máximo que la instalación espera los audios. El resto sigue al usar la app.
+const AUDIO_WAIT = 45000;
 
 const ASSETS = [
   './',
@@ -60,6 +62,10 @@ const ASSETS = [
   'content/units/b2-u2.json',
   'content/units/b2-u3.json',
   'content/units/b2-u4.json',
+  'content/units/b2-u5.json',
+  'content/units/b2-u6.json',
+  'content/units/b2-u7.json',
+  'content/units/b2-u8.json',
   'audio/index.json',
 ];
 
@@ -69,7 +75,7 @@ self.addEventListener('install', (event) => {
     caches
       .open(CACHE)
       .then((cache) => cache.addAll(ASSETS.map((url) => new Request(url, { cache: 'reload' }))))
-      .then(addMissingAudio),
+      .then(() => Promise.race([addMissingAudio().catch(() => {}), new Promise((r) => setTimeout(r, AUDIO_WAIT))])),
   );
 });
 
@@ -79,12 +85,17 @@ async function audioFiles() {
 }
 
 // Cada nombre incluye una huella del contenido: si el nombre ya está, no cambió.
-// Se guardan de a poco; si se corta la conexión, lo ya descargado queda.
-async function addMissingAudio() {
-  const cache = await caches.open(AUDIO_CACHE);
-  const missing = [];
-  for (const f of await audioFiles()) if (!(await cache.match(f))) missing.push(f);
-  while (missing.length) await Promise.all(missing.splice(0, 6).map((f) => cache.add(f)));
+// Se guardan de a poco; si se corta la conexión, lo ya descargado queda y se
+// retoma la próxima vez que abras la app.
+let adding = null;
+function addMissingAudio() {
+  adding ??= (async () => {
+    const cache = await caches.open(AUDIO_CACHE);
+    const have = new Set((await cache.keys()).map((r) => r.url));
+    const missing = (await audioFiles()).filter((f) => !have.has(new URL(f, self.location).href));
+    while (missing.length) await Promise.all(missing.splice(0, 6).map((f) => cache.add(f)));
+  })().finally(() => (adding = null));
+  return adding;
 }
 
 async function removeOldAudio() {
@@ -103,9 +114,11 @@ self.addEventListener('activate', (event) => {
   );
 });
 
-// La app pide activar la versión nueva cuando estás en una pantalla tranquila.
+// La app pide activar la versión nueva cuando estás en una pantalla tranquila,
+// y completar los audios que falten cada vez que se abre.
 self.addEventListener('message', (event) => {
   if (event.data === 'SKIP_WAITING') self.skipWaiting();
+  if (event.data === 'ADD_AUDIO') event.waitUntil(addMissingAudio().catch(() => {}));
 });
 
 self.addEventListener('fetch', (event) => {

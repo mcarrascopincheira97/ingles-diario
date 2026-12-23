@@ -1,0 +1,1355 @@
+{
+ "id": "b2-u5",
+ "level": "B2",
+ "title": "Describir y explicar",
+ "objectives": [
+  "Describir personas, lugares y equipos con detalle.",
+  "Explicar para qué sirve algo y cómo funciona.",
+  "Contar qué trabajos encargaste a otra persona."
+ ],
+ "grammar": "Cláusulas relativas, so that, pasiva en presente y have something done",
+ "situation": "Presentar a tu gente y explicarle un equipo a alguien que recién llega.",
+ "lessons": [
+  {
+   "id": "b2-u5-l1",
+   "title": "Describir a alguien",
+   "topic": "general",
+   "words": [
+    {
+     "id": "b2-u5-l1-w1",
+     "en": "easygoing",
+     "es": "relajado, de trato fácil",
+     "example": {
+      "en": "My new neighbor is really {easygoing}.",
+      "es": "Mi nueva vecina es muy relajada."
+     }
+    },
+    {
+     "id": "b2-u5-l1-w2",
+     "en": "get along with",
+     "es": "llevarse bien con",
+     "example": {
+      "en": "Do you {get along with} your cousins?",
+      "es": "¿Te llevas bien con tus primos?"
+     }
+    },
+    {
+     "id": "b2-u5-l1-w3",
+     "en": "look up to",
+     "es": "admirar, respetar",
+     "example": {
+      "en": "I've always {looked up to} my grandmother.",
+      "es": "Siempre he admirado a mi abuela."
+     }
+    },
+    {
+     "id": "b2-u5-l1-w4",
+     "en": "take after",
+     "es": "parecerse a, salir a (un familiar)",
+     "example": {
+      "en": "Everyone says I {take after} my father.",
+      "es": "Todos dicen que salí a mi papá."
+     }
+    },
+    {
+     "id": "b2-u5-l1-w5",
+     "en": "stubborn",
+     "es": "terco, porfiado",
+     "example": {
+      "en": "He's too {stubborn} to ask for help.",
+      "es": "Es demasiado terco para pedir ayuda."
+     }
+    }
+   ],
+   "tip": {
+    "title": "Who, which, that y whose",
+    "text": "Usa who para personas, which para cosas y that para ambas. Whose indica de quién es algo. Where sirve para lugares.",
+    "examples": [
+     {
+      "en": "That's the man who fixed my car.",
+      "es": "Ese es el hombre que arregló mi auto."
+     },
+     {
+      "en": "I have a friend whose mother is a pilot.",
+      "es": "Tengo una amiga cuya mamá es piloto."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u5-l1-lis",
+    "audio": [
+     "Who's the woman in this picture?",
+     "That's my aunt Rosa, who raised me. She's the one that taught me how to cook. I really take after her."
+    ],
+    "prompt": "What do we learn about Rosa?",
+    "options": [
+     "She brought up the speaker",
+     "She works in a restaurant",
+     "She lives with the speaker",
+     "She is a school teacher"
+    ],
+    "answer": "She brought up the speaker",
+    "explanation": "«My aunt Rosa, who raised me»: Rosa crió a quien habla."
+   },
+   "speak": [
+    {
+     "id": "b2-u5-l1-s1",
+     "en": "She's someone you can always count on.",
+     "es": "Es una persona con la que siempre puedes contar."
+    },
+    {
+     "id": "b2-u5-l1-s2",
+     "en": "We get along really well.",
+     "es": "Nos llevamos muy bien."
+    },
+    {
+     "id": "b2-u5-l1-s3",
+     "en": "He's the friend I told you about.",
+     "es": "Es el amigo del que te hablé."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u5-l1-q1",
+     "type": "mcq",
+     "focus": "Cláusulas relativas (who, which, whose)",
+     "prompt": "That's the woman ___ lives next door to my parents.",
+     "options": [
+      "who",
+      "which",
+      "whose",
+      "where"
+     ],
+     "answer": "who",
+     "explanation": "Para personas: who (o that)."
+    },
+    {
+     "id": "b2-u5-l1-q2",
+     "type": "cloze",
+     "focus": "Cláusulas relativas (who, which, whose)",
+     "prompt": "I have a cousin ___ wife is from Brazil.",
+     "es": "Tengo un primo cuya esposa es de Brasil.",
+     "accept": [
+      "whose"
+     ],
+     "explanation": "Whose = cuyo, cuya."
+    },
+    {
+     "id": "b2-u5-l1-q3",
+     "type": "order",
+     "focus": "Cláusulas relativas (who, which, whose)",
+     "es": "Este es el restaurante donde tuvimos nuestra primera cita.",
+     "answer": "This is the restaurant where we had our first date.",
+     "accept": [],
+     "explanation": "Where para lugares."
+    },
+    {
+     "id": "b2-u5-l1-q4",
+     "type": "translate",
+     "focus": "Cláusulas relativas (who, which, whose)",
+     "es": "Ese es el hombre que me ayudó.",
+     "hint": "man · help",
+     "accept": [
+      "That is the man who helped me",
+      "That is the man that helped me"
+     ],
+     "explanation": "Who o that para personas. Aquí no se puede omitir."
+    },
+    {
+     "id": "b2-u5-l1-q5",
+     "type": "mcq",
+     "focus": "Expresiones para describir",
+     "prompt": "My brothers don't ___ each other; they argue all the time.",
+     "options": [
+      "get along with",
+      "take after",
+      "run out of",
+      "settle in"
+     ],
+     "answer": "get along with",
+     "explanation": "Get along with = llevarse bien con."
+    }
+   ],
+   "alt": {
+    "id": "b2-u5-l1b",
+    "title": "Presentar al equipo",
+    "topic": "work",
+    "words": [
+     {
+      "id": "b2-u5-l1b-w1",
+      "en": "skilled",
+      "es": "calificado, con experiencia",
+      "example": {
+       "en": "We need more {skilled} operators.",
+       "es": "Necesitamos más operadores con experiencia."
+      }
+     },
+     "b2-u5-l1-w2",
+     {
+      "id": "b2-u5-l1b-w3",
+      "en": "report to",
+      "es": "depender de (una jefatura)",
+      "example": {
+       "en": "I {report to} the site manager.",
+       "es": "Dependo de la jefatura de obra."
+      }
+     },
+     {
+      "id": "b2-u5-l1b-w4",
+      "en": "hands-on",
+      "es": "práctico, que participa en terreno",
+      "example": {
+       "en": "She's a very {hands-on} manager.",
+       "es": "Es una jefa que participa mucho en terreno."
+      }
+     },
+     {
+      "id": "b2-u5-l1b-w5",
+      "en": "reliable",
+      "es": "confiable",
+      "example": {
+       "en": "He's the most {reliable} person on the team.",
+       "es": "Es la persona más confiable del equipo."
+      }
+     }
+    ],
+    "listening": {
+     "id": "b2-u5-l1b-lis",
+     "audio": [
+      "Who should I talk to about the schedule?",
+      "Talk to Marcela. She's the engineer who runs the planning team. If she's not around, ask Tom, whose office is next to hers."
+     ],
+     "prompt": "Who is in charge of planning?",
+     "options": [
+      "Marcela",
+      "Tom",
+      "The speaker",
+      "The site manager"
+     ],
+     "answer": "Marcela",
+     "explanation": "«The engineer who runs the planning team»: Marcela dirige planificación."
+    },
+    "speak": [
+     {
+      "id": "b2-u5-l1b-s1",
+      "en": "He's the one who trained me.",
+      "es": "Es quien me capacitó."
+     },
+     {
+      "id": "b2-u5-l1b-s2",
+      "en": "I work with people who really know their job.",
+      "es": "Trabajo con gente que de verdad sabe lo que hace."
+     },
+     {
+      "id": "b2-u5-l1b-s3",
+      "en": "That's the contractor whose crew finished early.",
+      "es": "Ese es el contratista cuya cuadrilla terminó antes."
+     }
+    ],
+    "quiz": [
+     {
+      "id": "b2-u5-l1b-q1",
+      "type": "mcq",
+      "focus": "Cláusulas relativas (who, which, whose)",
+      "prompt": "The technician ___ repaired the pump is on vacation.",
+      "options": [
+       "who",
+       "which",
+       "whose",
+       "where"
+      ],
+      "answer": "who",
+      "explanation": "Para personas: who (o that)."
+     },
+     {
+      "id": "b2-u5-l1b-q2",
+      "type": "cloze",
+      "focus": "Cláusulas relativas (who, which, whose)",
+      "prompt": "We hired a company ___ trucks are brand new.",
+      "es": "Contratamos una empresa cuyos camiones son nuevos.",
+      "accept": [
+       "whose"
+      ],
+      "explanation": "Whose también sirve para empresas y cosas."
+     },
+     {
+      "id": "b2-u5-l1b-q3",
+      "type": "order",
+      "focus": "Cláusulas relativas (who, which, whose)",
+      "es": "Esta es la zona donde ocurrió el accidente.",
+      "answer": "This is the area where the accident happened.",
+      "accept": [],
+      "explanation": "Where para lugares."
+     },
+     {
+      "id": "b2-u5-l1b-q4",
+      "type": "translate",
+      "focus": "Cláusulas relativas (who, which, whose)",
+      "es": "Ella es la persona que firma los permisos.",
+      "hint": "person · sign · permits",
+      "accept": [
+       "She is the person who signs the permits",
+       "She is the person that signs the permits",
+       "She is the person who signs permits",
+       "She is the one who signs the permits"
+      ],
+      "explanation": "Who o that para personas."
+     },
+     {
+      "id": "b2-u5-l1b-q5",
+      "type": "mcq",
+      "focus": "Expresiones para describir",
+      "prompt": "She's very ___; she has never missed a deadline.",
+      "options": [
+       "reliable",
+       "stubborn",
+       "faulty",
+       "built-in"
+      ],
+      "answer": "reliable",
+      "explanation": "Reliable = confiable."
+     }
+    ]
+   }
+  },
+  {
+   "id": "b2-u5-l2",
+   "title": "Explicar un equipo",
+   "topic": "work",
+   "words": [
+    {
+     "id": "b2-u5-l2-w1",
+     "en": "device",
+     "es": "dispositivo, aparato",
+     "example": {
+      "en": "This {device} measures dust in the air.",
+      "es": "Este aparato mide el polvo en el aire."
+     }
+    },
+    {
+     "id": "b2-u5-l2-w2",
+     "en": "be made of",
+     "es": "estar hecho de",
+     "example": {
+      "en": "The tank {is made of} stainless steel.",
+      "es": "El estanque está hecho de acero inoxidable."
+     }
+    },
+    {
+     "id": "b2-u5-l2-w3",
+     "en": "built-in",
+     "es": "incorporado, integrado",
+     "example": {
+      "en": "The truck has a {built-in} camera.",
+      "es": "El camión tiene una cámara incorporada."
+     }
+    },
+    {
+     "id": "b2-u5-l2-w4",
+     "en": "up to",
+     "es": "hasta (un máximo de)",
+     "example": {
+      "en": "It can carry {up to} two hundred tons.",
+      "es": "Puede cargar hasta doscientas toneladas."
+     }
+    },
+    {
+     "id": "b2-u5-l2-w5",
+     "en": "stand for",
+     "es": "significar (una sigla)",
+     "example": {
+      "en": "What does this acronym {stand for}?",
+      "es": "¿Qué significa esta sigla?"
+     }
+    }
+   ],
+   "tip": {
+    "title": "Agregar un dato extra con which",
+    "text": "Cuando solo agregas información, usa coma y which (cosas) o who (personas). Ahí no se usa that. Which también puede referirse a toda la idea anterior.",
+    "examples": [
+     {
+      "en": "The drill, which is new, works well.",
+      "es": "La perforadora, que es nueva, funciona bien."
+     },
+     {
+      "en": "It rained, which delayed us.",
+      "es": "Llovió, lo que nos atrasó."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u5-l2-lis",
+    "audio": "This is the new drill, which arrived last week. It can drill up to forty meters a day, and it has a built-in sensor that stops the machine if someone gets too close.",
+    "prompt": "What does the sensor do?",
+    "options": [
+     "It stops the machine",
+     "It measures the depth",
+     "It calls the supervisor",
+     "It turns on the lights"
+    ],
+    "answer": "It stops the machine",
+    "explanation": "«A built-in sensor that stops the machine»: el sensor detiene la máquina."
+   },
+   "speak": [
+    {
+     "id": "b2-u5-l2-s1",
+     "en": "It's a device that measures vibration.",
+     "es": "Es un aparato que mide la vibración."
+    },
+    {
+     "id": "b2-u5-l2-s2",
+     "en": "It can carry up to ten people.",
+     "es": "Puede llevar hasta diez personas."
+    },
+    {
+     "id": "b2-u5-l2-s3",
+     "en": "The sensor, which is brand new, is already failing.",
+     "es": "El sensor, que es nuevo, ya está fallando."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u5-l2-q1",
+     "type": "mcq",
+     "focus": "Cláusulas relativas (who, which, whose)",
+     "prompt": "The new crane, ___ cost two million dollars, arrives on Monday.",
+     "options": [
+      "which",
+      "that",
+      "who",
+      "what"
+     ],
+     "answer": "which",
+     "explanation": "Es un dato extra entre comas: which, nunca that."
+    },
+    {
+     "id": "b2-u5-l2-q2",
+     "type": "cloze",
+     "focus": "Cláusulas relativas (who, which, whose)",
+     "prompt": "The pump failed again, ___ means we have to stop.",
+     "es": "La bomba falló de nuevo, lo que significa que tenemos que parar.",
+     "accept": [
+      "which"
+     ],
+     "explanation": "Which se refiere a toda la idea anterior: lo que."
+    },
+    {
+     "id": "b2-u5-l2-q3",
+     "type": "order",
+     "focus": "Expresiones para describir",
+     "es": "Este camión puede cargar hasta cuarenta toneladas.",
+     "answer": "This truck can carry up to forty tons.",
+     "accept": [],
+     "explanation": "Up to + cantidad máxima."
+    },
+    {
+     "id": "b2-u5-l2-q4",
+     "type": "translate",
+     "focus": "Expresiones para describir",
+     "es": "¿De qué está hecho?",
+     "hint": "made of",
+     "accept": [
+      "What is it made of",
+      "What is it made out of"
+     ],
+     "explanation": "En la pregunta, la preposición queda al final: made of."
+    },
+    {
+     "id": "b2-u5-l2-q5",
+     "type": "dictation",
+     "focus": "Cláusulas relativas (who, which, whose)",
+     "audio": "It rained all night, which delayed the work.",
+     "es": "Llovió toda la noche, lo que atrasó el trabajo.",
+     "accept": [
+      "It rained all night, which delayed the work."
+     ],
+     "explanation": "La pausa antes de which marca la coma."
+    }
+   ],
+   "alt": {
+    "id": "b2-u5-l2b",
+    "title": "Describir algo que perdiste",
+    "topic": "general",
+    "words": [
+     {
+      "id": "b2-u5-l2b-w1",
+      "en": "leather",
+      "es": "cuero",
+      "example": {
+       "en": "It's a brown {leather} bag.",
+       "es": "Es un bolso de cuero café."
+      }
+     },
+     "b2-u5-l2-w2",
+     {
+      "id": "b2-u5-l2b-w3",
+      "en": "belong to",
+      "es": "pertenecer a, ser de",
+      "example": {
+       "en": "Who does this jacket {belong to}?",
+       "es": "¿De quién es esta chaqueta?"
+      }
+     },
+     {
+      "id": "b2-u5-l2b-w4",
+      "en": "handle",
+      "es": "manilla, asa",
+      "example": {
+       "en": "The {handle} of my suitcase is broken.",
+       "es": "La manilla de mi maleta está rota."
+      }
+     },
+     {
+      "id": "b2-u5-l2b-w5",
+      "en": "fit",
+      "es": "caber, quedar bien de tamaño",
+      "example": {
+       "en": "The box doesn't {fit} in the car.",
+       "es": "La caja no cabe en el auto."
+      }
+     }
+    ],
+    "tip": {
+     "title": "Agregar un dato extra con which",
+     "text": "Cuando solo agregas información, usa coma y which (cosas) o who (personas). Ahí no se usa that. Which también puede referirse a toda la idea anterior.",
+     "examples": [
+      {
+       "en": "My bag, which is black, has a broken zipper.",
+       "es": "Mi bolso, que es negro, tiene el cierre malo."
+      },
+      {
+       "en": "I lost my keys, which was a disaster.",
+       "es": "Perdí mis llaves, lo que fue un desastre."
+      }
+     ]
+    },
+    "listening": {
+     "id": "b2-u5-l2b-lis",
+     "audio": [
+      "Can you describe the bag?",
+      "It's a small leather backpack, which I bought in Peru. It has my laptop inside, so I'm really worried."
+     ],
+     "prompt": "What is inside the bag?",
+     "options": [
+      "A computer",
+      "A passport",
+      "Some money",
+      "A camera"
+     ],
+     "answer": "A computer",
+     "explanation": "«It has my laptop inside»: tiene su computador adentro."
+    },
+    "speak": [
+     {
+      "id": "b2-u5-l2b-s1",
+      "en": "It's made of leather, and it has two pockets.",
+      "es": "Es de cuero y tiene dos bolsillos."
+     },
+     {
+      "id": "b2-u5-l2b-s2",
+      "en": "I left it on the bus, which was a big mistake.",
+      "es": "Lo dejé en el bus, lo que fue un gran error."
+     },
+     {
+      "id": "b2-u5-l2b-s3",
+      "en": "Does this umbrella belong to you?",
+      "es": "¿Este paraguas es tuyo?"
+     }
+    ],
+    "quiz": [
+     {
+      "id": "b2-u5-l2b-q1",
+      "type": "mcq",
+      "focus": "Cláusulas relativas (who, which, whose)",
+      "prompt": "My grandmother's ring, ___ is very old, has disappeared.",
+      "options": [
+       "which",
+       "that",
+       "who",
+       "what"
+      ],
+      "answer": "which",
+      "explanation": "Es un dato extra entre comas: which, nunca that."
+     },
+     {
+      "id": "b2-u5-l2b-q2",
+      "type": "cloze",
+      "focus": "Cláusulas relativas (who, which, whose)",
+      "prompt": "They lost my suitcase, ___ ruined the trip.",
+      "es": "Perdieron mi maleta, lo que arruinó el viaje.",
+      "accept": [
+       "which"
+      ],
+      "explanation": "Which se refiere a toda la idea anterior: lo que."
+     },
+     {
+      "id": "b2-u5-l2b-q3",
+      "type": "order",
+      "focus": "Expresiones para describir",
+      "es": "Esta mesa no cabe en la cocina.",
+      "answer": "This table does not fit in the kitchen.",
+      "accept": [],
+      "explanation": "Fit = caber."
+     },
+     {
+      "id": "b2-u5-l2b-q4",
+      "type": "translate",
+      "focus": "Expresiones para describir",
+      "es": "¿De quién es este teléfono?",
+      "hint": "belong to",
+      "accept": [
+       "Who does this phone belong to",
+       "Who does this telephone belong to",
+       "Who does this cell phone belong to",
+       "Whose phone is this"
+      ],
+      "explanation": "Who does… belong to? La preposición queda al final."
+     },
+     {
+      "id": "b2-u5-l2b-q5",
+      "type": "dictation",
+      "focus": "Cláusulas relativas (who, which, whose)",
+      "audio": "We found the dog, which made the kids very happy.",
+      "es": "Encontramos al perro, lo que alegró mucho a los niños.",
+      "accept": [
+       "We found the dog, which made the kids very happy."
+      ],
+      "explanation": "La pausa antes de which marca la coma."
+     }
+    ]
+   }
+  },
+  {
+   "id": "b2-u5-l3",
+   "title": "Explicar para qué",
+   "topic": "general",
+   "words": [
+    {
+     "id": "b2-u5-l3-w1",
+     "en": "in order to",
+     "es": "para, con el fin de",
+     "example": {
+      "en": "We left at five {in order to} avoid the traffic.",
+      "es": "Salimos a las cinco para evitar el tráfico."
+     }
+    },
+    {
+     "id": "b2-u5-l3-w2",
+     "en": "so that",
+     "es": "para que",
+     "example": {
+      "en": "Write it down {so that} you don't forget.",
+      "es": "Anótalo para que no se te olvide."
+     }
+    },
+    {
+     "id": "b2-u5-l3-w3",
+     "en": "come in handy",
+     "es": "ser útil, servir",
+     "example": {
+      "en": "A flashlight always {comes in handy}.",
+      "es": "Una linterna siempre sirve."
+     }
+    },
+    {
+     "id": "b2-u5-l3-w4",
+     "en": "make sure",
+     "es": "asegurarse de",
+     "example": {
+      "en": "{Make sure} the door is locked.",
+      "es": "Asegúrate de que la puerta esté con llave."
+     }
+    },
+    {
+     "id": "b2-u5-l3-w5",
+     "en": "plug in",
+     "es": "enchufar",
+     "example": {
+      "en": "Did you {plug in} the charger?",
+      "es": "¿Enchufaste el cargador?"
+     }
+    }
+   ],
+   "tip": {
+    "title": "To, in order to y so that",
+    "text": "Usa to o in order to + verbo cuando es la misma persona. Usa so that + persona + verbo para decir «para que». Para explicar tu propósito no se usa for + verbo.",
+    "examples": [
+     {
+      "en": "I called to say thank you.",
+      "es": "Llamé para dar las gracias."
+     },
+     {
+      "en": "I'll speak slowly so that everyone understands.",
+      "es": "Voy a hablar lento para que todos entiendan."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u5-l3-lis",
+    "audio": [
+     "Why is there a towel under the door?",
+     "I put it there so that the cold air doesn't come in. It's an old trick, but it works."
+    ],
+    "prompt": "What is the towel for?",
+    "options": [
+     "Keeping the cold out",
+     "Cleaning the floor",
+     "Drying the dog",
+     "Keeping the door open"
+    ],
+    "answer": "Keeping the cold out",
+    "explanation": "«So that the cold air doesn't come in»: para que no entre el aire frío."
+   },
+   "speak": [
+    {
+     "id": "b2-u5-l3-s1",
+     "en": "I set two alarms so that I wake up on time.",
+     "es": "Pongo dos alarmas para despertar a la hora."
+    },
+    {
+     "id": "b2-u5-l3-s2",
+     "en": "Bring a jacket. It might come in handy.",
+     "es": "Trae una chaqueta. Puede servir."
+    },
+    {
+     "id": "b2-u5-l3-s3",
+     "en": "What is this button for?",
+     "es": "¿Para qué es este botón?"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u5-l3-q1",
+     "type": "mcq",
+     "focus": "Propósito (in order to, so that)",
+     "prompt": "I'm saving money ___ buy a house.",
+     "options": [
+      "to",
+      "for",
+      "so that",
+      "for to"
+     ],
+     "answer": "to",
+     "explanation": "Propósito con verbo: to + verbo. For no va con verbo."
+    },
+    {
+     "id": "b2-u5-l3-q2",
+     "type": "cloze",
+     "focus": "Propósito (in order to, so that)",
+     "prompt": "Turn down the music so ___ the baby can sleep.",
+     "es": "Baja la música para que el bebé pueda dormir.",
+     "accept": [
+      "that"
+     ],
+     "explanation": "So that + persona + can = para que pueda."
+    },
+    {
+     "id": "b2-u5-l3-q3",
+     "type": "order",
+     "focus": "Propósito (in order to, so that)",
+     "es": "Tomé un taxi para llegar a tiempo.",
+     "answer": "I took a taxi in order to arrive on time.",
+     "accept": [
+      "In order to arrive on time I took a taxi"
+     ],
+     "explanation": "In order to + verbo."
+    },
+    {
+     "id": "b2-u5-l3-q4",
+     "type": "translate",
+     "focus": "Propósito (in order to, so that)",
+     "es": "Te llamé para invitarte a cenar.",
+     "hint": "call · invite · dinner",
+     "accept": [
+      "I called you to invite you to dinner",
+      "I called to invite you to dinner",
+      "I called you in order to invite you to dinner",
+      "I called you to invite you for dinner",
+      "I called to invite you for dinner",
+      "I called to invite you out to dinner",
+      "I called you to invite you out to dinner"
+     ],
+     "explanation": "Propósito: to + verbo."
+    },
+    {
+     "id": "b2-u5-l3-q5",
+     "type": "mcq",
+     "focus": "Expresiones para describir",
+     "prompt": "Take this map; it might ___ if your phone dies.",
+     "options": [
+      "come in handy",
+      "plug in",
+      "take after",
+      "stand for"
+     ],
+     "answer": "come in handy",
+     "explanation": "Come in handy = ser útil."
+    }
+   ]
+  },
+  {
+   "id": "b2-u5-l4",
+   "title": "Explicar un proceso",
+   "topic": "work",
+   "words": [
+    {
+     "id": "b2-u5-l4-w1",
+     "en": "crush",
+     "es": "triturar, chancar",
+     "example": {
+      "en": "The rock is {crushed} into small pieces.",
+      "es": "La roca se tritura en pedazos pequeños."
+     }
+    },
+    {
+     "id": "b2-u5-l4-w2",
+     "en": "step",
+     "es": "etapa, paso",
+     "example": {
+      "en": "The first {step} takes about an hour.",
+      "es": "La primera etapa demora cerca de una hora."
+     }
+    },
+    {
+     "id": "b2-u5-l4-w3",
+     "en": "afterwards",
+     "es": "después, luego",
+     "example": {
+      "en": "The samples are washed and {afterwards} dried.",
+      "es": "Las muestras se lavan y después se secan."
+     }
+    },
+    {
+     "id": "b2-u5-l4-w4",
+     "en": "remove",
+     "es": "retirar, sacar",
+     "example": {
+      "en": "The dust must be {removed} every day.",
+      "es": "El polvo se debe retirar todos los días."
+     }
+    },
+    {
+     "id": "b2-u5-l4-w5",
+     "en": "raw material",
+     "es": "materia prima",
+     "example": {
+      "en": "The {raw material} is stored outside.",
+      "es": "La materia prima se guarda afuera."
+     }
+    }
+   ],
+   "tip": {
+    "title": "Pasiva en presente: cómo funciona",
+    "text": "Usa is/are + participio para explicar un proceso. Is/are being + participio: está ocurriendo ahora. Must o can + be + participio: lo que se debe o se puede hacer.",
+    "examples": [
+     {
+      "en": "The samples are tested every day.",
+      "es": "Las muestras se analizan todos los días."
+     },
+     {
+      "en": "The road is being repaired.",
+      "es": "Están reparando el camino."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u5-l4-lis",
+    "audio": "First, the rock is loaded onto trucks and taken to the crusher. Then it's moved to the plant on a belt. The whole process is controlled from one room.",
+    "prompt": "How does the rock get from the crusher to the plant?",
+    "options": [
+     "On a belt",
+     "By truck",
+     "By train",
+     "Through a pipe"
+    ],
+    "answer": "On a belt",
+    "explanation": "«It's moved to the plant on a belt»: va por una correa. Los camiones solo llegan al chancador."
+   },
+   "speak": [
+    {
+     "id": "b2-u5-l4-s1",
+     "en": "The samples are sent to the lab every morning.",
+     "es": "Las muestras se mandan al laboratorio cada mañana."
+    },
+    {
+     "id": "b2-u5-l4-s2",
+     "en": "The belt is being repaired right now.",
+     "es": "En este momento están reparando la correa."
+    },
+    {
+     "id": "b2-u5-l4-s3",
+     "en": "Helmets must be worn at all times.",
+     "es": "El casco se debe usar en todo momento."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u5-l4-q1",
+     "type": "mcq",
+     "focus": "Pasiva en presente",
+     "prompt": "The samples ___ to the lab twice a day.",
+     "options": [
+      "are taken",
+      "take",
+      "are taking",
+      "is taken"
+     ],
+     "answer": "are taken",
+     "explanation": "Samples es plural y otra persona las lleva: are taken."
+    },
+    {
+     "id": "b2-u5-l4-q2",
+     "type": "cloze",
+     "focus": "Pasiva en presente",
+     "prompt": "Gloves must be ___ (wear) in this area.",
+     "accept": [
+      "worn"
+     ],
+     "explanation": "Must be + participio: worn."
+    },
+    {
+     "id": "b2-u5-l4-q3",
+     "type": "order",
+     "focus": "Pasiva en presente",
+     "es": "Este mes están reemplazando el puente antiguo.",
+     "answer": "The old bridge is being replaced this month.",
+     "accept": [
+      "This month the old bridge is being replaced"
+     ],
+     "explanation": "Is being + participio: ocurre en este período."
+    },
+    {
+     "id": "b2-u5-l4-q4",
+     "type": "translate",
+     "focus": "Pasiva en presente",
+     "es": "El agua se recicla.",
+     "hint": "water · recycle",
+     "accept": [
+      "The water is recycled",
+      "Water is recycled",
+      "The water gets recycled"
+     ],
+     "explanation": "El «se» impersonal suele ser pasiva en inglés: is + participio."
+    },
+    {
+     "id": "b2-u5-l4-q5",
+     "type": "cloze",
+     "focus": "Pasiva en presente",
+     "prompt": "The main road is ___ repaired, so please use the other gate.",
+     "es": "Están reparando el camino principal, así que use el otro acceso.",
+     "accept": [
+      "being"
+     ],
+     "explanation": "Está en curso: is being + participio."
+    }
+   ]
+  },
+  {
+   "id": "b2-u5-l5",
+   "title": "Mandar a hacer algo",
+   "topic": "general",
+   "words": [
+    {
+     "id": "b2-u5-l5-w1",
+     "en": "get a haircut",
+     "es": "cortarse el pelo (en una peluquería)",
+     "example": {
+      "en": "I need to {get a haircut} before the wedding.",
+      "es": "Necesito cortarme el pelo antes del matrimonio."
+     }
+    },
+    {
+     "id": "b2-u5-l5-w2",
+     "en": "do it yourself",
+     "es": "hacerlo por cuenta propia",
+     "example": {
+      "en": "It's cheaper to {do it yourself}.",
+      "es": "Es más barato hacerlo por tu cuenta."
+     }
+    },
+    {
+     "id": "b2-u5-l5-w3",
+     "en": "estimate",
+     "es": "presupuesto aproximado",
+     "example": {
+      "en": "The mechanic gave me an {estimate}.",
+      "es": "El mecánico me dio un presupuesto aproximado."
+     }
+    },
+    {
+     "id": "b2-u5-l5-w4",
+     "en": "rip off",
+     "es": "cobrar de más, estafar",
+     "example": {
+      "en": "I think the garage {ripped me off}.",
+      "es": "Creo que en el taller me cobraron de más."
+     }
+    },
+    {
+     "id": "b2-u5-l5-w5",
+     "en": "pick up",
+     "es": "pasar a buscar, recoger",
+     "example": {
+      "en": "I'll {pick up} the car at six.",
+      "es": "Voy a pasar a buscar el auto a las seis."
+     }
+    }
+   ],
+   "tip": {
+    "title": "Have o get something done",
+    "text": "Cuando otra persona hace el trabajo por ti, usa have (o get) + la cosa + participio. Si dices I repaired my car, lo reparaste tú.",
+    "examples": [
+     {
+      "en": "I had my car repaired.",
+      "es": "Mandé a reparar mi auto."
+     },
+     {
+      "en": "I'm getting my eyes checked tomorrow.",
+      "es": "Mañana me van a revisar la vista."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u5-l5-lis",
+    "audio": [
+     "Did you paint the house yourself?",
+     "No way. We had it painted last month. It wasn't cheap, but they finished in three days."
+    ],
+    "prompt": "Who painted the house?",
+    "options": [
+     "Some workers they hired",
+     "The speaker",
+     "Their neighbors",
+     "Nobody yet"
+    ],
+    "answer": "Some workers they hired",
+    "explanation": "«We had it painted»: contrataron a alguien para pintarla."
+   },
+   "speak": [
+    {
+     "id": "b2-u5-l5-s1",
+     "en": "I need to get my phone fixed.",
+     "es": "Tengo que mandar a arreglar el teléfono."
+    },
+    {
+     "id": "b2-u5-l5-s2",
+     "en": "Where did you have your hair cut?",
+     "es": "¿Dónde te cortaste el pelo?"
+    },
+    {
+     "id": "b2-u5-l5-s3",
+     "en": "We're having the kitchen painted next week.",
+     "es": "La próxima semana nos pintan la cocina."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u5-l5-q1",
+     "type": "mcq",
+     "focus": "have / get something done",
+     "prompt": "My watch stopped, so I'm going to ___.",
+     "options": [
+      "have it repaired",
+      "have repaired it",
+      "have it repair",
+      "have it repairing"
+     ],
+     "answer": "have it repaired",
+     "explanation": "Have + la cosa + participio: have it repaired."
+    },
+    {
+     "id": "b2-u5-l5-q2",
+     "type": "cloze",
+     "focus": "have / get something done",
+     "prompt": "We had the windows ___ (clean) last Friday.",
+     "accept": [
+      "cleaned"
+     ],
+     "explanation": "Had + la cosa + participio: cleaned."
+    },
+    {
+     "id": "b2-u5-l5-q3",
+     "type": "order",
+     "focus": "have / get something done",
+     "es": "Tengo que renovar mi pasaporte antes del viaje.",
+     "answer": "I have to get my passport renewed before the trip.",
+     "accept": [
+      "Before the trip I have to get my passport renewed"
+     ],
+     "explanation": "Get + la cosa + participio: otra persona hace el trámite."
+    },
+    {
+     "id": "b2-u5-l5-q4",
+     "type": "translate",
+     "focus": "have / get something done",
+     "es": "Mandé a arreglar mi bicicleta.",
+     "hint": "bike · fix",
+     "accept": [
+      "I had my bike fixed",
+      "I got my bike fixed",
+      "I had my bike repaired",
+      "I got my bike repaired",
+      "I had my bicycle fixed",
+      "I got my bicycle fixed",
+      "I had my bicycle repaired",
+      "I got my bicycle repaired"
+     ],
+     "explanation": "Had (o got) + la cosa + participio."
+    },
+    {
+     "id": "b2-u5-l5-q5",
+     "type": "mcq",
+     "focus": "Expresiones para describir",
+     "prompt": "Ask for an ___ before they start the job.",
+     "options": [
+      "estimate",
+      "errand",
+      "accident",
+      "effort"
+     ],
+     "answer": "estimate",
+     "explanation": "Estimate = presupuesto aproximado."
+    }
+   ],
+   "alt": {
+    "id": "b2-u5-l5b",
+    "title": "Contratar un servicio",
+    "topic": "work",
+    "words": [
+     {
+      "id": "b2-u5-l5b-w1",
+      "en": "outsource",
+      "es": "externalizar",
+      "example": {
+       "en": "We {outsource} the cleaning of the offices.",
+       "es": "Externalizamos el aseo de las oficinas."
+      }
+     },
+     "b2-u5-l5-w3",
+     {
+      "id": "b2-u5-l5b-w3",
+      "en": "maintenance",
+      "es": "mantención",
+      "example": {
+       "en": "The truck is in {maintenance} until Thursday.",
+       "es": "El camión está en mantención hasta el jueves."
+      }
+     },
+     {
+      "id": "b2-u5-l5b-w4",
+      "en": "inspect",
+      "es": "inspeccionar",
+      "example": {
+       "en": "They {inspect} the cranes twice a year.",
+       "es": "Inspeccionan las grúas dos veces al año."
+      }
+     },
+     {
+      "id": "b2-u5-l5b-w5",
+      "en": "on short notice",
+      "es": "con poca anticipación",
+      "example": {
+       "en": "It's hard to find a crane {on short notice}.",
+       "es": "Es difícil conseguir una grúa con poca anticipación."
+      }
+     }
+    ],
+    "listening": {
+     "id": "b2-u5-l5b-lis",
+     "audio": [
+      "Is the loader ready?",
+      "Not yet. We're having the tires replaced today. We should get it back tomorrow morning."
+     ],
+     "prompt": "Why is the loader not available?",
+     "options": [
+      "It is getting new tires",
+      "It is being washed",
+      "The driver is sick",
+      "It was sold"
+     ],
+     "answer": "It is getting new tires",
+     "explanation": "«We're having the tires replaced»: le están cambiando los neumáticos."
+    },
+    "speak": [
+     {
+      "id": "b2-u5-l5b-s1",
+      "en": "We have the brakes checked every month.",
+      "es": "Mandamos a revisar los frenos todos los meses."
+     },
+     {
+      "id": "b2-u5-l5b-s2",
+      "en": "We need to get this translated by tomorrow.",
+      "es": "Necesitamos que traduzcan esto a más tardar mañana."
+     },
+     {
+      "id": "b2-u5-l5b-s3",
+      "en": "They're having a new fence installed.",
+      "es": "Están haciendo instalar un cerco nuevo."
+     }
+    ],
+    "quiz": [
+     {
+      "id": "b2-u5-l5b-q1",
+      "type": "mcq",
+      "focus": "have / get something done",
+      "prompt": "We don't repair the engines ourselves; we ___ by a specialist.",
+      "options": [
+       "have them repaired",
+       "have repaired them",
+       "repair them",
+       "have them repair"
+      ],
+      "answer": "have them repaired",
+      "explanation": "Lo hace otra persona: have + la cosa + participio."
+     },
+     {
+      "id": "b2-u5-l5b-q2",
+      "type": "cloze",
+      "focus": "have / get something done",
+      "prompt": "We had the tank ___ (inspect) before using it.",
+      "accept": [
+       "inspected"
+      ],
+      "explanation": "Had + la cosa + participio: inspected."
+     },
+     {
+      "id": "b2-u5-l5b-q3",
+      "type": "order",
+      "focus": "have / get something done",
+      "es": "Vamos a hacer reparar el techo antes del invierno.",
+      "answer": "We are getting the roof repaired before winter.",
+      "accept": [
+       "Before winter we are getting the roof repaired"
+      ],
+      "explanation": "Get + la cosa + participio."
+     },
+     {
+      "id": "b2-u5-l5b-q4",
+      "type": "translate",
+      "focus": "have / get something done",
+      "es": "Ayer mandamos a revisar los frenos.",
+      "hint": "brakes · check",
+      "accept": [
+       "We had the brakes checked yesterday",
+       "We got the brakes checked yesterday",
+       "Yesterday we had the brakes checked",
+       "Yesterday we got the brakes checked"
+      ],
+      "explanation": "Had (o got) + la cosa + participio."
+     },
+     {
+      "id": "b2-u5-l5b-q5",
+      "type": "cloze",
+      "focus": "have / get something done",
+      "prompt": "Where do you get your uniforms ___ (make)?",
+      "accept": [
+       "made"
+      ],
+      "explanation": "Get + la cosa + participio: made."
+     }
+    ]
+   }
+  }
+ ],
+ "control": [
+  {
+   "id": "b2-u5-c1",
+   "type": "mcq",
+   "focus": "Cláusulas relativas (who, which, whose)",
+   "prompt": "The hotel ___ we stayed in was right on the beach.",
+   "options": [
+    "that",
+    "who",
+    "where",
+    "whose"
+   ],
+   "answer": "that",
+   "explanation": "Como la frase ya tiene in, va that o which. Where no lleva in."
+  },
+  {
+   "id": "b2-u5-c2",
+   "type": "cloze",
+   "focus": "Cláusulas relativas (who, which, whose)",
+   "prompt": "I met a man ___ daughter works with you.",
+   "es": "Conocí a un hombre cuya hija trabaja contigo.",
+   "accept": [
+    "whose"
+   ],
+   "explanation": "Whose = cuyo, cuya."
+  },
+  {
+   "id": "b2-u5-c3",
+   "type": "mcq",
+   "focus": "Cláusulas relativas (who, which, whose)",
+   "prompt": "My sister passed the exam, ___ surprised everyone.",
+   "options": [
+    "which",
+    "that",
+    "what",
+    "who"
+   ],
+   "answer": "which",
+   "explanation": "Se refiere a toda la idea anterior: coma + which."
+  },
+  {
+   "id": "b2-u5-c4",
+   "type": "cloze",
+   "focus": "Propósito (in order to, so that)",
+   "prompt": "I'll draw you a map so ___ you don't get lost.",
+   "es": "Te voy a dibujar un mapa para que no te pierdas.",
+   "accept": [
+    "that"
+   ],
+   "explanation": "So that = para que."
+  },
+  {
+   "id": "b2-u5-c5",
+   "type": "mcq",
+   "focus": "Pasiva en presente",
+   "prompt": "Breakfast ___ from seven to ten.",
+   "options": [
+    "is served",
+    "serves",
+    "is serving",
+    "are served"
+   ],
+   "answer": "is served",
+   "explanation": "El desayuno no sirve: lo sirven. Is + participio."
+  },
+  {
+   "id": "b2-u5-c6",
+   "type": "cloze",
+   "focus": "Pasiva en presente",
+   "prompt": "The elevator is being ___ (fix), so we have to take the stairs.",
+   "accept": [
+    "fixed"
+   ],
+   "explanation": "Is being + participio: fixed."
+  },
+  {
+   "id": "b2-u5-c7",
+   "type": "translate",
+   "focus": "have / get something done",
+   "es": "Mandé a lavar el auto.",
+   "hint": "car · wash",
+   "accept": [
+    "I had the car washed",
+    "I got the car washed",
+    "I had my car washed",
+    "I got my car washed"
+   ],
+   "explanation": "Had (o got) + la cosa + participio."
+  },
+  {
+   "id": "b2-u5-c8",
+   "type": "order",
+   "focus": "have / get something done",
+   "es": "Nos pintaron la casa el verano pasado.",
+   "answer": "We had our house painted last summer.",
+   "accept": [
+    "Last summer we had our house painted"
+   ],
+   "explanation": "Had + la cosa + participio: lo hizo otra persona."
+  }
+ ]
+}

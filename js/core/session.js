@@ -16,6 +16,7 @@ export const SESSION = {
   newPerDay: 8,
   returnGap: 4, // días sin practicar para ofrecer una sesión corta de regreso
   returnReviews: 8,
+  extraPractice: 8,
   maxQuiz: 5,
   passRatio: 0.8,
 };
@@ -77,6 +78,14 @@ export function planSession({ index, states, cards, sessions, today, duration, w
     return [...due, ...extra].map(reviewStep);
   };
 
+  // Ya hiciste todo lo de hoy y quieres seguir: practicas lo más débil sin mover sus repasos.
+  const extraPractice = () =>
+    cards
+      .filter((c) => index.words.has(c.id))
+      .sort((a, b) => a.S - b.S)
+      .slice(0, SESSION.extraPractice)
+      .map((c) => ({ k: 'ex', src: 'extra', ex: reviewStep(c).ex }));
+
   const plan = { kind, unitId: unit?.id ?? null, day: today, duration, parts: 0, alts: [], steps: [] };
 
   if (kind === 'control') {
@@ -107,6 +116,7 @@ export function planSession({ index, states, cards, sessions, today, duration, w
 
   if (kind === 'return' || kind === 'review') {
     plan.steps = reviews(kind === 'return' ? SESSION.returnReviews : SESSION.reviews[duration], SESSION.returnReviews);
+    if (!plan.steps.length && kind === 'review') plan.steps = extraPractice();
     if (plan.steps.length || kind === 'review') return plan;
   }
 
@@ -152,6 +162,7 @@ export function planSession({ index, states, cards, sessions, today, duration, w
     quiz.splice(i < 0 ? 0 : i, 1);
   }
   plan.steps.push(...shuffle(rng, practice), ...listening, ...speak, ...quiz);
+  if (!plan.steps.length) plan.steps = extraPractice();
   return plan;
 }
 

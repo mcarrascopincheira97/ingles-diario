@@ -1,0 +1,1299 @@
+{
+ "id": "b2-u6",
+ "level": "B2",
+ "title": "Suponer, desear y decidir",
+ "objectives": [
+  "Decir qué crees que pasa o que pasó.",
+  "Hablar de deseos y de situaciones imaginarias.",
+  "Dar advertencias y explicar reglas."
+ ],
+ "grammar": "Modales de deducción, segundo condicional, wish, would rather y be supposed to",
+ "situation": "Adivinar por qué alguien no llega e investigar qué pasó en terreno.",
+ "lessons": [
+  {
+   "id": "b2-u6-l1",
+   "title": "¿Dónde estará?",
+   "topic": "general",
+   "words": [
+    {
+     "id": "b2-u6-l1-w1",
+     "en": "guess",
+     "es": "suponer, adivinar",
+     "example": {
+      "en": "I {guess} nobody is home.",
+      "es": "Supongo que no hay nadie en la casa."
+     }
+    },
+    {
+     "id": "b2-u6-l1-w2",
+     "en": "be stuck",
+     "es": "estar atrapado, sin poder avanzar",
+     "example": {
+      "en": "We've {been stuck} here for an hour.",
+      "es": "Llevamos una hora sin poder avanzar."
+     }
+    },
+    {
+     "id": "b2-u6-l1-w3",
+     "en": "show up",
+     "es": "aparecer, llegar",
+     "example": {
+      "en": "He never {shows up} on time.",
+      "es": "Nunca llega a la hora."
+     }
+    },
+    {
+     "id": "b2-u6-l1-w4",
+     "en": "worried sick",
+     "es": "muy preocupado, con mucha angustia",
+     "example": {
+      "en": "Call your mother; she's {worried sick}.",
+      "es": "Llama a tu mamá, está muy preocupada."
+     }
+    },
+    {
+     "id": "b2-u6-l1-w5",
+     "en": "no wonder",
+     "es": "con razón",
+     "example": {
+      "en": "{No wonder} you're tired; you slept four hours.",
+      "es": "Con razón tienes sueño, dormiste cuatro horas."
+     }
+    }
+   ],
+   "tip": {
+    "title": "Must, might y can't",
+    "text": "Must be: lo más seguro es que sí. Might o could be: es posible. Can't be: seguro que no. Para negar con certeza se usa can't, no mustn't.",
+    "examples": [
+     {
+      "en": "She must be at home; the lights are on.",
+      "es": "Debe de estar en la casa; las luces están prendidas."
+     },
+     {
+      "en": "That can't be true.",
+      "es": "Eso no puede ser verdad."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u6-l1-lis",
+    "audio": [
+     "Paula isn't answering her phone.",
+     "She might be driving. She can't be at work, because the office is closed today."
+    ],
+    "prompt": "Why can't Paula be at work?",
+    "options": [
+     "The office is closed",
+     "She is driving",
+     "She lost her phone",
+     "She is sick"
+    ],
+    "answer": "The office is closed",
+    "explanation": "«She can't be at work, because the office is closed»: la oficina está cerrada."
+   },
+   "speak": [
+    {
+     "id": "b2-u6-l1-s1",
+     "en": "You must be hungry after that trip.",
+     "es": "Debes tener hambre después de ese viaje."
+    },
+    {
+     "id": "b2-u6-l1-s2",
+     "en": "He might be in a meeting.",
+     "es": "Puede que esté en una reunión."
+    },
+    {
+     "id": "b2-u6-l1-s3",
+     "en": "There must be some mistake.",
+     "es": "Debe haber algún error."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u6-l1-q1",
+     "type": "mcq",
+     "focus": "Deducción (must, might, can't)",
+     "prompt": "You've been working for twelve hours. You ___ be exhausted.",
+     "options": [
+      "must",
+      "can't",
+      "mustn't",
+      "shouldn't"
+     ],
+     "answer": "must",
+     "explanation": "Es lo más seguro: must be."
+    },
+    {
+     "id": "b2-u6-l1-q2",
+     "type": "cloze",
+     "focus": "Deducción (must, might, can't)",
+     "prompt": "That ___ be Carlos. He's in Spain this week.",
+     "es": "Ese no puede ser Carlos. Esta semana está en España.",
+     "accept": [
+      "can't",
+      "cannot",
+      "couldn't"
+     ],
+     "explanation": "Imposible: can't be."
+    },
+    {
+     "id": "b2-u6-l1-q3",
+     "type": "order",
+     "focus": "Deducción (must, might, can't)",
+     "es": "Puede que nos estén esperando afuera.",
+     "answer": "They might be waiting for us outside.",
+     "accept": [],
+     "explanation": "Might be + -ing: quizás está pasando ahora."
+    },
+    {
+     "id": "b2-u6-l1-q4",
+     "type": "translate",
+     "focus": "Deducción (must, might, can't)",
+     "es": "Ella debe de estar en el baño.",
+     "hint": "must · bathroom",
+     "accept": [
+      "She must be in the bathroom",
+      "She must be in the restroom"
+     ],
+     "explanation": "Must be = debe de estar."
+    },
+    {
+     "id": "b2-u6-l1-q5",
+     "type": "mcq",
+     "focus": "Expresiones para suponer y decidir",
+     "prompt": "He left his umbrella at home? ___ he got wet!",
+     "options": [
+      "No wonder",
+      "In advance",
+      "By mistake",
+      "On purpose"
+     ],
+     "answer": "No wonder",
+     "explanation": "No wonder = con razón."
+    }
+   ]
+  },
+  {
+   "id": "b2-u6-l2",
+   "title": "¿Qué habrá pasado?",
+   "topic": "work",
+   "words": [
+    {
+     "id": "b2-u6-l2-w1",
+     "en": "evidence",
+     "es": "evidencia, pruebas",
+     "example": {
+      "en": "There's no {evidence} of a leak.",
+      "es": "No hay evidencia de una filtración."
+     }
+    },
+    {
+     "id": "b2-u6-l2-w2",
+     "en": "rule out",
+     "es": "descartar",
+     "example": {
+      "en": "We can't {rule out} human error.",
+      "es": "No podemos descartar un error humano."
+     }
+    },
+    {
+     "id": "b2-u6-l2-w3",
+     "en": "rust",
+     "es": "óxido",
+     "example": {
+      "en": "We found {rust} on the cable.",
+      "es": "Encontramos óxido en el cable."
+     }
+    },
+    {
+     "id": "b2-u6-l2-w4",
+     "en": "tight",
+     "es": "apretado",
+     "example": {
+      "en": "The bolts weren't {tight} enough.",
+      "es": "Los pernos no estaban bien apretados."
+     }
+    },
+    {
+     "id": "b2-u6-l2-w5",
+     "en": "clue",
+     "es": "pista, indicio",
+     "example": {
+      "en": "The noise was the first {clue}.",
+      "es": "El ruido fue la primera pista."
+     }
+    }
+   ],
+   "tip": {
+    "title": "Must have, might have y can't have",
+    "text": "Para suponer algo del pasado: must, might o can't + have + participio. Must have: casi seguro que pasó. Might have: quizás. Can't have: imposible.",
+    "examples": [
+     {
+      "en": "Someone must have left the gate open.",
+      "es": "Alguien debe haber dejado el portón abierto."
+     },
+     {
+      "en": "They might have taken the other road.",
+      "es": "Quizás tomaron el otro camino."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u6-l2-lis",
+    "audio": [
+     "Why did the pump stop?",
+     "Someone must have closed the valve by accident. It can't have been the power, because the lights stayed on."
+    ],
+    "prompt": "What does the second speaker think happened?",
+    "options": [
+     "Someone closed the valve",
+     "The power went out",
+     "The pump was too old",
+     "The lights failed"
+    ],
+    "answer": "Someone closed the valve",
+    "explanation": "«Someone must have closed the valve»: cree que alguien cerró la válvula."
+   },
+   "speak": [
+    {
+     "id": "b2-u6-l2-s1",
+     "en": "It must have happened during the night shift.",
+     "es": "Debe haber pasado en el turno de noche."
+    },
+    {
+     "id": "b2-u6-l2-s2",
+     "en": "The cable might have been damaged before.",
+     "es": "Puede que el cable estuviera dañado de antes."
+    },
+    {
+     "id": "b2-u6-l2-s3",
+     "en": "We can't rule anything out yet.",
+     "es": "Todavía no podemos descartar nada."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u6-l2-q1",
+     "type": "mcq",
+     "focus": "Deducción en pasado (must have)",
+     "prompt": "The floor is wet. The tank ___ during the night.",
+     "options": [
+      "must have leaked",
+      "must leak",
+      "must leaked",
+      "can't have leaked"
+     ],
+     "answer": "must have leaked",
+     "explanation": "Hay una prueba de algo que ya pasó: must have + participio."
+    },
+    {
+     "id": "b2-u6-l2-q2",
+     "type": "cloze",
+     "focus": "Deducción en pasado (must have)",
+     "prompt": "The driver might have ___ (fall) asleep.",
+     "accept": [
+      "fallen"
+     ],
+     "explanation": "Might have + participio: fallen."
+    },
+    {
+     "id": "b2-u6-l2-q3",
+     "type": "order",
+     "focus": "Deducción en pasado (must have)",
+     "es": "A alguien se le debe haber olvidado cerrar el portón.",
+     "answer": "Someone must have forgotten to close the gate.",
+     "accept": [],
+     "explanation": "Must have + participio: forgotten."
+    },
+    {
+     "id": "b2-u6-l2-q4",
+     "type": "translate",
+     "focus": "Deducción en pasado (must have)",
+     "es": "Ellos deben haber tomado otro camino.",
+     "hint": "must · take · road",
+     "accept": [
+      "They must have taken another road",
+      "They must have taken a different road"
+     ],
+     "explanation": "Must have + participio: taken."
+    },
+    {
+     "id": "b2-u6-l2-q5",
+     "type": "mcq",
+     "focus": "Expresiones para suponer y decidir",
+     "prompt": "The gas test was negative, so we can ___ a leak.",
+     "options": [
+      "rule out",
+      "show up",
+      "settle in",
+      "take on"
+     ],
+     "answer": "rule out",
+     "explanation": "Rule out = descartar."
+    }
+   ],
+   "alt": {
+    "id": "b2-u6-l2b",
+    "title": "El misterio de las llaves",
+    "topic": "general",
+    "words": [
+     {
+      "id": "b2-u6-l2b-w1",
+      "en": "vanish",
+      "es": "desaparecer",
+      "example": {
+       "en": "My keys have {vanished}.",
+       "es": "Mis llaves desaparecieron."
+      }
+     },
+     {
+      "id": "b2-u6-l2b-w2",
+      "en": "leave behind",
+      "es": "dejar olvidado",
+      "example": {
+       "en": "Don't {leave behind} your coat.",
+       "es": "No dejes olvidado tu abrigo."
+      }
+     },
+     {
+      "id": "b2-u6-l2b-w3",
+      "en": "drop",
+      "es": "dejar caer",
+      "example": {
+       "en": "I {dropped} my phone in the pool.",
+       "es": "Se me cayó el teléfono a la piscina."
+      }
+     },
+     "b2-u6-l2-w5",
+     "b2-u6-l2-w2"
+    ],
+    "listening": {
+     "id": "b2-u6-l2b-lis",
+     "audio": [
+      "I can't find my wallet anywhere.",
+      "You must have left it at the restaurant. You paid for dinner, so you had it there. It can't be in the taxi, because I paid for that."
+     ],
+     "prompt": "Where does the second speaker think the wallet is?",
+     "options": [
+      "At the restaurant",
+      "In the taxi",
+      "At home",
+      "In the street"
+     ],
+     "answer": "At the restaurant",
+     "explanation": "«You must have left it at the restaurant»: cree que quedó en el restaurante."
+    },
+    "speak": [
+     {
+      "id": "b2-u6-l2b-s1",
+      "en": "I must have dropped it on the stairs.",
+      "es": "Se me debe haber caído en la escalera."
+     },
+     {
+      "id": "b2-u6-l2b-s2",
+      "en": "Someone might have picked it up.",
+      "es": "Quizás alguien lo recogió."
+     },
+     {
+      "id": "b2-u6-l2b-s3",
+      "en": "You can't have lost it again!",
+      "es": "¡No puede ser que lo hayas perdido de nuevo!"
+     }
+    ],
+    "quiz": [
+     {
+      "id": "b2-u6-l2b-q1",
+      "type": "mcq",
+      "focus": "Deducción en pasado (must have)",
+      "prompt": "Nobody answered the door. They ___ out.",
+      "options": [
+       "must have gone",
+       "must go",
+       "can't have gone",
+       "must gone"
+      ],
+      "answer": "must have gone",
+      "explanation": "Suposición sobre algo que ya pasó: must have + participio."
+     },
+     {
+      "id": "b2-u6-l2b-q2",
+      "type": "cloze",
+      "focus": "Deducción en pasado (must have)",
+      "prompt": "I can't find my glasses. I might have ___ (leave) them at work.",
+      "accept": [
+       "left"
+      ],
+      "explanation": "Might have + participio: left."
+     },
+     {
+      "id": "b2-u6-l2b-q3",
+      "type": "order",
+      "focus": "Deducción en pasado (must have)",
+      "es": "Debe haber tomado el bus equivocado.",
+      "answer": "She must have taken the wrong bus.",
+      "accept": [],
+      "explanation": "Must have + participio: taken."
+     },
+     {
+      "id": "b2-u6-l2b-q4",
+      "type": "translate",
+      "focus": "Deducción en pasado (must have)",
+      "es": "Debo haberlo olvidado.",
+      "hint": "must · forget",
+      "accept": [
+       "I must have forgotten it",
+       "I must have forgotten"
+      ],
+      "explanation": "Must have + participio: forgotten."
+     },
+     {
+      "id": "b2-u6-l2b-q5",
+      "type": "mcq",
+      "focus": "Expresiones para suponer y decidir",
+      "prompt": "Look again; my ring can't have just ___.",
+      "options": [
+       "vanished",
+       "ruled out",
+       "made up",
+       "guessed"
+      ],
+      "answer": "vanished",
+      "explanation": "Vanish = desaparecer."
+     }
+    ]
+   }
+  },
+  {
+   "id": "b2-u6-l3",
+   "title": "Si pudieras elegir",
+   "topic": "general",
+   "words": [
+    {
+     "id": "b2-u6-l3-w1",
+     "en": "daydream",
+     "es": "soñar despierto, fantasear",
+     "example": {
+      "en": "I often {daydream} on the bus.",
+      "es": "A menudo me pongo a fantasear en el bus."
+     }
+    },
+    {
+     "id": "b2-u6-l3-w2",
+     "en": "quit",
+     "es": "renunciar, dejar",
+     "example": {
+      "en": "She {quit} her job to travel.",
+      "es": "Renunció a su trabajo para viajar."
+     }
+    },
+    {
+     "id": "b2-u6-l3-w3",
+     "en": "settle down",
+     "es": "establecerse, echar raíces",
+     "example": {
+      "en": "They want to {settle down} near the sea.",
+      "es": "Quieren establecerse cerca del mar."
+     }
+    },
+    {
+     "id": "b2-u6-l3-w4",
+     "en": "if I were you",
+     "es": "yo en tu lugar",
+     "example": {
+      "en": "{If I were you}, I would accept.",
+      "es": "Yo en tu lugar aceptaría."
+     }
+    },
+    {
+     "id": "b2-u6-l3-w5",
+     "en": "dare",
+     "es": "atreverse a",
+     "example": {
+      "en": "I wouldn't {dare} jump from there.",
+      "es": "No me atrevería a saltar desde ahí."
+     }
+    }
+   ],
+   "tip": {
+    "title": "Imaginar con would y wish",
+    "text": "If + pasado, would + verbo: algo imaginario hoy. I wish + pasado: quisieras que algo fuera distinto. Con to be se prefiere were: if I were.",
+    "examples": [
+     {
+      "en": "If I had more time, I would learn Italian.",
+      "es": "Si tuviera más tiempo, aprendería italiano."
+     },
+     {
+      "en": "I wish I lived closer.",
+      "es": "Ojalá viviera más cerca."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u6-l3-lis",
+    "audio": [
+     "What would you do if you won the lottery?",
+     "I'd quit my job, of course. But I wouldn't move. I love my neighborhood."
+    ],
+    "prompt": "What would the second speaker not change?",
+    "options": [
+     "The neighborhood",
+     "The job",
+     "The car",
+     "The phone"
+    ],
+    "answer": "The neighborhood",
+    "explanation": "«I wouldn't move. I love my neighborhood»: seguiría en el mismo barrio."
+   },
+   "speak": [
+    {
+     "id": "b2-u6-l3-s1",
+     "en": "If I were you, I'd talk to her.",
+     "es": "Yo en tu lugar hablaría con ella."
+    },
+    {
+     "id": "b2-u6-l3-s2",
+     "en": "I wish I had more free time.",
+     "es": "Ojalá tuviera más tiempo libre."
+    },
+    {
+     "id": "b2-u6-l3-s3",
+     "en": "What would you do in my place?",
+     "es": "¿Qué harías en mi lugar?"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u6-l3-q1",
+     "type": "mcq",
+     "focus": "Segundo condicional y wish",
+     "prompt": "If I ___ more money, I'd buy a bigger place.",
+     "options": [
+      "had",
+      "have",
+      "would have",
+      "will have"
+     ],
+     "answer": "had",
+     "explanation": "Situación imaginaria: if + pasado. Would va en la otra parte."
+    },
+    {
+     "id": "b2-u6-l3-q2",
+     "type": "cloze",
+     "focus": "Segundo condicional y wish",
+     "prompt": "I wish I ___ (know) how to swim.",
+     "accept": [
+      "knew"
+     ],
+     "explanation": "I wish + pasado: knew."
+    },
+    {
+     "id": "b2-u6-l3-q3",
+     "type": "order",
+     "focus": "Segundo condicional y wish",
+     "es": "Viajaría más si los vuelos fueran más baratos.",
+     "answer": "I would travel more if flights were cheaper.",
+     "accept": [
+      "If flights were cheaper I would travel more"
+     ],
+     "explanation": "Would + verbo, y pasado después de if."
+    },
+    {
+     "id": "b2-u6-l3-q4",
+     "type": "translate",
+     "focus": "Segundo condicional y wish",
+     "es": "Si yo fuera tú, esperaría.",
+     "hint": "were · wait",
+     "accept": [
+      "If I were you I would wait",
+      "I would wait if I were you",
+      "If I was you I would wait"
+     ],
+     "explanation": "If I were you, I would + verbo."
+    },
+    {
+     "id": "b2-u6-l3-q5",
+     "type": "cloze",
+     "focus": "Segundo condicional y wish",
+     "prompt": "What would you do if you ___ (lose) your passport?",
+     "accept": [
+      "lost"
+     ],
+     "explanation": "If + pasado: lost."
+    }
+   ]
+  },
+  {
+   "id": "b2-u6-l4",
+   "title": "Preferencias y consejos",
+   "topic": "general",
+   "words": [
+    {
+     "id": "b2-u6-l4-w1",
+     "en": "would rather",
+     "es": "preferir",
+     "example": {
+      "en": "I {would rather} stay home tonight.",
+      "es": "Prefiero quedarme en casa esta noche."
+     }
+    },
+    {
+     "id": "b2-u6-l4-w2",
+     "en": "had better",
+     "es": "más vale que",
+     "example": {
+      "en": "You {had better} hurry up.",
+      "es": "Más vale que te apures."
+     }
+    },
+    {
+     "id": "b2-u6-l4-w3",
+     "en": "mind",
+     "es": "molestar, importar",
+     "example": {
+      "en": "I don't {mind} waiting.",
+      "es": "No me molesta esperar."
+     }
+    },
+    {
+     "id": "b2-u6-l4-w4",
+     "en": "rather than",
+     "es": "en vez de",
+     "example": {
+      "en": "Let's walk {rather than} take the car.",
+      "es": "Caminemos en vez de ir en auto."
+     }
+    },
+    {
+     "id": "b2-u6-l4-w5",
+     "en": "make up my mind",
+     "es": "decidirme",
+     "example": {
+      "en": "I can't {make up my mind}.",
+      "es": "No logro decidirme."
+     }
+    }
+   ],
+   "tip": {
+    "title": "Would rather y had better",
+    "text": "Would rather + verbo: prefieres algo. Had better + verbo: más vale hacerlo, o habrá problemas. Los dos van sin to. En negativo: would rather not, had better not.",
+    "examples": [
+     {
+      "en": "I'd rather drive.",
+      "es": "Prefiero manejar."
+     },
+     {
+      "en": "You'd better not be late.",
+      "es": "Más vale que no llegues tarde."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u6-l4-lis",
+    "audio": [
+     "Do you want to go out for dinner?",
+     "I'd rather stay in, if you don't mind. We'd better save some money for the trip."
+    ],
+    "prompt": "What does the second speaker want to do?",
+    "options": [
+     "Stay at home",
+     "Go to a restaurant",
+     "Cancel the trip",
+     "Buy the tickets"
+    ],
+    "answer": "Stay at home",
+    "explanation": "«I'd rather stay in»: prefiere quedarse en la casa."
+   },
+   "speak": [
+    {
+     "id": "b2-u6-l4-s1",
+     "en": "I'd rather not talk about it.",
+     "es": "Prefiero no hablar de eso."
+    },
+    {
+     "id": "b2-u6-l4-s2",
+     "en": "We'd better leave now.",
+     "es": "Mejor vámonos ahora."
+    },
+    {
+     "id": "b2-u6-l4-s3",
+     "en": "I don't mind either way.",
+     "es": "Me da lo mismo."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u6-l4-q1",
+     "type": "mcq",
+     "focus": "would rather / had better",
+     "prompt": "You'd better ___ a doctor about that cough.",
+     "options": [
+      "see",
+      "to see",
+      "seeing",
+      "saw"
+     ],
+     "answer": "see",
+     "explanation": "Had better + verbo sin to."
+    },
+    {
+     "id": "b2-u6-l4-q2",
+     "type": "cloze",
+     "focus": "would rather / had better",
+     "prompt": "I'd rather ___ (eat) at home tonight.",
+     "accept": [
+      "eat"
+     ],
+     "explanation": "Would rather + verbo sin to."
+    },
+    {
+     "id": "b2-u6-l4-q3",
+     "type": "order",
+     "focus": "would rather / had better",
+     "es": "Mejor no despertemos al bebé.",
+     "answer": "We had better not wake the baby.",
+     "accept": [],
+     "explanation": "El not va después de better."
+    },
+    {
+     "id": "b2-u6-l4-q4",
+     "type": "translate",
+     "focus": "would rather / had better",
+     "es": "Prefiero caminar.",
+     "hint": "would rather",
+     "accept": [
+      "I would rather walk"
+     ],
+     "explanation": "Would rather + verbo sin to."
+    },
+    {
+     "id": "b2-u6-l4-q5",
+     "type": "cloze",
+     "focus": "would rather / had better",
+     "prompt": "Would you rather ___ (go) by bus or by train?",
+     "accept": [
+      "go"
+     ],
+     "explanation": "También en preguntas va el verbo sin to."
+    }
+   ],
+   "alt": {
+    "id": "b2-u6-l4b",
+    "title": "Advertir un riesgo",
+    "topic": "work",
+    "words": [
+     {
+      "id": "b2-u6-l4b-w1",
+      "en": "hazard",
+      "es": "peligro, riesgo",
+      "example": {
+       "en": "Loose cables are a {hazard}.",
+       "es": "Los cables sueltos son un peligro."
+      }
+     },
+     "b2-u6-l4-w2",
+     {
+      "id": "b2-u6-l4b-w3",
+      "en": "slippery",
+      "es": "resbaladizo",
+      "example": {
+       "en": "Be careful, the floor is {slippery}.",
+       "es": "Cuidado, el piso está resbaladizo."
+      }
+     },
+     "b2-u6-l4-w1",
+     {
+      "id": "b2-u6-l4b-w5",
+      "en": "take a chance",
+      "es": "arriesgarse",
+      "example": {
+       "en": "Let's not {take a chance}.",
+       "es": "No nos arriesguemos."
+      }
+     }
+    ],
+    "listening": {
+     "id": "b2-u6-l4b-lis",
+     "audio": [
+      "The wind is getting stronger. Should we keep lifting?",
+      "We'd better stop. I'd rather lose an hour than have an accident."
+     ],
+     "prompt": "What does the second speaker want to do?",
+     "options": [
+      "Stop the work",
+      "Keep lifting",
+      "Call the client",
+      "Work faster"
+     ],
+     "answer": "Stop the work",
+     "explanation": "«We'd better stop»: más vale parar."
+    },
+    "speak": [
+     {
+      "id": "b2-u6-l4b-s1",
+      "en": "You'd better put on your gloves.",
+      "es": "Más vale que te pongas los guantes."
+     },
+     {
+      "id": "b2-u6-l4b-s2",
+      "en": "I'd rather wait until it stops raining.",
+      "es": "Prefiero esperar a que pare de llover."
+     },
+     {
+      "id": "b2-u6-l4b-s3",
+      "en": "We'd better not take a chance.",
+      "es": "Mejor no nos arriesguemos."
+     }
+    ],
+    "quiz": [
+     {
+      "id": "b2-u6-l4b-q1",
+      "type": "mcq",
+      "focus": "would rather / had better",
+      "prompt": "We'd better ___ the area before we start.",
+      "options": [
+       "check",
+       "to check",
+       "checking",
+       "checked"
+      ],
+      "answer": "check",
+      "explanation": "Had better + verbo sin to."
+     },
+     {
+      "id": "b2-u6-l4b-q2",
+      "type": "cloze",
+      "focus": "would rather / had better",
+      "prompt": "I'd rather ___ (finish) this today than come back tomorrow.",
+      "accept": [
+       "finish"
+      ],
+      "explanation": "Would rather + verbo sin to."
+     },
+     {
+      "id": "b2-u6-l4b-q3",
+      "type": "order",
+      "focus": "would rather / had better",
+      "es": "Más vale que no camines bajo esa carga.",
+      "answer": "You had better not walk under that load.",
+      "accept": [],
+      "explanation": "El not va después de better."
+     },
+     {
+      "id": "b2-u6-l4b-q4",
+      "type": "translate",
+      "focus": "would rather / had better",
+      "es": "Prefiero no arriesgarme.",
+      "hint": "would rather · take a chance",
+      "accept": [
+       "I would rather not take a chance",
+       "I would rather not take the chance",
+       "I would rather not take chances",
+       "I would rather not take any chances",
+       "I would rather not risk it"
+      ],
+      "explanation": "Would rather not + verbo."
+     },
+     {
+      "id": "b2-u6-l4b-q5",
+      "type": "mcq",
+      "focus": "Expresiones para suponer y decidir",
+      "prompt": "Watch your step; the stairs are ___.",
+      "options": [
+       "slippery",
+       "mandatory",
+       "skilled",
+       "stubborn"
+      ],
+      "answer": "slippery",
+      "explanation": "Slippery = resbaladizo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "b2-u6-l5",
+   "title": "Normas y permisos",
+   "topic": "work",
+   "words": [
+    {
+     "id": "b2-u6-l5-w1",
+     "en": "be supposed to",
+     "es": "deber (según una regla o un plan)",
+     "example": {
+      "en": "You {are supposed to} wear a vest.",
+      "es": "Se supone que debes usar chaleco."
+     }
+    },
+    {
+     "id": "b2-u6-l5-w2",
+     "en": "be allowed to",
+     "es": "tener permiso para",
+     "example": {
+      "en": "Visitors {are allowed to} park here.",
+      "es": "Las visitas pueden estacionar aquí."
+     }
+    },
+    {
+     "id": "b2-u6-l5-w3",
+     "en": "mandatory",
+     "es": "obligatorio",
+     "example": {
+      "en": "The training is {mandatory} for everyone.",
+      "es": "La capacitación es obligatoria para todos."
+     }
+    },
+    {
+     "id": "b2-u6-l5-w4",
+     "en": "sign in",
+     "es": "registrarse al llegar",
+     "example": {
+      "en": "Please {sign in} at the front desk.",
+      "es": "Por favor, regístrese en la recepción."
+     }
+    },
+    {
+     "id": "b2-u6-l5-w5",
+     "en": "regardless of",
+     "es": "sin importar",
+     "example": {
+      "en": "Wear a helmet {regardless of} the temperature.",
+      "es": "Usa casco sin importar la temperatura."
+     }
+    }
+   ],
+   "tip": {
+    "title": "Be supposed to y be allowed to",
+    "text": "Be supposed to + verbo: lo que corresponde según una regla o un plan, aunque a veces no se cumpla. Be allowed to: tener permiso. Not be allowed to: está prohibido.",
+    "examples": [
+     {
+      "en": "I was supposed to call her, but I forgot.",
+      "es": "Tenía que llamarla, pero se me olvidó."
+     },
+     {
+      "en": "We're not allowed to use that door.",
+      "es": "No nos permiten usar esa puerta."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u6-l5-lis",
+    "audio": [
+     "Can I take pictures here?",
+     "You're supposed to ask for permission first. Visitors aren't allowed to take pictures without it."
+    ],
+    "prompt": "What does the visitor need to do first?",
+    "options": [
+     "Ask for permission",
+     "Leave the plant",
+     "Pay for the pictures",
+     "Wear a badge"
+    ],
+    "answer": "Ask for permission",
+    "explanation": "«You're supposed to ask for permission first»: primero hay que pedir permiso."
+   },
+   "speak": [
+    {
+     "id": "b2-u6-l5-s1",
+     "en": "You're not supposed to be here without a vest.",
+     "es": "No deberías estar aquí sin chaleco."
+    },
+    {
+     "id": "b2-u6-l5-s2",
+     "en": "Are we allowed to park here?",
+     "es": "¿Podemos estacionar aquí?"
+    },
+    {
+     "id": "b2-u6-l5-s3",
+     "en": "The meeting was supposed to start at seven.",
+     "es": "La reunión tenía que empezar a las siete."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u6-l5-q1",
+     "type": "mcq",
+     "focus": "be supposed to / be allowed to",
+     "prompt": "We ___ to start at eight, but the bus was late.",
+     "options": [
+      "were supposed",
+      "supposed",
+      "are suppose",
+      "were suppose"
+     ],
+     "answer": "were supposed",
+     "explanation": "Era el plan: were supposed to. Siempre lleva be y termina en -ed."
+    },
+    {
+     "id": "b2-u6-l5-q2",
+     "type": "cloze",
+     "focus": "be supposed to / be allowed to",
+     "prompt": "Contractors are not ___ (allow) to enter without a permit.",
+     "accept": [
+      "allowed"
+     ],
+     "explanation": "Be allowed to: tener permiso."
+    },
+    {
+     "id": "b2-u6-l5-q3",
+     "type": "order",
+     "focus": "be supposed to / be allowed to",
+     "es": "Se supone que debes informar todos los accidentes.",
+     "answer": "You are supposed to report every accident.",
+     "accept": [],
+     "explanation": "Be supposed to + verbo."
+    },
+    {
+     "id": "b2-u6-l5-q4",
+     "type": "translate",
+     "focus": "be supposed to / be allowed to",
+     "es": "No nos permiten entrar.",
+     "hint": "allowed · enter",
+     "accept": [
+      "We are not allowed to enter",
+      "We are not allowed to go in",
+      "We are not allowed in",
+      "They do not allow us to enter"
+     ],
+     "explanation": "En inglés se dice en pasiva: we are not allowed to."
+    },
+    {
+     "id": "b2-u6-l5-q5",
+     "type": "dictation",
+     "focus": "be supposed to / be allowed to",
+     "audio": "Everyone is supposed to wear safety glasses.",
+     "es": "Se supone que todos deben usar lentes de seguridad.",
+     "accept": [
+      "Everyone is supposed to wear safety glasses."
+     ],
+     "explanation": "La d de supposed casi no se oye antes de to."
+    }
+   ],
+   "alt": {
+    "id": "b2-u6-l5b",
+    "title": "Reglas de la casa",
+    "topic": "general",
+    "words": [
+     "b2-u6-l5-w1",
+     {
+      "id": "b2-u6-l5b-w2",
+      "en": "chore",
+      "es": "tarea de la casa",
+      "example": {
+       "en": "Everyone does one {chore} a day.",
+       "es": "Todos hacen una tarea de la casa al día."
+      }
+     },
+     {
+      "id": "b2-u6-l5b-w3",
+      "en": "borrow",
+      "es": "pedir prestado",
+      "example": {
+       "en": "Can I {borrow} your charger?",
+       "es": "¿Me prestas tu cargador?"
+      }
+     },
+     "b2-u6-l5-w2",
+     {
+      "id": "b2-u6-l5b-w5",
+      "en": "keep it down",
+      "es": "hacer menos ruido",
+      "example": {
+       "en": "Could you {keep it down}, please?",
+       "es": "¿Pueden hacer menos ruido, por favor?"
+      }
+     }
+    ],
+    "listening": {
+     "id": "b2-u6-l5b-lis",
+     "audio": [
+      "Are we allowed to have guests in the apartment?",
+      "Yes, but they're supposed to leave before midnight. And please keep it down after ten."
+     ],
+     "prompt": "What is the rule about guests?",
+     "options": [
+      "They have to leave before midnight",
+      "They have to pay",
+      "They are not allowed",
+      "They have to sign a form"
+     ],
+     "answer": "They have to leave before midnight",
+     "explanation": "«They're supposed to leave before midnight»: deben irse antes de medianoche."
+    },
+    "speak": [
+     {
+      "id": "b2-u6-l5b-s1",
+      "en": "It's supposed to be a surprise!",
+      "es": "¡Se supone que es una sorpresa!"
+     },
+     {
+      "id": "b2-u6-l5b-s2",
+      "en": "We're not allowed to have pets here.",
+      "es": "Aquí no nos permiten tener mascotas."
+     },
+     {
+      "id": "b2-u6-l5b-s3",
+      "en": "You were supposed to buy the bread.",
+      "es": "Tú tenías que comprar el pan."
+     }
+    ],
+    "quiz": [
+     {
+      "id": "b2-u6-l5b-q1",
+      "type": "mcq",
+      "focus": "be supposed to / be allowed to",
+      "prompt": "Kids ___ to swim without an adult.",
+      "options": [
+       "aren't allowed",
+       "don't allow",
+       "aren't allow",
+       "don't allowed"
+      ],
+      "answer": "aren't allowed",
+      "explanation": "No tienen permiso: aren't allowed to."
+     },
+     {
+      "id": "b2-u6-l5b-q2",
+      "type": "cloze",
+      "focus": "be supposed to / be allowed to",
+      "prompt": "It was ___ (suppose) to rain, but it's sunny.",
+      "accept": [
+       "supposed"
+      ],
+      "explanation": "Era lo que se esperaba: was supposed to."
+     },
+     {
+      "id": "b2-u6-l5b-q3",
+      "type": "order",
+      "focus": "be supposed to / be allowed to",
+      "es": "Se supone que no debemos hacer ruido después de las diez.",
+      "answer": "We are not supposed to make noise after ten.",
+      "accept": [
+       "After ten we are not supposed to make noise"
+      ],
+      "explanation": "Be not supposed to + verbo."
+     },
+     {
+      "id": "b2-u6-l5b-q4",
+      "type": "translate",
+      "focus": "be supposed to / be allowed to",
+      "es": "¿Podemos fumar aquí?",
+      "hint": "allowed · smoke",
+      "accept": [
+       "Are we allowed to smoke here",
+       "Is smoking allowed here"
+      ],
+      "explanation": "Are we allowed to + verbo."
+     },
+     {
+      "id": "b2-u6-l5b-q5",
+      "type": "mcq",
+      "focus": "Expresiones para suponer y decidir",
+      "prompt": "Can I ___ your car this weekend? Mine is at the garage.",
+      "options": [
+       "borrow",
+       "rule out",
+       "show up",
+       "daydream"
+      ],
+      "answer": "borrow",
+      "explanation": "Borrow = pedir prestado."
+     }
+    ]
+   }
+  }
+ ],
+ "control": [
+  {
+   "id": "b2-u6-c1",
+   "type": "mcq",
+   "focus": "Deducción (must, might, can't)",
+   "prompt": "She speaks perfect French. She ___ be from Paris.",
+   "options": [
+    "must",
+    "can't",
+    "mustn't",
+    "must to"
+   ],
+   "answer": "must",
+   "explanation": "Es lo más seguro: must be."
+  },
+  {
+   "id": "b2-u6-c2",
+   "type": "cloze",
+   "focus": "Deducción en pasado (must have)",
+   "prompt": "The streets are wet. It must have ___ (rain) last night.",
+   "accept": [
+    "rained"
+   ],
+   "explanation": "Must have + participio: rained."
+  },
+  {
+   "id": "b2-u6-c3",
+   "type": "mcq",
+   "focus": "Deducción en pasado (must have)",
+   "prompt": "He ___ have stolen it; he was with me all day.",
+   "options": [
+    "can't",
+    "must",
+    "should",
+    "might"
+   ],
+   "answer": "can't",
+   "explanation": "Imposible: can't have + participio."
+  },
+  {
+   "id": "b2-u6-c4",
+   "type": "cloze",
+   "focus": "Segundo condicional y wish",
+   "prompt": "If I ___ (have) a garden, I would grow tomatoes.",
+   "accept": [
+    "had"
+   ],
+   "explanation": "Situación imaginaria: if + pasado."
+  },
+  {
+   "id": "b2-u6-c5",
+   "type": "translate",
+   "focus": "Segundo condicional y wish",
+   "es": "Ojalá tuviera un perro.",
+   "hint": "wish · have",
+   "accept": [
+    "I wish I had a dog"
+   ],
+   "explanation": "I wish + pasado: had."
+  },
+  {
+   "id": "b2-u6-c6",
+   "type": "order",
+   "focus": "would rather / had better",
+   "es": "Prefiero tomar té que café.",
+   "answer": "I would rather drink tea than coffee.",
+   "accept": [],
+   "explanation": "Would rather + verbo… than…"
+  },
+  {
+   "id": "b2-u6-c7",
+   "type": "mcq",
+   "focus": "would rather / had better",
+   "prompt": "It's late. We'd better ___ a taxi.",
+   "options": [
+    "take",
+    "to take",
+    "taking",
+    "took"
+   ],
+   "answer": "take",
+   "explanation": "Had better + verbo sin to."
+  },
+  {
+   "id": "b2-u6-c8",
+   "type": "cloze",
+   "focus": "be supposed to / be allowed to",
+   "prompt": "The store was ___ (suppose) to open at nine.",
+   "accept": [
+    "supposed"
+   ],
+   "explanation": "Be supposed to: era lo que correspondía."
+  }
+ ]
+}

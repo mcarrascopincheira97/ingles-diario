@@ -31,7 +31,8 @@ test('racha: varias sesiones el mismo día cuentan una vez y el orden no importa
 
 test('la ruta se acerca al porcentaje de trabajo elegido', () => {
   const got = WORK_CHOICES.map((work) => countWork(lessonsByUnit({ units, states: new Map(), work })));
-  assert.deepEqual(got, [3, 6, 10, 14]);
+  const total = units.flatMap((u) => u.lessons).length;
+  got.forEach((n, i) => assert.ok(Math.abs((n / total) * 100 - WORK_CHOICES[i]) <= 3, `${WORK_CHOICES[i]}%: ${n} de ${total}`));
 });
 test('una lección empezada no cambia al mover el ajuste', () => {
   // Avance anterior a este ajuste: sin `alts`, se mantienen las originales.
@@ -49,7 +50,7 @@ for (const pick of [() => 15, () => 30, () => 50, () => 70, (d) => WORK_CHOICES[
     const words = [];
     const tips = [];
     const speak = [];
-    for (let d = 0; d < 80 && currentUnit(units, w.states); d++) {
+    for (let d = 0; d < units.length * 20 && currentUnit(units, w.states); d++) {
       const plan = planSession({ ...w, today: 100 + d, work: pick(d), seed: d + 1 });
       const results = [];
       for (const s of plan.steps) {
@@ -69,12 +70,13 @@ for (const pick of [() => 15, () => 30, () => 50, () => 70, (d) => WORK_CHOICES[
     }
     assert.equal(currentUnit(units, w.states), null, 'terminó la ruta');
     const seen = [...lessonsByUnit({ units, states: w.states }).values()].flat();
-    assert.equal(tips.length, 20);
+    assert.equal(tips.length, units.flatMap((u) => u.lessons).length);
     assert.equal(new Set(words).size, words.length, 'ninguna palabra se presentó dos veces');
     assert.deepEqual([...words].sort(), seen.flatMap((l) => l.words.map((x) => x.id)).sort());
     assert.deepEqual([...speak].sort(), seen.flatMap((l) => l.speak.map((x) => x.id)).sort());
-    if (pick(0) === 70) assert.ok(seen.filter((l) => l.topic === 'work').length >= 13);
-    if (pick(0) === 15 && pick(1) === 15) assert.ok(seen.filter((l) => l.topic === 'work').length <= 4);
+    const share = seen.filter((l) => l.topic === 'work').length / seen.length;
+    if (pick(0) === 70) assert.ok(share >= 0.65);
+    if (pick(0) === 15 && pick(1) === 15) assert.ok(share <= 0.2);
   });
 }
 
@@ -94,8 +96,8 @@ test('el modo escucha usa la versión de la lección que viste', () => {
 });
 test('avance al siguiente nivel', () => {
   const at = (rows) => levelProgress({ units, states: new Map(rows.map((r) => [r.id, r])), level: 'B2' });
-  assert.deepEqual(at([]), { units: 4, passed: 0, percent: 0 });
-  assert.deepEqual(at([{ id: 'b2-u1', part: 10, status: 'passed' }, { id: 'b2-u2', part: 5, status: 'active' }]), { units: 4, passed: 1, percent: 36 });
+  assert.deepEqual(at([]), { units: 8, passed: 0, percent: 0 });
+  assert.deepEqual(at([{ id: 'b2-u1', part: 10, status: 'passed' }, { id: 'b2-u2', part: 5, status: 'active' }]), { units: 8, passed: 1, percent: 18 });
   assert.equal(at(units.map((u) => ({ id: u.id, part: 10, status: 'passed' }))).percent, 100);
   assert.deepEqual(levelProgress({ units, states: new Map(), level: 'C1' }), { units: 0, passed: 0, percent: 0 });
 });

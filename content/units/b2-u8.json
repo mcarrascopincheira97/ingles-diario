@@ -1,0 +1,1179 @@
+{
+ "id": "b2-u8",
+ "level": "B2",
+ "title": "Conversar y coordinar con soltura",
+ "objectives": [
+  "Conversar con naturalidad: confirmar, coincidir y dar énfasis.",
+  "Escribir un correo de trabajo claro y cortés.",
+  "Dar instrucciones paso a paso."
+ ],
+ "grammar": "Verbo + -ing o to, preguntas cortas, énfasis y phrasal verbs separables",
+ "situation": "Conocer gente en un asado y coordinar un trabajo por correo y en terreno.",
+ "lessons": [
+  {
+   "id": "b2-u8-l1",
+   "title": "Recuerdos y olvidos",
+   "topic": "general",
+   "words": [
+    {
+     "id": "b2-u8-l1-w1",
+     "en": "remind",
+     "es": "recordarle algo a alguien",
+     "example": {
+      "en": "{Remind} me to call the dentist.",
+      "es": "Recuérdame llamar al dentista."
+     }
+    },
+    {
+     "id": "b2-u8-l1-w2",
+     "en": "can't stand",
+     "es": "no soportar",
+     "example": {
+      "en": "I {can't stand} waiting in line.",
+      "es": "No soporto hacer fila."
+     }
+    },
+    {
+     "id": "b2-u8-l1-w3",
+     "en": "keep",
+     "es": "seguir haciendo algo",
+     "example": {
+      "en": "She {keeps} asking the same question.",
+      "es": "Sigue haciendo la misma pregunta."
+     }
+    },
+    {
+     "id": "b2-u8-l1-w4",
+     "en": "manage to",
+     "es": "lograr",
+     "example": {
+      "en": "We {managed to} get two tickets.",
+      "es": "Logramos conseguir dos entradas."
+     }
+    },
+    {
+     "id": "b2-u8-l1-w5",
+     "en": "on the tip of my tongue",
+     "es": "en la punta de la lengua",
+     "example": {
+      "en": "His name is {on the tip of my tongue}.",
+      "es": "Tengo su nombre en la punta de la lengua."
+     }
+    }
+   ],
+   "tip": {
+    "title": "Stop, remember y try",
+    "text": "Stop + -ing: dejar de hacer. Stop to: parar para hacer. Remember + -ing: recordar algo que hiciste. Remember to: no olvidarte de hacerlo. Try + -ing: probar si sirve.",
+    "examples": [
+     {
+      "en": "I stopped smoking.",
+      "es": "Dejé de fumar."
+     },
+     {
+      "en": "I stopped to buy water.",
+      "es": "Paré para comprar agua."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u8-l1-lis",
+    "audio": [
+     "Did you lock the door?",
+     "I remember closing it, but I don't remember locking it. Let's go back and check."
+    ],
+    "prompt": "What are they going to do?",
+    "options": [
+     "Go back to the house",
+     "Call a neighbor",
+     "Buy a new lock",
+     "Keep walking"
+    ],
+    "answer": "Go back to the house",
+    "explanation": "«Let's go back and check»: van a volver para revisar."
+   },
+   "speak": [
+    {
+     "id": "b2-u8-l1-s1",
+     "en": "I'll never forget meeting you.",
+     "es": "Nunca voy a olvidar el día en que te conocí."
+    },
+    {
+     "id": "b2-u8-l1-s2",
+     "en": "Did you remember to feed the cat?",
+     "es": "¿Te acordaste de darle comida al gato?"
+    },
+    {
+     "id": "b2-u8-l1-s3",
+     "en": "Try restarting your phone.",
+     "es": "Prueba reiniciando el teléfono."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u8-l1-q1",
+     "type": "mcq",
+     "focus": "Verbo + -ing o to (stop, remember, try)",
+     "prompt": "Please remember ___ the lights when you leave.",
+     "options": [
+      "to turn off",
+      "turning off",
+      "turn off",
+      "turned off"
+     ],
+     "answer": "to turn off",
+     "explanation": "Es algo que hay que hacer: remember to + verbo."
+    },
+    {
+     "id": "b2-u8-l1-q2",
+     "type": "cloze",
+     "focus": "Verbo + -ing o to (stop, remember, try)",
+     "prompt": "I stopped ___ (drink) soda two years ago, and I feel great.",
+     "accept": [
+      "drinking"
+     ],
+     "explanation": "Dejar de hacer algo: stop + -ing."
+    },
+    {
+     "id": "b2-u8-l1-q3",
+     "type": "order",
+     "focus": "Verbo + -ing o to (stop, remember, try)",
+     "es": "Paramos a cargar bencina en el camino.",
+     "answer": "We stopped to get gas on the way.",
+     "accept": [
+      "On the way we stopped to get gas"
+     ],
+     "explanation": "Parar para hacer algo: stop to + verbo."
+    },
+    {
+     "id": "b2-u8-l1-q4",
+     "type": "translate",
+     "focus": "Verbo + -ing o to (stop, remember, try)",
+     "es": "Recuerdo haber leído ese libro.",
+     "hint": "remember · read",
+     "accept": [
+      "I remember reading that book",
+      "I remember having read that book"
+     ],
+     "explanation": "Un recuerdo de algo que hiciste: remember + -ing."
+    },
+    {
+     "id": "b2-u8-l1-q5",
+     "type": "mcq",
+     "focus": "Expresiones para conversar y coordinar",
+     "prompt": "After three tries, he finally ___ to open the jar.",
+     "options": [
+      "managed",
+      "kept",
+      "reminded",
+      "avoided"
+     ],
+     "answer": "managed",
+     "explanation": "Manage to = lograr."
+    }
+   ],
+   "alt": {
+    "id": "b2-u8-l1b",
+    "title": "Coordinar tareas",
+    "topic": "work",
+    "words": [
+     {
+      "id": "b2-u8-l1b-w1",
+      "en": "assign",
+      "es": "asignar",
+      "example": {
+       "en": "They {assigned} me the night shift.",
+       "es": "Me asignaron el turno de noche."
+      }
+     },
+     "b2-u8-l1-w1",
+     {
+      "id": "b2-u8-l1b-w3",
+      "en": "double-check",
+      "es": "verificar dos veces",
+      "example": {
+       "en": "{Double-check} the measurements, please.",
+       "es": "Verifica las medidas dos veces, por favor."
+      }
+     },
+     "b2-u8-l1-w4",
+     {
+      "id": "b2-u8-l1b-w5",
+      "en": "to-do list",
+      "es": "lista de pendientes",
+      "example": {
+       "en": "It's at the top of my {to-do list}.",
+       "es": "Es lo primero en mi lista de pendientes."
+      }
+     }
+    ],
+    "listening": {
+     "id": "b2-u8-l1b-lis",
+     "audio": [
+      "Did you send the daily report?",
+      "I remember writing it, but I forgot to send it. I'll do it right now."
+     ],
+     "prompt": "What is the problem with the report?",
+     "options": [
+      "It was not sent",
+      "It was not written",
+      "It has mistakes",
+      "It was lost"
+     ],
+     "answer": "It was not sent",
+     "explanation": "«I forgot to send it»: olvidó mandarlo."
+    },
+    "speak": [
+     {
+      "id": "b2-u8-l1b-s1",
+      "en": "Don't forget to sign the permit.",
+      "es": "No olvides firmar el permiso."
+     },
+     {
+      "id": "b2-u8-l1b-s2",
+      "en": "We stopped to check the brakes.",
+      "es": "Paramos para revisar los frenos."
+     },
+     {
+      "id": "b2-u8-l1b-s3",
+      "en": "Try turning it off and on again.",
+      "es": "Prueba apagándolo y prendiéndolo de nuevo."
+     }
+    ],
+    "quiz": [
+     {
+      "id": "b2-u8-l1b-q1",
+      "type": "mcq",
+      "focus": "Verbo + -ing o to (stop, remember, try)",
+      "prompt": "Don't forget ___ the tools before you go home.",
+      "options": [
+       "to put away",
+       "putting away",
+       "put away",
+       "to putting away"
+      ],
+      "answer": "to put away",
+      "explanation": "Es algo que hay que hacer: forget to + verbo."
+     },
+     {
+      "id": "b2-u8-l1b-q2",
+      "type": "cloze",
+      "focus": "Verbo + -ing o to (stop, remember, try)",
+      "prompt": "We stopped ___ (use) that supplier last year because of the delays.",
+      "accept": [
+       "using"
+      ],
+      "explanation": "Dejar de hacer algo: stop + -ing."
+     },
+     {
+      "id": "b2-u8-l1b-q3",
+      "type": "order",
+      "focus": "Verbo + -ing o to (stop, remember, try)",
+      "es": "Acuérdate de cerrar el camión con llave cuando te vayas.",
+      "answer": "Remember to lock the truck when you leave.",
+      "accept": [
+       "When you leave remember to lock the truck"
+      ],
+      "explanation": "Es algo que hay que hacer: remember to + verbo."
+     },
+     {
+      "id": "b2-u8-l1b-q4",
+      "type": "translate",
+      "focus": "Verbo + -ing o to (stop, remember, try)",
+      "es": "Olvidé mandar el correo.",
+      "hint": "forget · send",
+      "accept": [
+       "I forgot to send the email",
+       "I forgot to send the mail"
+      ],
+      "explanation": "Forget to + verbo: no lo hiciste."
+     },
+     {
+      "id": "b2-u8-l1b-q5",
+      "type": "mcq",
+      "focus": "Expresiones para conversar y coordinar",
+      "prompt": "We ___ to finish just before the storm.",
+      "options": [
+       "managed",
+       "kept",
+       "reminded",
+       "avoided"
+      ],
+      "answer": "managed",
+      "explanation": "Manage to = lograr."
+     }
+    ]
+   }
+  },
+  {
+   "id": "b2-u8-l2",
+   "title": "Un correo claro",
+   "topic": "work",
+   "words": [
+    {
+     "id": "b2-u8-l2-w1",
+     "en": "attached",
+     "es": "adjunto",
+     "example": {
+      "en": "Please find the report {attached}.",
+      "es": "Adjunto encontrará el informe."
+     }
+    },
+    {
+     "id": "b2-u8-l2-w2",
+     "en": "regarding",
+     "es": "con respecto a",
+     "example": {
+      "en": "I'm writing {regarding} your last order.",
+      "es": "Le escribo con respecto a su último pedido."
+     }
+    },
+    {
+     "id": "b2-u8-l2-w3",
+     "en": "at your earliest convenience",
+     "es": "en cuanto pueda (formal)",
+     "example": {
+      "en": "Please reply {at your earliest convenience}.",
+      "es": "Por favor, responda en cuanto pueda."
+     }
+    },
+    {
+     "id": "b2-u8-l2-w4",
+     "en": "hesitate to",
+     "es": "dudar en",
+     "example": {
+      "en": "Don't {hesitate to} contact me.",
+      "es": "No dude en contactarme."
+     }
+    },
+    {
+     "id": "b2-u8-l2-w5",
+     "en": "let me know",
+     "es": "avisarme",
+     "example": {
+      "en": "{Let me know} if you need anything.",
+      "es": "Avísame si necesitas algo."
+     }
+    }
+   ],
+   "tip": {
+    "title": "Después de preposición, -ing",
+    "text": "Después de una preposición (for, in, about, before, without, of) el verbo va con -ing: thank you for sending, interested in visiting.",
+    "examples": [
+     {
+      "en": "Thank you for coming.",
+      "es": "Gracias por venir."
+     },
+     {
+      "en": "Check it before sending it.",
+      "es": "Revísalo antes de mandarlo."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u8-l2-lis",
+    "audio": "Hi, Daniel. Thank you for sending the drawings so quickly. I'm interested in visiting the site before making a decision. Would Thursday work for you? Let me know. Best, Laura.",
+    "prompt": "What does Laura want to do before deciding?",
+    "options": [
+     "Visit the site",
+     "See more drawings",
+     "Talk to the client",
+     "Check the budget"
+    ],
+    "answer": "Visit the site",
+    "explanation": "«I'm interested in visiting the site before making a decision»: quiere visitar la obra."
+   },
+   "speak": [
+    {
+     "id": "b2-u8-l2-s1",
+     "en": "Thank you for getting back to me so quickly.",
+     "es": "Gracias por responderme tan rápido."
+    },
+    {
+     "id": "b2-u8-l2-s2",
+     "en": "I'm writing to ask about the schedule.",
+     "es": "Le escribo para preguntar por el programa."
+    },
+    {
+     "id": "b2-u8-l2-s3",
+     "en": "I look forward to hearing from you.",
+     "es": "Espero su respuesta."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u8-l2-q1",
+     "type": "mcq",
+     "focus": "Preposición + -ing",
+     "prompt": "Thank you for ___ me the information.",
+     "options": [
+      "sending",
+      "send",
+      "to send",
+      "sent"
+     ],
+     "answer": "sending",
+     "explanation": "Después de for, el verbo va con -ing."
+    },
+    {
+     "id": "b2-u8-l2-q2",
+     "type": "cloze",
+     "focus": "Preposición + -ing",
+     "prompt": "Please read the contract carefully before ___ (sign) it.",
+     "accept": [
+      "signing"
+     ],
+     "explanation": "Before + -ing."
+    },
+    {
+     "id": "b2-u8-l2-q3",
+     "type": "order",
+     "focus": "Preposición + -ing",
+     "es": "Nos interesa arrendar dos grúas.",
+     "answer": "We are interested in renting two cranes.",
+     "accept": [],
+     "explanation": "Interested in + -ing."
+    },
+    {
+     "id": "b2-u8-l2-q4",
+     "type": "translate",
+     "focus": "Expresiones para conversar y coordinar",
+     "es": "Avísame si necesitas ayuda.",
+     "hint": "let me know · help",
+     "accept": [
+      "Let me know if you need help",
+      "Let me know if you need any help",
+      "Let me know if you need some help",
+      "If you need help let me know"
+     ],
+     "explanation": "Let me know = avísame."
+    },
+    {
+     "id": "b2-u8-l2-q5",
+     "type": "dictation",
+     "focus": "Expresiones para conversar y coordinar",
+     "audio": "Please find the updated schedule attached.",
+     "es": "Adjunto encontrará el programa actualizado.",
+     "accept": [
+      "Please find the updated schedule attached."
+     ],
+     "explanation": "Es una fórmula típica de correo formal."
+    }
+   ]
+  },
+  {
+   "id": "b2-u8-l3",
+   "title": "Confirmar y coincidir",
+   "topic": "general",
+   "words": [
+    {
+     "id": "b2-u8-l3-w1",
+     "en": "have in common",
+     "es": "tener en común",
+     "example": {
+      "en": "What do you {have in common} with him?",
+      "es": "¿Qué tienes en común con él?"
+     }
+    },
+    {
+     "id": "b2-u8-l3-w2",
+     "en": "me neither",
+     "es": "yo tampoco, a mí tampoco",
+     "example": {
+      "en": "You don't like onions? {Me neither}.",
+      "es": "¿No te gusta la cebolla? A mí tampoco."
+     }
+    },
+    {
+     "id": "b2-u8-l3-w3",
+     "en": "small talk",
+     "es": "conversación casual",
+     "example": {
+      "en": "I'm not good at {small talk}.",
+      "es": "No se me da bien la conversación casual."
+     }
+    },
+    {
+     "id": "b2-u8-l3-w4",
+     "en": "by the way",
+     "es": "a propósito, por cierto",
+     "example": {
+      "en": "{By the way}, did you call Marta?",
+      "es": "A propósito, ¿llamaste a Marta?"
+     }
+    },
+    {
+     "id": "b2-u8-l3-w5",
+     "en": "get to know",
+     "es": "llegar a conocer",
+     "example": {
+      "en": "I'd like to {get to know} you better.",
+      "es": "Me gustaría conocerte mejor."
+     }
+    }
+   ],
+   "tip": {
+    "title": "Isn't it? y so do I",
+    "text": "Para confirmar, repite el auxiliar al revés: is → isn't, don't → do. Para coincidir: so + auxiliar + I (yo también) o neither + auxiliar + I (yo tampoco).",
+    "examples": [
+     {
+      "en": "It's cold, isn't it?",
+      "es": "Hace frío, ¿no?"
+     },
+     {
+      "en": "I don't smoke. Neither do I.",
+      "es": "No fumo. Yo tampoco."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u8-l3-lis",
+    "audio": [
+     "You're a friend of Julia's, aren't you?",
+     "Yes, I am. We went to school together. And you work with her, right? She talks about you all the time!"
+    ],
+    "prompt": "How does the second speaker know Julia?",
+    "options": [
+     "From school",
+     "From work",
+     "From a trip",
+     "Through a neighbor"
+    ],
+    "answer": "From school",
+    "explanation": "«We went to school together»: fueron al mismo colegio."
+   },
+   "speak": [
+    {
+     "id": "b2-u8-l3-s1",
+     "en": "It's a nice place, isn't it?",
+     "es": "Es un lugar bonito, ¿no?"
+    },
+    {
+     "id": "b2-u8-l3-s2",
+     "en": "You don't eat meat, do you?",
+     "es": "No comes carne, ¿verdad?"
+    },
+    {
+     "id": "b2-u8-l3-s3",
+     "en": "You love hiking? So do I!",
+     "es": "¿Te encanta el trekking? ¡A mí también!"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u8-l3-q1",
+     "type": "mcq",
+     "focus": "Preguntas cortas y so do I",
+     "prompt": "You've met my sister, ___?",
+     "options": [
+      "haven't you",
+      "don't you",
+      "aren't you",
+      "didn't you"
+     ],
+     "answer": "haven't you",
+     "explanation": "You've es you have: haven't you."
+    },
+    {
+     "id": "b2-u8-l3-q2",
+     "type": "cloze",
+     "focus": "Preguntas cortas y so do I",
+     "prompt": "She can drive, ___ she?",
+     "es": "Ella sabe manejar, ¿no?",
+     "accept": [
+      "can't"
+     ],
+     "explanation": "Frase afirmativa con can: can't she?"
+    },
+    {
+     "id": "b2-u8-l3-q3",
+     "type": "order",
+     "focus": "Preguntas cortas y so do I",
+     "es": "No vives por aquí, ¿verdad?",
+     "answer": "You do not live around here, do you?",
+     "accept": [],
+     "explanation": "Frase negativa, pregunta corta afirmativa: do you?"
+    },
+    {
+     "id": "b2-u8-l3-q4",
+     "type": "mcq",
+     "focus": "Preguntas cortas y so do I",
+     "prompt": "\"I love camping.\" \"___!\"",
+     "options": [
+      "So do I",
+      "So am I",
+      "Neither do I",
+      "So have I"
+     ],
+     "answer": "So do I",
+     "explanation": "Love está en presente simple: so do I."
+    },
+    {
+     "id": "b2-u8-l3-q5",
+     "type": "cloze",
+     "focus": "Preguntas cortas y so do I",
+     "prompt": "\"I'm not hungry.\" \"Neither ___ I.\"",
+     "es": "No tengo hambre. Yo tampoco.",
+     "accept": [
+      "am"
+     ],
+     "explanation": "Con I'm not: neither am I."
+    }
+   ]
+  },
+  {
+   "id": "b2-u8-l4",
+   "title": "Dar énfasis",
+   "topic": "general",
+   "words": [
+    {
+     "id": "b2-u8-l4-w1",
+     "en": "what matters",
+     "es": "lo que importa",
+     "example": {
+      "en": "{What matters} is that nobody got hurt.",
+      "es": "Lo que importa es que nadie se lastimó."
+     }
+    },
+    {
+     "id": "b2-u8-l4-w2",
+     "en": "actually",
+     "es": "en realidad",
+     "example": {
+      "en": "I {actually} prefer the old version.",
+      "es": "En realidad prefiero la versión antigua."
+     }
+    },
+    {
+     "id": "b2-u8-l4-w3",
+     "en": "the thing is",
+     "es": "la cosa es que",
+     "example": {
+      "en": "{The thing is}, I don't have enough money.",
+      "es": "La cosa es que no me alcanza la plata."
+     }
+    },
+    {
+     "id": "b2-u8-l4-w4",
+     "en": "deep down",
+     "es": "en el fondo",
+     "example": {
+      "en": "{Deep down}, he knows you're right.",
+      "es": "En el fondo, sabe que tienes razón."
+     }
+    },
+    {
+     "id": "b2-u8-l4-w5",
+     "en": "above all",
+     "es": "sobre todo, ante todo",
+     "example": {
+      "en": "{Above all}, tell the truth.",
+      "es": "Ante todo, di la verdad."
+     }
+    }
+   ],
+   "tip": {
+    "title": "What I need is… y It was… who",
+    "text": "Para destacar algo: What + persona + verbo + is… O bien: It is/was + lo destacado + who/that…",
+    "examples": [
+     {
+      "en": "What I need is a vacation.",
+      "es": "Lo que necesito son vacaciones."
+     },
+     {
+      "en": "It was Ana who told me.",
+      "es": "Fue Ana quien me contó."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u8-l4-lis",
+    "audio": [
+     "So, are you taking the job in Madrid?",
+     "The thing is, I love my life here. What worries me isn't the work. It's being so far from my family."
+    ],
+    "prompt": "What worries the second speaker?",
+    "options": [
+     "Being far from family",
+     "The new work",
+     "The salary",
+     "The language"
+    ],
+    "answer": "Being far from family",
+    "explanation": "«It's being so far from my family»: le preocupa estar lejos de su familia."
+   },
+   "speak": [
+    {
+     "id": "b2-u8-l4-s1",
+     "en": "What I like about this place is the people.",
+     "es": "Lo que me gusta de este lugar es la gente."
+    },
+    {
+     "id": "b2-u8-l4-s2",
+     "en": "The thing is, I already have plans.",
+     "es": "La cosa es que ya tengo planes."
+    },
+    {
+     "id": "b2-u8-l4-s3",
+     "en": "It was you who said that, not me.",
+     "es": "Fuiste tú quien dijo eso, no yo."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u8-l4-q1",
+     "type": "mcq",
+     "focus": "Énfasis (what…, it was…)",
+     "prompt": "___ I really want is a quiet weekend.",
+     "options": [
+      "What",
+      "That",
+      "Which",
+      "It"
+     ],
+     "answer": "What",
+     "explanation": "Lo que quiero = what I want."
+    },
+    {
+     "id": "b2-u8-l4-q2",
+     "type": "cloze",
+     "focus": "Énfasis (what…, it was…)",
+     "prompt": "It was my brother ___ broke the window.",
+     "es": "Fue mi hermano quien rompió la ventana.",
+     "accept": [
+      "who",
+      "that"
+     ],
+     "explanation": "It was + persona + who/that."
+    },
+    {
+     "id": "b2-u8-l4-q3",
+     "type": "order",
+     "focus": "Énfasis (what…, it was…)",
+     "es": "Lo que necesito ahora mismo es un café.",
+     "answer": "What I need right now is a coffee.",
+     "accept": [],
+     "explanation": "What + persona + verbo + is."
+    },
+    {
+     "id": "b2-u8-l4-q4",
+     "type": "translate",
+     "focus": "Énfasis (what…, it was…)",
+     "es": "Lo que importa es la gente.",
+     "hint": "what · matter · people",
+     "accept": [
+      "What matters is people",
+      "What matters is the people",
+      "What matters are the people"
+     ],
+     "explanation": "What matters is… = lo que importa es…"
+    },
+    {
+     "id": "b2-u8-l4-q5",
+     "type": "mcq",
+     "focus": "Expresiones para conversar y coordinar",
+     "prompt": "I'd love to go. ___, I have to work that day.",
+     "options": [
+      "The thing is",
+      "Above all",
+      "Me neither",
+      "Small talk"
+     ],
+     "answer": "The thing is",
+     "explanation": "The thing is = la cosa es que. Introduce el problema."
+    }
+   ]
+  },
+  {
+   "id": "b2-u8-l5",
+   "title": "Instrucciones en terreno",
+   "topic": "work",
+   "words": [
+    {
+     "id": "b2-u8-l5-w1",
+     "en": "turn off",
+     "es": "apagar",
+     "example": {
+      "en": "{Turn off} the engine before you get out.",
+      "es": "Apaga el motor antes de bajarte."
+     }
+    },
+    {
+     "id": "b2-u8-l5-w2",
+     "en": "put on",
+     "es": "ponerse (ropa o equipo)",
+     "example": {
+      "en": "{Put on} your harness first.",
+      "es": "Primero ponte el arnés."
+     }
+    },
+    {
+     "id": "b2-u8-l5-w3",
+     "en": "fill out",
+     "es": "llenar, completar",
+     "example": {
+      "en": "Please {fill out} this form.",
+      "es": "Por favor, llene este formulario."
+     }
+    },
+    {
+     "id": "b2-u8-l5-w4",
+     "en": "set up",
+     "es": "instalar, preparar",
+     "example": {
+      "en": "We {set up} the tent before dark.",
+      "es": "Instalamos la carpa antes de que oscureciera."
+     }
+    },
+    {
+     "id": "b2-u8-l5-w5",
+     "en": "step back",
+     "es": "retroceder",
+     "example": {
+      "en": "{Step back} when the alarm sounds.",
+      "es": "Retrocede cuando suene la alarma."
+     }
+    }
+   ],
+   "tip": {
+    "title": "Turn it off, no turn off it",
+    "text": "Con un sustantivo puedes separar o no: turn off the pump, turn the pump off. Con it, them o me siempre se separa: turn it off.",
+    "examples": [
+     {
+      "en": "Put your gloves on.",
+      "es": "Ponte los guantes."
+     },
+     {
+      "en": "Take it off.",
+      "es": "Sácatelo."
+     }
+    ]
+   },
+   "listening": {
+    "id": "b2-u8-l5-lis",
+    "audio": "Before you start, put on your gloves and your mask. Then check the hose. If it's damaged, don't use it. Take it off and bring it to me. When you finish, turn the pump off and fill out the form.",
+    "prompt": "What should you do with a damaged hose?",
+    "options": [
+     "Give it to the speaker",
+     "Repair it",
+     "Throw it away",
+     "Keep using it"
+    ],
+    "answer": "Give it to the speaker",
+    "explanation": "«Take it off and bring it to me»: hay que sacarla y llevársela a quien habla."
+   },
+   "speak": [
+    {
+     "id": "b2-u8-l5-s1",
+     "en": "Put your helmet on before you go in.",
+     "es": "Ponte el casco antes de entrar."
+    },
+    {
+     "id": "b2-u8-l5-s2",
+     "en": "Turn it off and wait two minutes.",
+     "es": "Apágalo y espera dos minutos."
+    },
+    {
+     "id": "b2-u8-l5-s3",
+     "en": "Fill it out and leave it on my desk.",
+     "es": "Llénalo y déjalo en mi escritorio."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u8-l5-q1",
+     "type": "mcq",
+     "focus": "Phrasal verbs separables",
+     "prompt": "The engine is still running. Please ___.",
+     "options": [
+      "turn it off",
+      "turn off it",
+      "turn them off",
+      "turn off them"
+     ],
+     "answer": "turn it off",
+     "explanation": "Engine es it, y it va en medio: turn it off."
+    },
+    {
+     "id": "b2-u8-l5-q2",
+     "type": "cloze",
+     "focus": "Phrasal verbs separables",
+     "prompt": "Here's your harness. Put ___ on before you climb.",
+     "es": "Aquí está tu arnés. Póntelo antes de subir.",
+     "accept": [
+      "it"
+     ],
+     "explanation": "El pronombre va en medio: put it on."
+    },
+    {
+     "id": "b2-u8-l5-q3",
+     "type": "order",
+     "focus": "Phrasal verbs separables",
+     "es": "Por favor, llena este formulario antes de empezar.",
+     "answer": "Please fill out this form before you start.",
+     "accept": [
+      "Please fill this form out before you start",
+      "Before you start please fill out this form",
+      "Before you start please fill this form out"
+     ],
+     "explanation": "Con un sustantivo se puede separar o no: fill out this form, fill this form out."
+    },
+    {
+     "id": "b2-u8-l5-q4",
+     "type": "translate",
+     "focus": "Phrasal verbs separables",
+     "es": "La bomba está prendida. Apágala.",
+     "hint": "pump · on · turn off",
+     "accept": [
+      "The pump is on. Turn it off",
+      "The pump is running. Turn it off"
+     ],
+     "explanation": "It va en medio: turn it off."
+    },
+    {
+     "id": "b2-u8-l5-q5",
+     "type": "dictation",
+     "focus": "Phrasal verbs separables",
+     "audio": "Set the barriers up and step back.",
+     "es": "Instala las barreras y retrocede.",
+     "accept": [
+      "Set the barriers up and step back."
+     ],
+     "explanation": "Set the barriers up = set up the barriers."
+    }
+   ],
+   "alt": {
+    "id": "b2-u8-l5b",
+    "title": "Ayudar en la casa",
+    "topic": "general",
+    "words": [
+     {
+      "id": "b2-u8-l5b-w1",
+      "en": "put away",
+      "es": "guardar, ordenar",
+      "example": {
+       "en": "{Put away} your toys before dinner.",
+       "es": "Guarda tus juguetes antes de la cena."
+      }
+     },
+     "b2-u8-l5-w1",
+     {
+      "id": "b2-u8-l5b-w3",
+      "en": "throw away",
+      "es": "botar a la basura",
+      "example": {
+       "en": "Don't {throw away} the receipt.",
+       "es": "No botes la boleta."
+      }
+     },
+     {
+      "id": "b2-u8-l5b-w4",
+      "en": "hang up",
+      "es": "colgar",
+      "example": {
+       "en": "{Hang up} your coat, please.",
+       "es": "Cuelga tu abrigo, por favor."
+      }
+     },
+     "b2-u8-l5-w4"
+    ],
+    "listening": {
+     "id": "b2-u8-l5b-lis",
+     "audio": [
+      "What should I do with these boxes?",
+      "Throw the small ones away, but keep the big one. We can use it for the decorations."
+     ],
+     "prompt": "What will happen to the big box?",
+     "options": [
+      "They will keep it",
+      "They will throw it away",
+      "They will sell it",
+      "They will paint it"
+     ],
+     "answer": "They will keep it",
+     "explanation": "«Keep the big one»: la caja grande se guarda."
+    },
+    "speak": [
+     {
+      "id": "b2-u8-l5b-s1",
+      "en": "Could you turn the music down?",
+      "es": "¿Puedes bajar la música?"
+     },
+     {
+      "id": "b2-u8-l5b-s2",
+      "en": "Don't throw it away. I still need it.",
+      "es": "No lo botes. Todavía lo necesito."
+     },
+     {
+      "id": "b2-u8-l5b-s3",
+      "en": "Put your phone away during dinner.",
+      "es": "Guarda el teléfono durante la cena."
+     }
+    ],
+    "quiz": [
+     {
+      "id": "b2-u8-l5b-q1",
+      "type": "mcq",
+      "focus": "Phrasal verbs separables",
+      "prompt": "Those newspapers are old. You can ___.",
+      "options": [
+       "throw them away",
+       "throw away them",
+       "throw it away",
+       "throw away it"
+      ],
+      "answer": "throw them away",
+      "explanation": "Newspapers es them, y va en medio: throw them away."
+     },
+     {
+      "id": "b2-u8-l5b-q2",
+      "type": "cloze",
+      "focus": "Phrasal verbs separables",
+      "prompt": "The TV is on, but nobody is watching. Turn ___ off.",
+      "es": "La tele está prendida, pero nadie la está viendo. Apágala.",
+      "accept": [
+       "it"
+      ],
+      "explanation": "El pronombre va en medio: turn it off."
+     },
+     {
+      "id": "b2-u8-l5b-q3",
+      "type": "order",
+      "focus": "Phrasal verbs separables",
+      "es": "Por favor, guarda los platos después de almuerzo.",
+      "answer": "Please put the dishes away after lunch.",
+      "accept": [
+       "Please put away the dishes after lunch",
+       "After lunch please put the dishes away",
+       "After lunch please put away the dishes"
+      ],
+      "explanation": "Con un sustantivo se puede separar o no."
+     },
+     {
+      "id": "b2-u8-l5b-q4",
+      "type": "translate",
+      "focus": "Phrasal verbs separables",
+      "es": "No lo botes.",
+      "hint": "throw away",
+      "accept": [
+       "Do not throw it away",
+       "Do not throw it out"
+      ],
+      "explanation": "It va en medio: throw it away."
+     },
+     {
+      "id": "b2-u8-l5b-q5",
+      "type": "dictation",
+      "focus": "Phrasal verbs separables",
+      "audio": "Take your shoes off before you come in.",
+      "es": "Sácate los zapatos antes de entrar.",
+      "accept": [
+       "Take your shoes off before you come in."
+      ],
+      "explanation": "Take your shoes off = take off your shoes."
+     }
+    ]
+   }
+  }
+ ],
+ "control": [
+  {
+   "id": "b2-u8-c1",
+   "type": "mcq",
+   "focus": "Verbo + -ing o to (stop, remember, try)",
+   "prompt": "I'm trying to save money, so I've stopped ___ out.",
+   "options": [
+    "eating",
+    "to eat",
+    "eat",
+    "ate"
+   ],
+   "answer": "eating",
+   "explanation": "Dejar de hacer algo: stop + -ing."
+  },
+  {
+   "id": "b2-u8-c2",
+   "type": "cloze",
+   "focus": "Verbo + -ing o to (stop, remember, try)",
+   "prompt": "Remember ___ (buy) milk on your way home.",
+   "accept": [
+    "to buy"
+   ],
+   "explanation": "Es algo que hay que hacer: remember to + verbo."
+  },
+  {
+   "id": "b2-u8-c3",
+   "type": "cloze",
+   "focus": "Preposición + -ing",
+   "prompt": "She left without ___ (say) goodbye.",
+   "accept": [
+    "saying"
+   ],
+   "explanation": "Without + -ing."
+  },
+  {
+   "id": "b2-u8-c4",
+   "type": "mcq",
+   "focus": "Preguntas cortas y so do I",
+   "prompt": "They live in Quito, ___?",
+   "options": [
+    "don't they",
+    "aren't they",
+    "do they",
+    "isn't it"
+   ],
+   "answer": "don't they",
+   "explanation": "Presente simple afirmativo: don't they?"
+  },
+  {
+   "id": "b2-u8-c5",
+   "type": "mcq",
+   "focus": "Preguntas cortas y so do I",
+   "prompt": "\"I've never been to Asia.\" \"___.\"",
+   "options": [
+    "Neither have I",
+    "So have I",
+    "Neither do I",
+    "Neither am I"
+   ],
+   "answer": "Neither have I",
+   "explanation": "I've never es present perfect y negativo: neither have I."
+  },
+  {
+   "id": "b2-u8-c6",
+   "type": "order",
+   "focus": "Énfasis (what…, it was…)",
+   "es": "Lo que más me gusta es la comida.",
+   "answer": "What I like most is the food.",
+   "accept": [
+    "The food is what I like most"
+   ],
+   "explanation": "What + persona + verbo + is."
+  },
+  {
+   "id": "b2-u8-c7",
+   "type": "translate",
+   "focus": "Énfasis (what…, it was…)",
+   "es": "Fue Juan quien llamó.",
+   "hint": "it was · call",
+   "accept": [
+    "It was Juan who called",
+    "It was Juan that called"
+   ],
+   "explanation": "It was + persona + who/that."
+  },
+  {
+   "id": "b2-u8-c8",
+   "type": "mcq",
+   "focus": "Phrasal verbs separables",
+   "prompt": "I don't need this jacket now. I'm going to ___.",
+   "options": [
+    "take it off",
+    "take off it",
+    "take them off",
+    "take off them"
+   ],
+   "answer": "take it off",
+   "explanation": "Jacket es it, y it va en medio."
+  }
+ ]
+}
