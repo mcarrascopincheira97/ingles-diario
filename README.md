@@ -63,7 +63,7 @@ dentro de `sw.js`.
 4. En el iPhone abre la app con conexión. La versión nueva se descarga sola y se aplica
    la próxima vez que estés en Inicio, Ruta, Progreso o Ajustes, nunca en medio de un test.
    Si no la ves, cierra la app por completo y ábrela de nuevo.
-   Si trae muchos audios nuevos, déjala abierta un par de minutos con wifi. Lo que falte
+   Los audios nuevos bajan después: déjala abierta un par de minutos con wifi. Lo que falte
    se sigue descargando cada vez que la abras.
 
 Tu progreso **no se pierde** al actualizar: está guardado aparte (IndexedDB).

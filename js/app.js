@@ -108,12 +108,14 @@ async function registerSW() {
   try {
     const hadController = Boolean(navigator.serviceWorker.controller);
     swRegistration = await navigator.serviceWorker.register('./sw.js');
-    swRegistration.addEventListener('updatefound', () => {
+    const watchInstall = () => {
       const nw = swRegistration.installing;
       nw?.addEventListener('statechange', () => {
         if (nw.state === 'installed' && SAFE_TO_UPDATE.has(current)) applyWaitingUpdate();
       });
-    });
+    };
+    swRegistration.addEventListener('updatefound', watchInstall);
+    watchInstall(); // la descarga pudo empezar antes de llegar aquí
     let reloading = false;
     navigator.serviceWorker.addEventListener('controllerchange', () => {
       if (!hadController || reloading) return;

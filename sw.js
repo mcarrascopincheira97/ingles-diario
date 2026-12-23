@@ -1,17 +1,15 @@
 // Service worker: guarda la app y el contenido en el teléfono para usarla sin conexión.
 //
-// AL PUBLICAR UNA VERSIÓN NUEVA: cambia VERSION (por ejemplo 'e-1' → 'e-2').
+// AL PUBLICAR UNA VERSIÓN NUEVA: cambia VERSION (por ejemplo 'e-2' → 'e-3').
 // Así el teléfono descarga los archivos nuevos. Tu progreso no se toca: vive en
 // IndexedDB, separado de esta caché.
 // Si agregas un archivo (por ejemplo un JSON de contenido), súmalo a ASSETS.
 // El validador (node tools/validate.mjs) avisa si falta alguno.
 
-const VERSION = 'e-1';
+const VERSION = 'e-2';
 const CACHE = `ingles-${VERSION}`;
 // Los audios van aparte: al actualizar solo se descargan los nuevos.
 const AUDIO_CACHE = 'audio-ingles';
-// Tiempo máximo que la instalación espera los audios. El resto sigue al usar la app.
-const AUDIO_WAIT = 45000;
 
 const ASSETS = [
   './',
@@ -70,14 +68,22 @@ const ASSETS = [
 ];
 
 self.addEventListener('install', (event) => {
+  // La instalación no espera los audios: así la versión nueva queda lista en segundos.
+  // Los audios los pide la app al abrirse (ADD_AUDIO).
   // cache: 'reload' evita copiar versiones viejas desde la caché HTTP de GitHub Pages.
   event.waitUntil(
     caches
       .open(CACHE)
       .then((cache) => cache.addAll(ASSETS.map((url) => new Request(url, { cache: 'reload' }))))
-      .then(() => Promise.race([addMissingAudio().catch(() => {}), new Promise((r) => setTimeout(r, AUDIO_WAIT))])),
+      .then(activateOverFirstVersions),
   );
 });
+
+// Las primeras versiones (a-1 a a-3) podían dejar la versión nueva esperando sin
+// activarla. Si el teléfono viene de una de ellas, se activa sin esperar el aviso.
+async function activateOverFirstVersions() {
+  if ((await caches.keys()).some((k) => k.startsWith('ingles-a-'))) await self.skipWaiting();
+}
 
 async function audioFiles() {
   const res = await (await caches.open(CACHE)).match('audio/index.json');
@@ -93,7 +99,10 @@ function addMissingAudio() {
     const cache = await caches.open(AUDIO_CACHE);
     const have = new Set((await cache.keys()).map((r) => r.url));
     const missing = (await audioFiles()).filter((f) => !have.has(new URL(f, self.location).href));
-    while (missing.length) await Promise.all(missing.splice(0, 6).map((f) => cache.add(f)));
+    // Si llegó una versión nueva, se detiene: mientras descarga, no la deja activarse.
+    // La versión nueva sigue con lo que falte.
+    const updating = () => self.registration.installing || self.registration.waiting;
+    while (missing.length && !updating()) await Promise.all(missing.splice(0, 6).map((f) => cache.add(f)));
   })().finally(() => (adding = null));
   return adding;
 }
